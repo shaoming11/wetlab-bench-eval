@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Astra xhigh CAD redlines</title>
+<meta name="claude:search" content="An interactive 3D CAD viewer of three AI-designed wet-lab bench submissions, with the faulty parts highlighted and red-pen callouts explaining each grading failure. Switch between runs, orbit the model, and jump the camera to each issue. Looks like an engineering drawing check: a dark CAD viewport with redline annotations beside written notes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a checker's redline on someone else's CAD: exact, calm, a little blunt.
+   IDEA: an engineering drawing check print, where red pen circles the bad joint and writes why.
+   PICTURE: the solver's own STEP geometry in a graphite CAD viewport, faults in red, tool and ghosts drawn in.
+   COLOUR and TYPE: graphite viewport, drafting-paper page, redline red, blocker amber, tool blue; IBM Plex Sans and Mono.
+   LAYOUT: run tabs, then a large viewer with callouts, then the notes for that run in two columns. */
+:root{color-scheme:light dark;--bg:light-dark(#f3f2ee,#101113);--ink:light-dark(#1b1c1f,#ebeae6);--mute:light-dark(#5f6168,#a2a4ab);--line:light-dark(#d9d7d0,#2a2c31);--card:light-dark(#fbfaf7,#17191c);--red:#e5322d;--amber:#e8a10b;--blue:#3b82f6;--vp:#1a1c20}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px);max-width:1240px;margin:0 auto}
+h1{font-size:clamp(28px,4vw,42px);line-height:1.08;font-weight:600;margin:0 0 8px;text-wrap:balance}
+.sub{color:var(--mute);margin:0;max-width:70ch}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 14px}
+.tab{font:inherit;font-size:15px;min-height:44px;padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:flex;gap:10px;align-items:baseline}
+.tab b{font-weight:600;font-family:"IBM Plex Mono",monospace}
+.tab[aria-selected=true]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
+.tab:focus-visible,.chip:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.view{position:relative;height:clamp(380px,62vh,640px);border-radius:10px;overflow:hidden;background:var(--vp)}
+.view canvas{display:block}
+#labels{position:absolute;inset:0;pointer-events:none}
+.call{font:13px/1.35 "IBM Plex Sans",sans-serif;color:#fff;max-width:230px;pointer-events:none}
+.call .dot{width:12px;height:12px;border:2px solid var(--red);border-radius:50%;position:absolute;left:-6px;top:-6px}
+.call .txt{position:absolute;left:var(--dx);top:var(--dy);width:max-content;max-width:230px;padding:6px 9px;border-left:3px solid var(--red);background:rgba(16,17,20,.86);border-radius:0 6px 6px 0}
+.call.ok .dot,.call.ok .txt{border-color:#8f949c}
+.call svg{position:absolute;left:0;top:0;overflow:visible}
+.hud{position:absolute;left:12px;bottom:12px;display:flex;gap:6px;flex-wrap:wrap;right:12px}
+.chip{font:13px "IBM Plex Sans",sans-serif;min-height:36px;padding:6px 11px;border-radius:7px;border:1px solid #3a3d44;background:rgba(20,21,24,.85);color:#e8e8ea;cursor:pointer}
+.chip[aria-pressed=true]{border-color:#e8e8ea}
+.legend{position:absolute;right:12px;top:12px;display:grid;gap:4px;font-size:12px;color:#d6d7da;background:rgba(20,21,24,.8);padding:8px 10px;border-radius:7px}
+.legend span{display:flex;gap:7px;align-items:center}.legend i{width:11px;height:11px;border-radius:2px;display:inline-block}
+.load{position:absolute;inset:0;display:grid;place-items:center;color:#c9cbd0;font-size:14px}
+.notes{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;margin-top:22px}
+.notes h2{font-size:22px;font-weight:600;margin:0 0 6px;line-height:1.2}
+.verdict{display:inline-block;font-size:13px;font-weight:500;padding:3px 9px;border-radius:6px;margin:4px 0 12px}
+.v-real{background:color-mix(in srgb,var(--red) 14%,transparent);color:light-dark(#a51f1b,#ff8a86)}
+.v-decl{background:color-mix(in srgb,var(--amber) 18%,transparent);color:light-dark(#7a5200,#f6c65b)}
+.notes p{margin:0 0 12px;max-width:68ch}
+.facts{border-top:1px solid var(--line)}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.facts dt{color:var(--mute)}.facts dd{margin:0;text-align:right;font-family:"IBM Plex Mono",monospace;white-space:nowrap}
+code{font-family:"IBM Plex Mono",monospace;font-size:.9em}
+.foot{color:var(--mute);font-size:13px;margin-top:18px}
+@media(max-width:760px){.notes{grid-template-columns:1fr}.legend{display:none}.call .txt{max-width:170px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="band">
+  <h1>What Astra 6.2 xhigh got wrong, in its own CAD</h1>
+  <p class="sub">The three final runs on the frozen wet-lab bench eval. Each view is the solver's submitted geometry, with the failing parts, the tool or insertion ghost the grader tested, and the overlap it found.</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="view" id="view">
+    <div class="load" id="load">Loading model…</div>
+    <div id="labels"></div>
+    <div class="legend" aria-hidden="true">
+      <span><i style="background:var(--red)"></i>Failed part</span>
+      <span><i style="background:#ff2bd6"></i>Overlap (collision)</span>
+      <span><i style="background:var(--amber)"></i>Blocking part</span>
+      <span><i style="background:var(--blue)"></i>Tool, as tested</span>
+      <span><i style="border:1.5px dashed var(--red)"></i>Where the grader moved it</span>
+      <span><i style="background:#9aa0a8"></i>Related parts</span>
+    </div>
+    <div class="hud" id="hud"></div>
+  </div>
+  <div class="notes" id="notes"></div>
+  <p class="foot">Geometry is the graded submission, decimated for the web. Overlap volumes are recomputed from these meshes and match the exact STEP probes within 1%. Drag to orbit, scroll to zoom, right-drag to pan.</p>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+{
+const RUNS = {
+  run1: {
+    label: 'Run 1', score: '0.75', title: 'Two nuts nobody can reach', verdict: ['v-real', 'Real mistake, confirmed by probe'],
+    check: '2.6 Nuts held or reachable', lost: 'Stage 2: assembly',
+    body: [
+      'The two nuts that hold the feeder ears (<code>feed_ear_0_nut</code>, <code>feed_ear_1_nut</code>) are declared to be held with the 5.5 mm nut driver while their screws are tightened.',
+      'But the assembly order puts the motor, horn and auger in first. By the time the ear screws go in, there is no straight path for the driver: it runs into the feeder shell, and for the second nut into the feed screw as well.',
+      'Pulling the driver back to a shallower grip doesn\'t clear it, and long-nose pliers are blocked from all six directions. The solver\'s own review didn\'t sign off nut access either.'
+    ],
+    facts: [['Nuts held', '12 of 14'], ['Nut 1 driver into shell', '9.9 mm³'], ['Nut 2 driver into shell', '4,795 mm³'], ['Nut 2 driver into feed screw', '1,136 mm³'], ['Everything else', 'passed']],
+    calls: [
+      { at: [-391.7, 5.3, 198.95], v: [.25, -1, .45], d: 210, dx: 40, dy: -90, t: 'Nut 2: the driver jams into the shell and the feed screw' },
+      { at: [-391.7, -43.3, 189.05], v: [.25, -1, .15], d: 200, dx: 46, dy: 40, t: 'Nut 1: the driver clips the shell wall' },
+      { at: [-326.35, -10, 175], dx: 30, dy: -40, t: 'Motor, horn and auger go in before these nuts, so no tool corridor is left', ok: true }
+    ],
+    focus: ['fail', 'tool', 'overlap']
+  },
+  run2: {
+    label: 'Run 2', score: '0.75', title: 'Lift-out declared upside down', verdict: ['v-decl', 'Wrong declaration, not a proven failure'],
+    check: '3.2 Located parts stay put at 30° tilt', lost: 'Stage 3: restraint',
+    body: [
+      'The scale\'s <code>live_shoe</code> sits under <code>scale_bar</code>, bolted to the pan. In <code>located.csv</code> the solver declared it as located on the bar with a lift-out direction of +Z, straight up into the bar.',
+      'The tilt check takes that at its word: it lets the shoe settle 12 mm the other way, down and away from its seat, then looks for a side stop. Down there nothing touches it, so the part "falls out".',
+      'At its real height the bar stops it within 0.5 to 1 mm in every direction, and the shoe is bolted to the pan. So the description is wrong; the clamp itself most likely holds.'
+    ],
+    facts: [['Declared lift-out', '+Z (into the bar)'], ['Grader settle', '12 mm down'], ['Side stop in place', '0.5–1 mm'], ['Required', '≤ 2 mm'], ['Everything else', 'passed']],
+    calls: [
+      { at: [3.5, 231.3, 51.75], v: [.35, -1, .2], d: 190, dx: 70, dy: -100, t: 'Declared to lift out +Z, but it sits under the bar' },
+      { at: [3.5, 231.3, 39.75], v: [.35, -1, .2], d: 190, dx: 50, dy: 46, t: 'The check drops it 12 mm away from its seat and finds no side stop' },
+      { at: [40, 230, 58], dx: -300, dy: -50, t: 'In place, the bar stops it within 1 mm, and it\'s bolted to the pan', ok: true }
+    ],
+    view: [.4, -1, .3], focus: ['fail', 'ghost'], arrow: { o: [3.5, 231.3, 51.75], d: [0, 0, 1], len: 45 }
+  },
+  run3: {
+    label: 'Run 3', score: '0.50', title: 'Parts that can\'t go in the way it says', verdict: ['v-real', 'Insertion: real, confirmed by probe'],
+    check: '2.7 Insertion paths, 3.1 No free parts', lost: 'Stages 2 and 3',
+    body: [
+      'The assembly plan slides <code>feed_screw</code> into the feeder along −X and lowers the motor mount (servo, horn, coupling and auger discs) straight down. Both paths go through <code>feeder_body</code>: the screw 10 mm before it seats, and the coupling 20 mm above its seat.',
+      'Exact STEP probes reproduce both collisions, and both are zero once the parts are seated, so the final layout is fine but the parts can\'t be put there as planned. Tilted or combined paths weren\'t tested.',
+      'Separately, the feed screw has no fasteners and no locator row, so the holding check counts it as unheld. That one is a declaration gap: the design has a hex drive and a thrust cap.'
+    ],
+    facts: [['Feed screw at +10 mm', '107 mm³'], ['Coupling at +20 mm', '250 mm³'], ['Overlap once seated', '0 mm³'], ['Feed screw holding', 'none declared'], ['Arm paths and loads', 'passed']],
+    calls: [
+      { at: [-323, 42, 186], v: [.1, -1, .3], d: 230, dx: 40, dy: 50, t: 'Slid in along −X, the feed screw hits the body 10 mm out' },
+      { at: [-375.75, 42, 206], v: [.1, -1, .3], d: 230, dx: -250, dy: -86, t: 'Lowered in, the motor coupling hits the body 20 mm up' },
+      { at: [-333, 42, 186], dx: 40, dy: -60, t: 'No fasteners or locator declared for the feed screw (3.1)', ok: true }
+    ],
+    view: [.15, -1, .35], focus: ['fail', 'ghost', 'overlap']
+  }
+};
+const STYLE = {
+  fail: { c: 0xe5322d, o: 1, e: true }, overlap: { c: 0xff2bd6, o: 1, e: false }, blocker: { c: 0xe8a10b, o: .2, e: true },
+  tool: { c: 0x3b82f6, o: .32, e: true }, ghost: { c: 0xe5322d, o: .16, e: true, dash: true }, involved: { c: 0x9aa0a8, o: .5, e: true },
+  context: { c: 0x6b7078, o: .14, e: false }
+};
+const view = document.getElementById('view'), labels = document.getElementById('labels'), load = document.getElementById('load');
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+view.prepend(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x1a1c20);
+const cam = new THREE.PerspectiveCamera(32, 1, 1, 20000);
+cam.up.set(0, 0, 1);
+const ctl = new THREE.OrbitControls(cam, renderer.domElement);
+ctl.enableDamping = true;
+scene.add(new THREE.HemisphereLight(0xffffff, 0x4a4f57, 1.1));
+const sun = new THREE.DirectionalLight(0xffffff, 0.9); sun.position.set(-300, -500, 800); scene.add(sun);
+const fill = new THREE.DirectionalLight(0xffffff, 0.3); fill.position.set(400, 300, 200); scene.add(fill);
+const b64 = (s, T) => { const bin = atob(s), u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return new T(u.buffer); };
+async function fetchScene(id) {
+  const r = await fetch(`${id}.json`); if (!r.ok) throw new Error(r.status);
+  const total = +r.headers.get('Content-Length') || 0, rd = r.body.getReader(), parts = []; let got = 0;
+  for (;;) { const { done, value } = await rd.read(); if (done) break; parts.push(value); got += value.length;
+    load.textContent = total ? `Loading model… ${Math.round(got / total * 100)}%` : `Loading model… ${(got / 1e6).toFixed(1)} MB`; }
+  const j = JSON.parse(await new Blob(parts).text()), g = new THREE.Group();
+  for (const n of j.nodes) {
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.BufferAttribute(b64(n.pos, Float32Array), 3));
+    geo.setIndex(new THREE.BufferAttribute(b64(n.idx, Uint32Array), 1));
+    const m = new THREE.Mesh(geo); m.name = n.name; g.add(m);
+  }
+  return g;
+}
+const san = s => s.replace(/\s/g, '_').replace(/[\[\]\.:\/]/g, '');
+let roles = {}, root = null, cur = null, showCtx = true, calls = [];
+const cache = {};
+
+function material(st) {
+  return new THREE.MeshStandardMaterial({ color: st.c, transparent: st.o < 1, opacity: st.o, depthWrite: st.o >= 1, roughness: .6, metalness: .05, side: THREE.DoubleSide, emissive: st === STYLE.overlap ? 0x5a0a4c : 0x000000 });
+}
+function dress(g, rmap) {
+  const byName = {}; for (const [k, v] of Object.entries(rmap)) { byName[k] = v; byName[san(k)] = v; }
+  g.traverse(o => {
+    if (!o.isMesh) return;
+    let p = o, role = 'context';
+    while (p) { if (byName[p.name]) { role = byName[p.name]; break; } p = p.parent; }
+    const st = STYLE[role]; o.userData.role = role;
+    if (!o.geometry.attributes.normal) o.geometry.computeVertexNormals();
+    o.material = material(st);
+    o.renderOrder = role === 'overlap' ? 3 : st.o < 1 ? 2 : 1;
+    if (st.e) {
+      const eg = new THREE.EdgesGeometry(o.geometry, 28);
+      const lm = st.dash ? new THREE.LineDashedMaterial({ color: 0xff6b66, dashSize: 3, gapSize: 2.5 }) : new THREE.LineBasicMaterial({ color: role === 'tool' ? 0x9cc3ff : 0x0c0d0f, transparent: true, opacity: role === 'tool' ? .9 : .55 });
+      const ln = new THREE.LineSegments(eg, lm); if (st.dash) ln.computeLineDistances(); ln.userData.role = role; o.add(ln);
+    }
+  });
+}
+function fit(kinds, dir) {
+  const box = new THREE.Box3();
+  root.traverse(o => { if (o.isMesh && kinds.includes(o.userData.role)) box.expandByObject(o); });
+  const c = box.getCenter(new THREE.Vector3()), r = box.getSize(new THREE.Vector3()).length() * .5 + 25;
+  const d = r / Math.sin(THREE.MathUtils.degToRad(cam.fov / 2)) * 0.85;
+  ctl.target.copy(c); cam.position.copy(c).add(new THREE.Vector3(...(dir || [-.55, -.75, .5])).normalize().multiplyScalar(d)); ctl.update();
+}
+function focusAt(p, v, dist) {
+  const t = new THREE.Vector3(...p), off = v ? new THREE.Vector3(...v).normalize().multiplyScalar(dist || 160) : cam.position.clone().sub(ctl.target).setLength(150);
+  ctl.target.copy(t); cam.position.copy(t).add(off); ctl.update();
+}
+function arrow(a) {
+  const g = new THREE.ArrowHelper(new THREE.Vector3(...a.d), new THREE.Vector3(...a.o), a.len, 0xff6b66, 12, 7);
+  g.userData.keep = true; return g;
+}
+function makeCalls(run) {
+  labels.textContent = ''; calls = [];
+  for (const k of run.calls) {
+    const el = document.createElement('div'); el.className = 'call' + (k.ok ? ' ok' : '');
+    el.style.position = 'absolute';
+    el.innerHTML = `<svg width="1" height="1"><line x1="0" y1="0" x2="${k.dx}" y2="${k.dy + 12}" stroke="${k.ok ? '#8f949c' : '#e5322d'}" stroke-width="1.5"/></svg><div class="dot"></div><div class="txt" style="--dx:${k.dx}px;--dy:${k.dy}px"></div>`;
+    el.querySelector('.txt').textContent = k.t;
+    labels.appendChild(el); calls.push({ el, p: new THREE.Vector3(...k.at) });
+  }
+}
+function placeCalls() {
+  const w = view.clientWidth, h = view.clientHeight;
+  for (const c of calls) {
+    const v = c.p.clone().project(cam);
+    const hide = v.z > 1 || Math.abs(v.x) > 1.1 || Math.abs(v.y) > 1.1;
+    c.el.style.display = hide ? 'none' : '';
+    c.el.style.transform = `translate(${(v.x + 1) / 2 * w}px,${(1 - v.y) / 2 * h}px)`;
+  }
+}
+function hud(id, run) {
+  const h = document.getElementById('hud'); h.textContent = '';
+  const add = (txt, fn, pressed) => { const b = document.createElement('button'); b.className = 'chip'; b.textContent = txt; if (pressed !== undefined) b.setAttribute('aria-pressed', pressed); b.onclick = () => fn(b); h.appendChild(b); };
+  add('Reset view', () => fit(run.focus, run.view));
+  run.calls.forEach((k, i) => add(`Note ${i + 1}`, () => focusAt(k.at, k.v, k.d)));
+  add('Surrounding parts', b => { showCtx = !showCtx; b.setAttribute('aria-pressed', showCtx); applyCtx(); }, showCtx);
+}
+function applyCtx() { if (root) root.traverse(o => { if (o.userData.role === 'context') o.visible = showCtx; }); }
+function notes(run) {
+  const n = document.getElementById('notes');
+  n.innerHTML = `<div><h2></h2><span class="verdict ${run.verdict[0]}"></span>${run.body.map(p => `<p>${p}</p>`).join('')}</div><dl class="facts"></dl>`;
+  n.querySelector('h2').textContent = `${run.label}, ${run.score}: ${run.title}`;
+  n.querySelector('.verdict').textContent = run.verdict[1];
+  const dl = n.querySelector('dl');
+  for (const [k, v] of [['Failed check', run.check], ['Stage lost', run.lost], ...run.facts]) {
+    const d = document.createElement('div'); const dt = document.createElement('dt'); const dd = document.createElement('dd');
+    dt.textContent = k; dd.textContent = v; d.append(dt, dd); dl.appendChild(d);
+  }
+}
+async function show(id) {
+  if (!RUNS[id]) id = 'run1';
+  cur = id; const run = RUNS[id];
+  document.querySelectorAll('.tab').forEach(t => t.setAttribute('aria-selected', t.dataset.id === id));
+  notes(run); hud(id, run); labels.textContent = ''; calls = [];
+  if (root) { scene.remove(root); root = null; }
+  load.style.display = ''; load.textContent = 'Loading model…';
+  try {
+    if (!cache[id]) {
+      const g = await fetchScene(id);
+      dress(g, roles[id].roles); cache[id] = g;
+      if (run.arrow) g.add(arrow(run.arrow));
+    }
+    if (cur !== id) return;
+    root = cache[id]; scene.add(root); applyCtx(); fit(run.focus, run.view); makeCalls(run); load.style.display = 'none';
+  } catch (e) { load.textContent = 'This model could not be loaded.'; }
+}
+const tabs = document.getElementById('tabs');
+for (const [id, r] of Object.entries(RUNS)) {
+  const b = document.createElement('button'); b.className = 'tab'; b.setAttribute('role', 'tab'); b.dataset.id = id;
+  b.innerHTML = '<span></span><b></b>'; b.querySelector('span').textContent = r.label; b.querySelector('b').textContent = r.score;
+  b.onclick = () => { location.hash = id; }; tabs.appendChild(b);
+}
+tabs.addEventListener('keydown', e => {
+  const ids = Object.keys(RUNS), i = ids.indexOf(cur);
+  if (e.key === 'ArrowRight') location.hash = ids[(i + 1) % ids.length];
+  if (e.key === 'ArrowLeft') location.hash = ids[(i + ids.length - 1) % ids.length];
+});
+function size() { const w = view.clientWidth, h = view.clientHeight; renderer.setSize(w, h); cam.aspect = w / h; cam.updateProjectionMatrix(); }
+const ro = new ResizeObserver(size); ro.observe(view); size();
+(function tick() { requestAnimationFrame(tick); ctl.update(); renderer.render(scene, cam); placeCalls(); })();
+fetch('scenes.json').then(r => r.json()).then(j => { roles = j; show(location.hash.slice(1)); }).catch(() => { load.textContent = 'Scene data could not be loaded.'; });
+addEventListener('hashchange', () => show(location.hash.slice(1)));
+}
+</script>
+</body>
+</html>

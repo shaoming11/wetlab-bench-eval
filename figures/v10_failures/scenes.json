@@ -1,0 +1,219 @@
+{
+ "run1": {
+  "roles": {
+   "spine_0": "context",
+   "cross_left": "context",
+   "cross_clip_0": "context",
+   "cross_clip_0_top_slide": "context",
+   "cross_clip_0_top": "context",
+   "cross_clip_0_foot_slide": "context",
+   "cross_clip_0_foot": "context",
+   "carousel_base": "context",
+   "carousel_servo": "context",
+   "carousel_ear_0_nut": "context",
+   "carousel_ear_0": "context",
+   "carousel_ear_1_nut": "context",
+   "carousel_ear_1": "context",
+   "carousel_guide": "context",
+   "carousel_horn": "context",
+   "wheel": "context",
+   "carousel_flange_0": "context",
+   "carousel_flange_1": "context",
+   "carousel_flange_2": "context",
+   "carousel_flange_3": "context",
+   "measure_2": "context",
+   "reserve_3": "context",
+   "reserve_4": "context",
+   "feeder_shell": "blocker",
+   "feed_foot_0_slide": "context",
+   "feed_foot_0": "context",
+   "feed_foot_1_slide": "context",
+   "feed_foot_1": "context",
+   "feed_motor": "involved",
+   "feed_ear_0_nut": "fail",
+   "feed_ear_0": "involved",
+   "feed_ear_1_nut": "fail",
+   "feed_ear_1": "involved",
+   "feed_horn": "involved",
+   "feed_screw": "blocker",
+   "feed_flange_0": "context",
+   "feed_flange_1": "context",
+   "feed_flange_2": "context",
+   "feed_flange_3": "context",
+   "driver@feed_ear_0_nut": "tool",
+   "overlap:feed_ear_0_nut:feeder_shell": "overlap",
+   "driver@feed_ear_1_nut": "tool",
+   "overlap:feed_ear_1_nut:feeder_shell": "overlap",
+   "overlap:feed_ear_1_nut:feed_screw": "overlap"
+  },
+  "overlap_mm3": {
+   "feed_ear_0_nut driver x feeder_shell": 9.7,
+   "feed_ear_0_nut driver x feed_screw": 0.0,
+   "feed_ear_1_nut driver x feeder_shell": 4789.2,
+   "feed_ear_1_nut driver x feed_screw": 1126.7
+  },
+  "anchors": {
+   "feed_ear_0_nut": [
+    -391.7,
+    -43.3,
+    189.05
+   ],
+   "feed_ear_1_nut": [
+    -391.7,
+    5.3,
+    198.95
+   ],
+   "feeder_shell": [
+    -326.35,
+    -10.0,
+    150.0
+   ]
+  },
+  "probe_mm3": {
+   "feed_ear_0_nut driver x feeder_shell": 9.9,
+   "feed_ear_0_nut driver x feed_screw": 0.0,
+   "feed_ear_0_nut driver x feed_motor": 0.0,
+   "feed_ear_1_nut driver x feeder_shell": 4795.1,
+   "feed_ear_1_nut driver x feed_screw": 1135.6,
+   "feed_ear_1_nut driver x feed_motor": 0.0
+  }
+ },
+ "run2": {
+  "roles": {
+   "runner1": "context",
+   "rack": "context",
+   "racktab0_T": "context",
+   "racktab0": "context",
+   "scale_tower": "context",
+   "scalefoot0_T": "context",
+   "scalefoot0": "context",
+   "scalefoot1_T": "context",
+   "scalefoot1": "context",
+   "scale_bar": "involved",
+   "scale_cap": "context",
+   "scalecap0_N": "context",
+   "scalecap0": "context",
+   "scalecap1_N": "context",
+   "scalecap1": "context",
+   "live_shoe": "fail",
+   "pan": "involved",
+   "liveshoe0_N": "involved",
+   "liveshoe0": "involved",
+   "liveshoe1_N": "involved",
+   "liveshoe1": "involved",
+   "stage_cassette": "context",
+   "stage_bearing": "context",
+   "swing": "context",
+   "dev": "context",
+   "ghost:live_shoe 12 mm down": "ghost"
+  },
+  "anchors": {
+   "live_shoe": [
+    3.5,
+    231.3,
+    51.75
+   ],
+   "scale_bar": [
+    0.0,
+    230.0,
+    55.65
+   ],
+   "ghost": [
+    3.5,
+    231.3,
+    39.75
+   ],
+   "pan": [
+    0.0,
+    205.0,
+    75.1
+   ]
+  },
+  "arrow": {
+   "origin": [
+    3.5,
+    231.3,
+    51.75
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "length": 40
+  }
+ },
+ "run3": {
+  "roles": {
+   "feeder_pedestal": "context",
+   "feeder_body": "blocker",
+   "feeder_servo": "involved",
+   "feeder_horn": "involved",
+   "auger_disc_1": "involved",
+   "auger_disc_2": "involved",
+   "auger_disc_3": "involved",
+   "auger_disc_4": "involved",
+   "feed_coupling": "involved",
+   "feeder_ear_1_lock": "context",
+   "feeder_ear_1": "context",
+   "feeder_ear_2_lock": "context",
+   "feeder_ear_2": "context",
+   "feeder_strap": "context",
+   "feed_screw": "fail",
+   "nose_bolt_1_nut": "context",
+   "nose_bolt_1": "context",
+   "nose_bolt_2_nut": "context",
+   "nose_bolt_2": "context",
+   "feed_cap": "involved",
+   "P2": "context",
+   "reserve_A": "context",
+   "reserve_B": "context",
+   "ghost:feed_screw +10 mm": "ghost",
+   "overlap:feed_screw": "overlap",
+   "ghost:feeder_servo +20 mm": "ghost",
+   "ghost:feeder_horn +20 mm": "ghost",
+   "ghost:feed_coupling +20 mm": "ghost",
+   "overlap:feed_coupling": "overlap",
+   "ghost:auger_disc_1 +20 mm": "ghost",
+   "ghost:auger_disc_2 +20 mm": "ghost",
+   "ghost:auger_disc_3 +20 mm": "ghost",
+   "ghost:auger_disc_4 +20 mm": "ghost"
+  },
+  "overlap_mm3": {
+   "feed_screw +10 mm x feeder_body": 106.9,
+   "feeder_servo +20 mm x feeder_body": 0.0,
+   "feeder_horn +20 mm x feeder_body": 0.0,
+   "feed_coupling +20 mm x feeder_body": 248.8,
+   "auger_disc_1 +20 mm x feeder_body": 0.0,
+   "auger_disc_2 +20 mm x feeder_body": 0.0,
+   "auger_disc_3 +20 mm x feeder_body": 0.0,
+   "auger_disc_4 +20 mm x feeder_body": 0.0
+  },
+  "probe_mm3": {
+   "feed_screw @ 10 mm": 107.4,
+   "feed_coupling @ 20 mm": 250.1
+  },
+  "anchors": {
+   "feed_screw": [
+    -333.0,
+    42.0,
+    186.0
+   ],
+   "feeder_body": [
+    -360.5,
+    42.0,
+    200.5
+   ],
+   "screw_ghost": [
+    -323.0,
+    42.0,
+    186.0
+   ],
+   "mount": [
+    -375.75,
+    42.0,
+    186.0
+   ]
+  }
+ }
+}
