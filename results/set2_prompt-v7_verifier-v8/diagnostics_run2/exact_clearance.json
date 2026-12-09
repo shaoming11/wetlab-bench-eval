@@ -1,0 +1,7 @@
+{
+  "sample_s": 5.3,
+  "step": "s6",
+  "exact_step_distance_mm": 0.25188223514976976,
+  "threshold_mm": 3.0,
+  "developer_release_s": 30.88
+}

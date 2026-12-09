@@ -1,0 +1,147 @@
+{
+  "method": "Targeted STEP Booleans at the two officially blocked insertion poses.\n\nReads final artifacts only; does not run or modify the grader or submission.\n",
+  "pairs": [
+    {
+      "part": "feed_screw",
+      "insertion_direction": [
+        -1,
+        0,
+        0
+      ],
+      "backoff_mm": 0,
+      "exact_common_mm3": 0.0,
+      "common_world_bounds_mm": null
+    },
+    {
+      "part": "feed_screw",
+      "insertion_direction": [
+        -1,
+        0,
+        0
+      ],
+      "backoff_mm": 1,
+      "exact_common_mm3": 0.0,
+      "common_world_bounds_mm": null
+    },
+    {
+      "part": "feed_screw",
+      "insertion_direction": [
+        -1,
+        0,
+        0
+      ],
+      "backoff_mm": 2,
+      "exact_common_mm3": 0.0,
+      "common_world_bounds_mm": null
+    },
+    {
+      "part": "feed_screw",
+      "insertion_direction": [
+        -1,
+        0,
+        0
+      ],
+      "backoff_mm": 5,
+      "exact_common_mm3": 0.03871116576277242,
+      "common_world_bounds_mm": [
+        -318.0000001,
+        33.08035177416573,
+        195.9999999,
+        -317.7156935402257,
+        35.2233502123771,
+        196.34892891987286
+      ]
+    },
+    {
+      "part": "feed_screw",
+      "insertion_direction": [
+        -1,
+        0,
+        0
+      ],
+      "backoff_mm": 10,
+      "exact_common_mm3": 107.43044122401854,
+      "common_world_bounds_mm": [
+        -358.0409153417,
+        33.08037910229153,
+        195.99999989999998,
+        -313.9202470836612,
+        50.919651659467895,
+        199.40001933206284
+      ]
+    },
+    {
+      "part": "feed_coupling",
+      "insertion_direction": [
+        0,
+        0,
+        -1
+      ],
+      "backoff_mm": 0,
+      "exact_common_mm3": 0.0,
+      "common_world_bounds_mm": null
+    },
+    {
+      "part": "feed_coupling",
+      "insertion_direction": [
+        0,
+        0,
+        -1
+      ],
+      "backoff_mm": 1,
+      "exact_common_mm3": 0.0,
+      "common_world_bounds_mm": null
+    },
+    {
+      "part": "feed_coupling",
+      "insertion_direction": [
+        0,
+        0,
+        -1
+      ],
+      "backoff_mm": 2,
+      "exact_common_mm3": 0.0,
+      "common_world_bounds_mm": null
+    },
+    {
+      "part": "feed_coupling",
+      "insertion_direction": [
+        0,
+        0,
+        -1
+      ],
+      "backoff_mm": 5,
+      "exact_common_mm3": 0.0,
+      "common_world_bounds_mm": null
+    },
+    {
+      "part": "feed_coupling",
+      "insertion_direction": [
+        0,
+        0,
+        -1
+      ],
+      "backoff_mm": 10,
+      "exact_common_mm3": 0.0,
+      "common_world_bounds_mm": null
+    },
+    {
+      "part": "feed_coupling",
+      "insertion_direction": [
+        0,
+        0,
+        -1
+      ],
+      "backoff_mm": 20,
+      "exact_common_mm3": 250.05836393997754,
+      "common_world_bounds_mm": [
+        -369.0784314725489,
+        26.840124421720436,
+        215.7045439636362,
+        -365.49999929999996,
+        57.15987557827954,
+        224.0000001
+      ]
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+ "elbow0a": {
+  "sampled_arc_deg": 210,
+  "obstacles": {
+   "table": 29
+  }
+ },
+ "elbow0b": {
+  "sampled_arc_deg": 145,
+  "obstacles": {
+   "table": 29,
+   "runner0": 13
+  }
+ },
+ "elbow1a": {
+  "sampled_arc_deg": 145,
+  "obstacles": {
+   "spine0": 13,
+   "table": 29
+  }
+ },
+ "elbow1b": {
+  "sampled_arc_deg": 145,
+  "obstacles": {
+   "table": 29,
+   "runner1": 13
+  }
+ },
+ "elbow2a": {
+  "sampled_arc_deg": 0,
+  "obstacles": {
+   "runner2": 30,
+   "table": 29,
+   "spine1": 13
+  }
+ },
+ "elbow2b": {
+  "sampled_arc_deg": 145,
+  "obstacles": {
+   "runner1": 13,
+   "table": 29
+  }
+ },
+ "elbow3a": {
+  "sampled_arc_deg": 145,
+  "obstacles": {
+   "table": 29,
+   "spine1": 13
+  }
+ },
+ "elbow3b": {
+  "sampled_arc_deg": 145,
+  "obstacles": {
+   "runner2": 13,
+   "table": 29
+  }
+ },
+ "elbow4a": {
+  "sampled_arc_deg": 145,
+  "obstacles": {
+   "spine1": 13,
+   "table": 29
+  }
+ },
+ "elbow4b": {
+  "sampled_arc_deg": 145,
+  "obstacles": {
+   "table": 29,
+   "runner3": 13
+  }
+ },
+ "pourerpin0": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "pourerpin1": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "pourerhold0": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "pourerhold1": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "transferpin0": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "transferpin1": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "transferhold0": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "transferhold1": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "carouselear0": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "carouselear1": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "carouseltab0": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "carouseltab1": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "racktab0": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "racktab1": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "scalefoot0": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "scalefoot1": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "liveshoe0": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "liveshoe1": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "scalecap0": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "scalecap1": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "traytab0": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "traytab1": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "carouseldisc0": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "carouseldisc1": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "carouseldisc2": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "carouseldisc3": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "stageear0": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "stageear1": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "stagetab0": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "stagetab1": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "stagedisc0": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "stagedisc1": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "stagedisc2": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "stagedisc3": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "metertab0": {
+  "sampled_arc_deg": 200,
+  "obstacles": {
+   "meter_body": 31
+  }
+ },
+ "metertab1": {
+  "sampled_arc_deg": 30,
+  "obstacles": {
+   "meter_body": 65
+  }
+ },
+ "meterear0": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "meterear1": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "meterdisc0": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "meterdisc1": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "meterdisc2": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "meterdisc3": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "dogpin": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "tubetab0": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ },
+ "tubetab1": {
+  "sampled_arc_deg": 360,
+  "obstacles": {}
+ }
+}

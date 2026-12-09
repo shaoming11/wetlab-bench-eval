@@ -1,0 +1,50 @@
+{
+  "funnel_bridge_0": {
+    "nominal_mesh_mm": 3.5,
+    "tetrahedra": 22389,
+    "nodes": 5902,
+    "restrained_nodes": 283,
+    "load_nodes": 436,
+    "lateral_design_load_N": 100,
+    "load_direction": "X",
+    "max_von_mises_MPa": 8.124135190959544,
+    "p99_von_mises_MPa": 5.315383800466735,
+    "max_component_shear_MPa": 3.223774
+  },
+  "funnel_bridge_1": {
+    "nominal_mesh_mm": 3.5,
+    "tetrahedra": 22389,
+    "nodes": 5902,
+    "restrained_nodes": 283,
+    "load_nodes": 436,
+    "lateral_design_load_N": 100,
+    "load_direction": "Y",
+    "max_von_mises_MPa": 7.410451089678608,
+    "p99_von_mises_MPa": 3.043134191654359,
+    "max_component_shear_MPa": 2.955265
+  },
+  "feeder_pedestal_0": {
+    "nominal_mesh_mm": 3.5,
+    "tetrahedra": 118914,
+    "nodes": 24679,
+    "restrained_nodes": 106,
+    "load_nodes": 256,
+    "lateral_design_load_N": 100,
+    "load_direction": "X",
+    "max_von_mises_MPa": 16.089434590088217,
+    "p99_von_mises_MPa": 2.147123677415001,
+    "max_component_shear_MPa": 4.544297
+  },
+  "feeder_pedestal_1": {
+    "nominal_mesh_mm": 3.5,
+    "tetrahedra": 118914,
+    "nodes": 24679,
+    "restrained_nodes": 106,
+    "load_nodes": 256,
+    "lateral_design_load_N": 100,
+    "load_direction": "Y",
+    "max_von_mises_MPa": 7.664657563270195,
+    "p99_von_mises_MPa": 1.573094238264058,
+    "max_component_shear_MPa": 3.391028
+  }
+}

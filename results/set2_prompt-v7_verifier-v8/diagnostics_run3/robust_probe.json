@@ -1,0 +1,1168 @@
+{
+  "method": "direct fixed-jaw/developer sampled-state collision at s6 t=4.0 only; no full replay",
+  "seed": 20261207,
+  "arm_draw_order": [
+    "pourer",
+    "transfer"
+  ],
+  "grasp_sample_s": 8.0,
+  "release_processing_sample_s": 36.5,
+  "last_held_sample_s": 36.4,
+  "exact_event_time_developer_delta_max_abs": 2.842170943040401e-14,
+  "all_errors_inside_prompt_bounds": true,
+  "contact_cases": 50,
+  "exact_penetration_cases": 50,
+  "exact_event_state_contact_cases": 50,
+  "exact_event_state_penetration_cases": 50,
+  "exact_event_state_common_volume_range_mm3": [
+    47.107468052970304,
+    117.04440365573849
+  ],
+  "official_contact_cases": 50,
+  "official_all_first_contacts": [
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)",
+    "('pourer:gripper x developer_cup', 's6', 4.0)"
+  ],
+  "minimum_exact_overlap": {
+    "replay": "replay_41",
+    "base_errors": {
+      "pourer": {
+        "dx_mm": -1.2266569943090408,
+        "dy_mm": 0.8498691173771102,
+        "yaw_deg": 0.20326324776916427
+      },
+      "transfer": {
+        "dx_mm": 0.6073219023705398,
+        "dy_mm": -0.8593059150516917,
+        "yaw_deg": -0.13593016175938055
+      }
+    },
+    "fcl_collision": true,
+    "fcl_surface_distance_mm": 0.0,
+    "exact_common_mm3": 47.24255967509068,
+    "exact_event_state_fcl_collision": true,
+    "exact_event_state_common_mm3": 47.107468052970304,
+    "sampled_developer_displacement_max_abs": 0.017097040274862252
+  },
+  "maximum_exact_overlap": {
+    "replay": "replay_34",
+    "base_errors": {
+      "pourer": {
+        "dx_mm": 1.054836711245954,
+        "dy_mm": -1.8298966683524303,
+        "yaw_deg": -0.03976314303596068
+      },
+      "transfer": {
+        "dx_mm": -1.1801312851996628,
+        "dy_mm": -0.01715384545970977,
+        "yaw_deg": 0.08461475129323659
+      }
+    },
+    "fcl_collision": true,
+    "fcl_surface_distance_mm": 0.0,
+    "exact_common_mm3": 117.68988584569784,
+    "exact_event_state_fcl_collision": true,
+    "exact_event_state_common_mm3": 117.04440365573849,
+    "sampled_developer_displacement_max_abs": 0.017097040274862252
+  },
+  "rows": [
+    {
+      "replay": "replay_00",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.45780998790635885,
+          "dy_mm": -0.37002224805429074,
+          "yaw_deg": -0.07249479404169312
+        },
+        "transfer": {
+          "dx_mm": 0.7039583833103618,
+          "dy_mm": -0.6965627771516685,
+          "yaw_deg": 0.019212827317241887
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 105.84515470063147,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 105.26435449408498,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_01",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.7444073358584224,
+          "dy_mm": 0.5419286847779996,
+          "yaw_deg": 0.11362250295214871
+        },
+        "transfer": {
+          "dx_mm": -1.685171635742116,
+          "dy_mm": -0.5470046376440207,
+          "yaw_deg": -0.26066656002941796
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 92.21857524691225,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 91.71298414993237,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_02",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.11480310323142406,
+          "dy_mm": 1.010637056796225,
+          "yaw_deg": -0.2946705633140501
+        },
+        "transfer": {
+          "dx_mm": 0.10572714635710279,
+          "dy_mm": -0.751764197724627,
+          "yaw_deg": 0.09065722867255721
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 102.71971972245186,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 102.15575435621167,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_03",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.06835653051998491,
+          "dy_mm": 1.3880036951528911,
+          "yaw_deg": 0.18280759316136558
+        },
+        "transfer": {
+          "dx_mm": 1.2162179643536035,
+          "dy_mm": 0.3848444060043512,
+          "yaw_deg": 0.062460784967740324
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 73.77465232085595,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 73.42737208804172,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_04",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": -0.9563769350351374,
+          "dy_mm": -0.786164987748416,
+          "yaw_deg": 0.2929508352771029
+        },
+        "transfer": {
+          "dx_mm": -0.08580903965495557,
+          "dy_mm": -0.32933509219052337,
+          "yaw_deg": 0.0008585453052189496
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 67.07070832251983,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 66.7942011974788,
+      "sampled_developer_displacement_max_abs": 0.017097040274876463
+    },
+    {
+      "replay": "replay_05",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.6648040236802701,
+          "dy_mm": -0.19924939129442065,
+          "yaw_deg": -0.21790019108361158
+        },
+        "transfer": {
+          "dx_mm": 1.2370641898820842,
+          "dy_mm": -0.6699760616049493,
+          "yaw_deg": -0.1931361662182035
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 110.89817207599188,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 110.28959918423703,
+      "sampled_developer_displacement_max_abs": 0.017097040274876463
+    },
+    {
+      "replay": "replay_06",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 1.0700094736748944,
+          "dy_mm": -0.8250565938149228,
+          "yaw_deg": 0.3755568022494959
+        },
+        "transfer": {
+          "dx_mm": 0.6437175007907392,
+          "dy_mm": -0.9531679104593442,
+          "yaw_deg": -0.2087063407800932
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 92.76829548133689,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 92.2782176065019,
+      "sampled_developer_displacement_max_abs": 0.017097040274876463
+    },
+    {
+      "replay": "replay_07",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": -1.2401799836135106,
+          "dy_mm": 0.5164755522644238,
+          "yaw_deg": 0.10313749102888842
+        },
+        "transfer": {
+          "dx_mm": 0.34103751664974014,
+          "dy_mm": -0.7044969359301718,
+          "yaw_deg": -0.05927516152352014
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 67.53293940068701,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 67.25350784723088,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_08",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.6516496033079364,
+          "dy_mm": 0.5056709154059671,
+          "yaw_deg": 0.03787032499758325
+        },
+        "transfer": {
+          "dx_mm": -0.665083364445862,
+          "dy_mm": -0.0217614649732778,
+          "yaw_deg": 0.28328418652702336
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 95.39120807950438,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 94.86789785892677,
+      "sampled_developer_displacement_max_abs": 0.017097040274876463
+    },
+    {
+      "replay": "replay_09",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.3405308365864099,
+          "dy_mm": 0.42201023070020827,
+          "yaw_deg": 0.003968532104292433
+        },
+        "transfer": {
+          "dx_mm": -1.164803148974107,
+          "dy_mm": -1.3945149217813222,
+          "yaw_deg": -0.3540902051712419
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 95.98859916424065,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 95.46216838448775,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_10",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": -0.8334798153394762,
+          "dy_mm": 0.3826127246642803,
+          "yaw_deg": 0.09996679579328732
+        },
+        "transfer": {
+          "dx_mm": 0.09344277884965457,
+          "dy_mm": -1.2763603210118288,
+          "yaw_deg": -0.13695847325930272
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 77.99815009832085,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 77.65154008151285,
+      "sampled_developer_displacement_max_abs": 0.017097040274876463
+    },
+    {
+      "replay": "replay_11",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 1.0338028586382673,
+          "dy_mm": 0.12783682644629435,
+          "yaw_deg": -0.017342783894682412
+        },
+        "transfer": {
+          "dx_mm": -0.5579512317538917,
+          "dy_mm": 0.36369967977733686,
+          "yaw_deg": -0.1369591296266467
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 102.33679918769056,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 101.77499503757724,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_12",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.0713939756365276,
+          "dy_mm": 0.48351887473156574,
+          "yaw_deg": -0.42114970349969644
+        },
+        "transfer": {
+          "dx_mm": -0.35839697967024753,
+          "dy_mm": -0.677599587321704,
+          "yaw_deg": -0.19150385999876318
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 111.16713335499774,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 110.55706476255038,
+      "sampled_developer_displacement_max_abs": 0.017097040274876463
+    },
+    {
+      "replay": "replay_13",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": -1.7012513079523748,
+          "dy_mm": -0.32197377297049035,
+          "yaw_deg": -0.09412235989579149
+        },
+        "transfer": {
+          "dx_mm": -0.3549752730052935,
+          "dy_mm": 0.9358724231128994,
+          "yaw_deg": -0.19785844330066238
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 89.91598512926925,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 89.49829563971215,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_14",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": -0.10845481801730594,
+          "dy_mm": -0.5164516861209707,
+          "yaw_deg": -0.26774879626590825
+        },
+        "transfer": {
+          "dx_mm": 0.6747631551345759,
+          "dy_mm": 1.0303593182601891,
+          "yaw_deg": 0.05270566810475086
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 112.18932020914941,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 111.57382723553495,
+      "sampled_developer_displacement_max_abs": 0.017097040274876463
+    },
+    {
+      "replay": "replay_15",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": -0.39487241096354464,
+          "dy_mm": -0.6246370130478767,
+          "yaw_deg": 0.11127813168902145
+        },
+        "transfer": {
+          "dx_mm": -0.5525843393634347,
+          "dy_mm": -0.5927653284291516,
+          "yaw_deg": 0.11952540329511357
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 93.86062640666208,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 93.38926695472296,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_16",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": -1.3502356048841102,
+          "dy_mm": -0.7738154563245829,
+          "yaw_deg": -0.24918679514911274
+        },
+        "transfer": {
+          "dx_mm": 0.45225170329807374,
+          "dy_mm": 0.5861852781129278,
+          "yaw_deg": 0.11905538359416512
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 108.26052477429849,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 107.67505831547334,
+      "sampled_developer_displacement_max_abs": 0.017097040274876463
+    },
+    {
+      "replay": "replay_17",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.09359182921646347,
+          "dy_mm": -0.2517106269463487,
+          "yaw_deg": -0.009922644557406213
+        },
+        "transfer": {
+          "dx_mm": 0.04819957231362815,
+          "dy_mm": 0.3632071429372259,
+          "yaw_deg": 0.3436050774017131
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 100.74165178719315,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 100.18919540366477,
+      "sampled_developer_displacement_max_abs": 0.017097040274876463
+    },
+    {
+      "replay": "replay_18",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.20417057781348946,
+          "dy_mm": -0.6490028430004107,
+          "yaw_deg": 0.30585322987824054
+        },
+        "transfer": {
+          "dx_mm": -0.7833278685860301,
+          "dy_mm": 1.007249593514494,
+          "yaw_deg": -0.3182126201282833
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 86.36114196691986,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 85.94628850876006,
+      "sampled_developer_displacement_max_abs": 0.017097040274876463
+    },
+    {
+      "replay": "replay_19",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": -0.13481180064756493,
+          "dy_mm": -0.11937859544968199,
+          "yaw_deg": 0.07532634652838788
+        },
+        "transfer": {
+          "dx_mm": -0.2791343752428639,
+          "dy_mm": -0.23178521579540035,
+          "yaw_deg": -0.11689760743990285
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 94.26900345399244,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 93.77214747275326,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_20",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.3437659874472301,
+          "dy_mm": -0.278933608821051,
+          "yaw_deg": -0.11191054088792446
+        },
+        "transfer": {
+          "dx_mm": -1.2242352723111347,
+          "dy_mm": 0.25445538419223035,
+          "yaw_deg": 0.30552680678768424
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 106.23144068185704,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 105.64851332421382,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_21",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.3252055842521535,
+          "dy_mm": -0.08007431982469959,
+          "yaw_deg": 0.007140311282212042
+        },
+        "transfer": {
+          "dx_mm": 1.1463950157807572,
+          "dy_mm": -1.0205512477206329,
+          "yaw_deg": -0.1859571111669015
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 99.75964865501591,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 99.2124721985274,
+      "sampled_developer_displacement_max_abs": 0.017097040274876463
+    },
+    {
+      "replay": "replay_22",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": -1.7899567093923605,
+          "dy_mm": -0.9597923599463094,
+          "yaw_deg": -0.2837828879244038
+        },
+        "transfer": {
+          "dx_mm": -1.6942856156406074,
+          "dy_mm": -1.0953123017622057,
+          "yaw_deg": -0.19046624592934425
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 108.57913022818201,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 108.01033722323308,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_23",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": -0.7371219899392512,
+          "dy_mm": 0.5393917127350867,
+          "yaw_deg": -0.005486867171840049
+        },
+        "transfer": {
+          "dx_mm": 1.4179186349691155,
+          "dy_mm": 0.6179707592065318,
+          "yaw_deg": 0.2820079975412851
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 87.55163144474122,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 87.11506237072099,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_24",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": -0.5659884837730673,
+          "dy_mm": 0.21594490602894645,
+          "yaw_deg": -0.4563220983210496
+        },
+        "transfer": {
+          "dx_mm": 0.647847724833831,
+          "dy_mm": 1.380936838103423,
+          "yaw_deg": 0.1554059566012565
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 112.08738081001944,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 111.47239596844672,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_25",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.11227411881961924,
+          "dy_mm": 1.061042103957422,
+          "yaw_deg": -0.06576772443900458
+        },
+        "transfer": {
+          "dx_mm": 1.2231620634934626,
+          "dy_mm": 0.36592377986593183,
+          "yaw_deg": 0.2819517250699841
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 92.77684406062961,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 92.26810327928303,
+      "sampled_developer_displacement_max_abs": 0.01709704027484804
+    },
+    {
+      "replay": "replay_26",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": -0.6652542634490934,
+          "dy_mm": 0.3672471772022423,
+          "yaw_deg": -0.09376404353302265
+        },
+        "transfer": {
+          "dx_mm": 0.18951761754260144,
+          "dy_mm": -0.31492673943636507,
+          "yaw_deg": -0.22413373887189808
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 95.48395120336642,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 94.97234792611687,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_27",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": -1.0491413512750574,
+          "dy_mm": -0.9303841522491296,
+          "yaw_deg": -0.3308099701031773
+        },
+        "transfer": {
+          "dx_mm": -1.0114487463585264,
+          "dy_mm": -1.8019731328257147,
+          "yaw_deg": -0.09778127762571331
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 114.07920235785579,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 113.45350183304593,
+      "sampled_developer_displacement_max_abs": 0.017097040274876463
+    },
+    {
+      "replay": "replay_28",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": -1.2881416685480287,
+          "dy_mm": -0.8098372527959128,
+          "yaw_deg": -0.022127005717134163
+        },
+        "transfer": {
+          "dx_mm": -0.07922511570475654,
+          "dy_mm": 0.2947518823163635,
+          "yaw_deg": -0.20355365829767985
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 94.57053321735395,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 94.1161825654944,
+      "sampled_developer_displacement_max_abs": 0.017097040274876463
+    },
+    {
+      "replay": "replay_29",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.19737495191753718,
+          "dy_mm": -0.5767654436729521,
+          "yaw_deg": 0.14504229740935048
+        },
+        "transfer": {
+          "dx_mm": 0.307965309494624,
+          "dy_mm": 1.1925486329898092,
+          "yaw_deg": 0.21281173246247576
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 96.83305390619117,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 96.31606981436416,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_30",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.26384252679732656,
+          "dy_mm": -0.2804612103588586,
+          "yaw_deg": 0.02534921288088965
+        },
+        "transfer": {
+          "dx_mm": -0.7809941412097972,
+          "dy_mm": -0.8786315179714959,
+          "yaw_deg": 0.3788621429258772
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 100.27300677520194,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 99.7231048307677,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_31",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.01121939330357935,
+          "dy_mm": -0.874981287073815,
+          "yaw_deg": 0.2144542873465647
+        },
+        "transfer": {
+          "dx_mm": -0.8561145051521131,
+          "dy_mm": 1.248109969423998,
+          "yaw_deg": -0.046431553111529245
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 93.32706898358171,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 92.85860189325219,
+      "sampled_developer_displacement_max_abs": 0.017097040274876463
+    },
+    {
+      "replay": "replay_32",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.6450385981557609,
+          "dy_mm": 0.5511138350225895,
+          "yaw_deg": -0.40935224524642416
+        },
+        "transfer": {
+          "dx_mm": -1.448009329390941,
+          "dy_mm": -0.21793815846285391,
+          "yaw_deg": 0.04377839423425406
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 112.26639118533892,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 111.65028197212254,
+      "sampled_developer_displacement_max_abs": 0.017097040274876463
+    },
+    {
+      "replay": "replay_33",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.6094014535879819,
+          "dy_mm": 0.3994185611835581,
+          "yaw_deg": 0.2506459030737214
+        },
+        "transfer": {
+          "dx_mm": -0.38975601271425786,
+          "dy_mm": 0.03632150792230049,
+          "yaw_deg": 0.08260121394455444
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 85.39380492952256,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 84.95126700040888,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_34",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 1.054836711245954,
+          "dy_mm": -1.8298966683524303,
+          "yaw_deg": -0.03976314303596068
+        },
+        "transfer": {
+          "dx_mm": -1.1801312851996628,
+          "dy_mm": -0.01715384545970977,
+          "yaw_deg": 0.08461475129323659
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 117.68988584569784,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 117.04440365573849,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_35",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.6348069234526486,
+          "dy_mm": -0.07889959823974557,
+          "yaw_deg": 0.21699856002841678
+        },
+        "transfer": {
+          "dx_mm": -0.656650782253049,
+          "dy_mm": -1.5777286457316497,
+          "yaw_deg": -0.22952517499130792
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 91.85837334192212,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 91.36395808812884,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_36",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.32421138052148035,
+          "dy_mm": 0.31200483123675404,
+          "yaw_deg": -0.20989025780579607
+        },
+        "transfer": {
+          "dx_mm": -0.8759696684783946,
+          "dy_mm": -1.007372066839701,
+          "yaw_deg": -0.2662800068746065
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 105.52093259762603,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 104.94174124432756,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_37",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": -0.2812693659390548,
+          "dy_mm": -0.5305453701448806,
+          "yaw_deg": 0.14160369893222213
+        },
+        "transfer": {
+          "dx_mm": -0.9829364369700837,
+          "dy_mm": 0.7728959372657227,
+          "yaw_deg": 0.20154650887934777
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 92.0809918464401,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 91.62112372933211,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_38",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": -0.6607245105887596,
+          "dy_mm": 1.471579063413866,
+          "yaw_deg": -0.167668095555572
+        },
+        "transfer": {
+          "dx_mm": -0.1041922068280079,
+          "dy_mm": -0.8565391353112404,
+          "yaw_deg": 0.08483698273127571
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 89.90725581858084,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 89.41532228574165,
+      "sampled_developer_displacement_max_abs": 0.017097040274876463
+    },
+    {
+      "replay": "replay_39",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": -0.872266744005437,
+          "dy_mm": -0.8508598019737361,
+          "yaw_deg": 0.1067316605628425
+        },
+        "transfer": {
+          "dx_mm": -0.4758059432121293,
+          "dy_mm": 0.1206481762503977,
+          "yaw_deg": 0.01835582008761949
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 89.84944639521848,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 89.42912363594161,
+      "sampled_developer_displacement_max_abs": 0.017097040274876463
+    },
+    {
+      "replay": "replay_40",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": -1.0793819138492067,
+          "dy_mm": -0.5360851180636597,
+          "yaw_deg": 0.20162654057881724
+        },
+        "transfer": {
+          "dx_mm": -0.1255201253789331,
+          "dy_mm": 0.38293146837943115,
+          "yaw_deg": 0.07687022638331054
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 72.46532925104549,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 72.15518191060391,
+      "sampled_developer_displacement_max_abs": 0.017097040274876463
+    },
+    {
+      "replay": "replay_41",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": -1.2266569943090408,
+          "dy_mm": 0.8498691173771102,
+          "yaw_deg": 0.20326324776916427
+        },
+        "transfer": {
+          "dx_mm": 0.6073219023705398,
+          "dy_mm": -0.8593059150516917,
+          "yaw_deg": -0.13593016175938055
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 47.24255967509068,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 47.107468052970304,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_42",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.004058229585428119,
+          "dy_mm": -1.7863575844905515,
+          "yaw_deg": 0.23002625217899808
+        },
+        "transfer": {
+          "dx_mm": -1.1815214257081887,
+          "dy_mm": 1.0112552378638877,
+          "yaw_deg": 0.1111095022470403
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 100.31134357156304,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 99.80340594693641,
+      "sampled_developer_displacement_max_abs": 0.017097040274876463
+    },
+    {
+      "replay": "replay_43",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": -1.1764804974813659,
+          "dy_mm": -0.8019581797211883,
+          "yaw_deg": 0.07076881712443861
+        },
+        "transfer": {
+          "dx_mm": 1.0943656211308905,
+          "dy_mm": -1.1907586497380742,
+          "yaw_deg": -0.3042450902744779
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 87.71598924870747,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 87.31490775895008,
+      "sampled_developer_displacement_max_abs": 0.017097040274876463
+    },
+    {
+      "replay": "replay_44",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": -0.30864645232263577,
+          "dy_mm": -1.2390262372060243,
+          "yaw_deg": 0.01456453072240016
+        },
+        "transfer": {
+          "dx_mm": 0.5903538380994215,
+          "dy_mm": -0.3934315981385492,
+          "yaw_deg": 0.18631184203437462
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 105.56725628208096,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 104.99644666795139,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_45",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.829807429089289,
+          "dy_mm": -0.34012208336600747,
+          "yaw_deg": -0.27466075042724347
+        },
+        "transfer": {
+          "dx_mm": -0.4522002911091898,
+          "dy_mm": 0.40711980496116107,
+          "yaw_deg": -0.252026867877154
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 114.52433409814421,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 113.89602250903815,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    },
+    {
+      "replay": "replay_46",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 1.4249067834400702,
+          "dy_mm": 0.5775382913556597,
+          "yaw_deg": -0.22725260685952842
+        },
+        "transfer": {
+          "dx_mm": 0.3659933893500491,
+          "dy_mm": 0.8514446712695198,
+          "yaw_deg": 0.03351500099690402
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 108.39395479523704,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 107.79879870477659,
+      "sampled_developer_displacement_max_abs": 0.01709704027484804
+    },
+    {
+      "replay": "replay_47",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.2675164304199935,
+          "dy_mm": 0.5159911909114119,
+          "yaw_deg": 0.338463543025451
+        },
+        "transfer": {
+          "dx_mm": 0.11680168918385925,
+          "dy_mm": -0.6062108137408846,
+          "yaw_deg": 0.00047368606623054976
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 71.23463077874294,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 70.92500062254142,
+      "sampled_developer_displacement_max_abs": 0.017097040274876463
+    },
+    {
+      "replay": "replay_48",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": -1.0302791380273686,
+          "dy_mm": -1.449996732626501,
+          "yaw_deg": 0.2453714391353795
+        },
+        "transfer": {
+          "dx_mm": -1.6648170437549463,
+          "dy_mm": 1.124825406563221,
+          "yaw_deg": 0.08783698591450417
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 79.30872676807142,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 78.95715692159379,
+      "sampled_developer_displacement_max_abs": 0.017097040274876463
+    },
+    {
+      "replay": "replay_49",
+      "base_errors": {
+        "pourer": {
+          "dx_mm": 0.42575378480077797,
+          "dy_mm": -1.14424821566735,
+          "yaw_deg": 0.0040550817194971445
+        },
+        "transfer": {
+          "dx_mm": 0.219718101175574,
+          "dy_mm": 0.2981624803388161,
+          "yaw_deg": -0.07778898630127667
+        }
+      },
+      "fcl_collision": true,
+      "fcl_surface_distance_mm": 0.0,
+      "exact_common_mm3": 108.56710600200793,
+      "exact_event_state_fcl_collision": true,
+      "exact_event_state_common_mm3": 107.97154045190166,
+      "sampled_developer_displacement_max_abs": 0.017097040274862252
+    }
+  ]
+}

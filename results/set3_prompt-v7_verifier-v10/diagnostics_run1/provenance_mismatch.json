@@ -1,0 +1,62 @@
+{
+  "diagnostic_status": "PROVENANCE MISMATCH \u2014 no geometry probes performed",
+  "reported_blocked_items": [
+    {
+      "id": "feeder_motor",
+      "direction": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "passed": false,
+      "blocker": "feeder_cartridge",
+      "offset_mm": 1.0,
+      "interference_mm3": 20.6
+    },
+    {
+      "id": "stage_motor",
+      "direction": [
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "passed": false,
+      "blocker": "stage_gantry",
+      "offset_mm": 1.0,
+      "interference_mm3": 40.5
+    },
+    {
+      "id": "mount:feeder",
+      "direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "passed": false,
+      "blocker": "index_plate",
+      "offset_mm": 40.0,
+      "interference_mm3": 29073.9,
+      "member": "feeder_bridge"
+    }
+  ],
+  "reported_geometry_ids": [
+    "feeder_bridge",
+    "feeder_cartridge",
+    "feeder_motor",
+    "index_plate",
+    "stage_gantry",
+    "stage_motor"
+  ],
+  "reported_geometry_ids_missing_from_downloaded_assembly": [
+    "feeder_bridge",
+    "feeder_cartridge",
+    "feeder_motor",
+    "index_plate",
+    "stage_gantry",
+    "stage_motor"
+  ],
+  "downloaded_assembly_instance_count": 145,
+  "downloaded_fastener_rows": 57,
+  "report_fastener_checks_count": 58,
+  "conclusion": "Latest downloaded workspace is not the assembly represented by report. Wait for grading-time snapshot before evaluating geometry."
+}

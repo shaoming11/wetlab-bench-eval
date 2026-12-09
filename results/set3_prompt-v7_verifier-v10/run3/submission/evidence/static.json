@@ -1,0 +1,250 @@
+{
+  "printed": {
+    "box_cradle": {
+      "volume_error_pct": 0.0005181841614465554,
+      "height_delta_mm": 0.0,
+      "watertight": true,
+      "extent": [
+        100.0,
+        210.0,
+        29.0
+      ],
+      "volume": 188031.55559789977
+    },
+    "carousel_stand": {
+      "volume_error_pct": 0.0028753567611339292,
+      "height_delta_mm": 1.5258789076710855e-06,
+      "watertight": true,
+      "extent": [
+        125.0,
+        112.0,
+        47.099998474121094
+      ],
+      "volume": 418199.86579212605
+    },
+    "feed_cap": {
+      "volume_error_pct": 0.006204570145484922,
+      "height_delta_mm": 3.197442310920451e-14,
+      "watertight": true,
+      "extent": [
+        7.300000190734863,
+        52.0,
+        16.0
+      ],
+      "volume": 3914.53534842524
+    },
+    "feed_coupling": {
+      "volume_error_pct": 0.058728309949207524,
+      "height_delta_mm": 0.0,
+      "watertight": true,
+      "extent": [
+        36.0,
+        35.98881149291992,
+        20.5
+      ],
+      "volume": 14570.791254932441
+    },
+    "feed_screw": {
+      "volume_error_pct": 0.02964031768806219,
+      "height_delta_mm": 0.00021418111232662795,
+      "watertight": true,
+      "extent": [
+        86.0,
+        26.799715042114258,
+        26.79972267150879
+      ],
+      "volume": 19394.71167921361
+    },
+    "feeder_body": {
+      "volume_error_pct": 0.008607485045408758,
+      "height_delta_mm": 0.0,
+      "watertight": true,
+      "extent": [
+        151.0,
+        93.0,
+        68.0
+      ],
+      "volume": 149702.09633541835
+    },
+    "feeder_pedestal": {
+      "volume_error_pct": 6.0014227609705983e-05,
+      "height_delta_mm": 0.0,
+      "watertight": true,
+      "extent": [
+        239.0,
+        164.0,
+        182.0
+      ],
+      "volume": 1019058.1981137635
+    },
+    "feeder_strap": {
+      "volume_error_pct": 0.0012589430165688142,
+      "height_delta_mm": 0.0,
+      "watertight": true,
+      "extent": [
+        14.0,
+        44.0,
+        5.0
+      ],
+      "volume": 2989.207972311253
+    },
+    "funnel_bridge": {
+      "volume_error_pct": 0.0021308683551768404,
+      "height_delta_mm": 0.0,
+      "watertight": true,
+      "extent": [
+        132.0,
+        170.0,
+        70.0
+      ],
+      "volume": 174824.58810521947
+    },
+    "hinged_finger": {
+      "volume_error_pct": 0.009886322700181083,
+      "height_delta_mm": 7.629394502828291e-07,
+      "watertight": true,
+      "extent": [
+        34.236427307128906,
+        67.09086608886719,
+        31.700000762939453
+      ],
+      "volume": 7683.947039349978
+    },
+    "pan": {
+      "volume_error_pct": 0.03653524826836563,
+      "height_delta_mm": 1.5258789005656581e-06,
+      "watertight": true,
+      "extent": [
+        99.0,
+        65.99026489257812,
+        34.900001525878906
+      ],
+      "volume": 39435.70531270413
+    },
+    "pourer_foot_bridge": {
+      "volume_error_pct": 0.0025268204557837848,
+      "height_delta_mm": 1.0490417423625331e-07,
+      "watertight": true,
+      "extent": [
+        39.29999923706055,
+        82.0,
+        3.890000104904175
+      ],
+      "volume": 3515.14858455968
+    },
+    "pourer_shoe": {
+      "volume_error_pct": 0.0006997644757866794,
+      "height_delta_mm": 0.0,
+      "watertight": true,
+      "extent": [
+        148.0,
+        134.0,
+        30.0
+      ],
+      "volume": 259202.11817345896
+    },
+    "rack": {
+      "volume_error_pct": 0.008727142818165667,
+      "height_delta_mm": 7.629394502828291e-07,
+      "watertight": true,
+      "extent": [
+        237.0,
+        152.0,
+        30.200000762939453
+      ],
+      "volume": 318014.0747867295
+    },
+    "scale_base": {
+      "volume_error_pct": 0.000625581627589078,
+      "height_delta_mm": 7.629394502828291e-07,
+      "watertight": true,
+      "extent": [
+        81.0,
+        93.0,
+        36.70000076293945
+      ],
+      "volume": 57229.88531857399
+    },
+    "scale_strap": {
+      "volume_error_pct": 0.0019303120326163992,
+      "height_delta_mm": 0.0,
+      "watertight": true,
+      "extent": [
+        12.0,
+        34.0,
+        4.0
+      ],
+      "volume": 1559.366377849002
+    },
+    "stage_stand": {
+      "volume_error_pct": 0.0028171818529765247,
+      "height_delta_mm": 1.5258789076710855e-06,
+      "watertight": true,
+      "extent": [
+        128.0,
+        125.0,
+        47.099998474121094
+      ],
+      "volume": 426813.86978403124
+    },
+    "stationary_finger": {
+      "volume_error_pct": 0.006221434465325526,
+      "height_delta_mm": 2.713875488780104e-07,
+      "watertight": true,
+      "extent": [
+        97.00373077392578,
+        116.17427825927734,
+        34.9998893737793
+      ],
+      "volume": 27272.048065363906
+    },
+    "swing_plate": {
+      "volume_error_pct": 0.02182421945198243,
+      "height_delta_mm": 7.629394502828291e-07,
+      "watertight": true,
+      "extent": [
+        136.0,
+        170.98458862304688,
+        23.700000762939453
+      ],
+      "volume": 124865.0972473905
+    },
+    "transfer_foot_bridge": {
+      "volume_error_pct": 0.002527388876183423,
+      "height_delta_mm": 1.0490417423625331e-07,
+      "watertight": true,
+      "extent": [
+        39.29999923706055,
+        82.0,
+        3.890000104904175
+      ],
+      "volume": 3515.148584559679
+    },
+    "transfer_shoe": {
+      "volume_error_pct": 0.000947993501632105,
+      "height_delta_mm": 0.0,
+      "watertight": true,
+      "extent": [
+        116.0,
+        134.0,
+        16.0
+      ],
+      "volume": 82989.04362734976
+    },
+    "turntable": {
+      "volume_error_pct": 0.032093646792852315,
+      "height_delta_mm": 3.814697322468419e-07,
+      "watertight": true,
+      "extent": [
+        175.9840545654297,
+        175.9920196533203,
+        25.899999618530273
+      ],
+      "volume": 233353.1419074922
+    }
+  },
+  "pairs_tested_after_broadphase": 178,
+  "penetrations": [],
+  "over_inventory": {},
+  "site_violations": {}
+}

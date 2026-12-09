@@ -1,0 +1,48 @@
+{
+  "rear_pedestal_beam": {
+    "arm_aabb_distance_mm": 33.499995841349985,
+    "held_sphere_distance_mm": 37.37241037402351,
+    "arm_witness": [
+      "transfer",
+      "s2",
+      "gripper"
+    ]
+  },
+  "pedestal_return": {
+    "arm_aabb_distance_mm": 107.81254759010505,
+    "held_sphere_distance_mm": 81.48860576280987,
+    "arm_witness": [
+      "transfer",
+      "s2",
+      "gripper"
+    ]
+  },
+  "pedestal_upright": {
+    "arm_aabb_distance_mm": 74.14006712315152,
+    "held_sphere_distance_mm": 61.109275066920084,
+    "arm_witness": [
+      "transfer",
+      "s2",
+      "gripper"
+    ]
+  },
+  "cradle_screw_A": {
+    "arm_aabb_distance_mm": 40.92293782642349,
+    "held_sphere_distance_mm": 83.78301373979014,
+    "arm_witness": [
+      "pourer",
+      "s4",
+      "gripper"
+    ]
+  },
+  "cradle_screw_B": {
+    "arm_aabb_distance_mm": 60.387708257088555,
+    "held_sphere_distance_mm": 128.3872842404743,
+    "arm_witness": [
+      "pourer",
+      "s4",
+      "gripper"
+    ]
+  },
+  "base_displacement_bound_mm": 6.375323655978104
+}

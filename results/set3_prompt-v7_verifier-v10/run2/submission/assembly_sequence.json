@@ -1,0 +1,2286 @@
+{
+ "steps": [
+  {
+   "name": "Fit spine0",
+   "scope": "spine0_preload",
+   "add": [
+    "spine0"
+   ],
+   "insert_dir": {
+    "spine0": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit elbow1b_T",
+   "scope": "spine0_preload",
+   "add": [
+    "elbow1b_T"
+   ],
+   "insert_dir": {
+    "elbow1b_T": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Fit carouseltab1_T",
+   "scope": "spine0_preload",
+   "add": [
+    "carouseltab1_T"
+   ],
+   "insert_dir": {
+    "carouseltab1_T": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Fit carouseltab0_T",
+   "scope": "spine0_preload",
+   "add": [
+    "carouseltab0_T"
+   ],
+   "insert_dir": {
+    "carouseltab0_T": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Fit metertab1_T",
+   "scope": "spine0_preload",
+   "add": [
+    "metertab1_T"
+   ],
+   "insert_dir": {
+    "metertab1_T": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Fit metertab0_T",
+   "scope": "spine0_preload",
+   "add": [
+    "metertab0_T"
+   ],
+   "insert_dir": {
+    "metertab0_T": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Fit elbow0b_T",
+   "scope": "spine0_preload",
+   "add": [
+    "elbow0b_T"
+   ],
+   "insert_dir": {
+    "elbow0b_T": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Mount spine0_preload",
+   "scope": "bench",
+   "mount": "spine0_preload",
+   "add": [],
+   "insert_dir": {
+    "spine0_preload": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit spine1",
+   "scope": "spine1_preload",
+   "add": [
+    "spine1"
+   ],
+   "insert_dir": {
+    "spine1": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit elbow4b_T",
+   "scope": "spine1_preload",
+   "add": [
+    "elbow4b_T"
+   ],
+   "insert_dir": {
+    "elbow4b_T": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Fit elbow3b_T",
+   "scope": "spine1_preload",
+   "add": [
+    "elbow3b_T"
+   ],
+   "insert_dir": {
+    "elbow3b_T": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Fit elbow2b_T",
+   "scope": "spine1_preload",
+   "add": [
+    "elbow2b_T"
+   ],
+   "insert_dir": {
+    "elbow2b_T": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Mount spine1_preload",
+   "scope": "bench",
+   "mount": "spine1_preload",
+   "add": [],
+   "insert_dir": {
+    "spine1_preload": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit runner0",
+   "scope": "runner0_preload",
+   "add": [
+    "runner0"
+   ],
+   "insert_dir": {
+    "runner0": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit elbow0a_T",
+   "scope": "runner0_preload",
+   "add": [
+    "elbow0a_T"
+   ],
+   "insert_dir": {
+    "elbow0a_T": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Fit transferhold1_T",
+   "scope": "runner0_preload",
+   "add": [
+    "transferhold1_T"
+   ],
+   "insert_dir": {
+    "transferhold1_T": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Fit transferhold0_T",
+   "scope": "runner0_preload",
+   "add": [
+    "transferhold0_T"
+   ],
+   "insert_dir": {
+    "transferhold0_T": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Fit traytab1_T",
+   "scope": "runner0_preload",
+   "add": [
+    "traytab1_T"
+   ],
+   "insert_dir": {
+    "traytab1_T": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Fit traytab0_T",
+   "scope": "runner0_preload",
+   "add": [
+    "traytab0_T"
+   ],
+   "insert_dir": {
+    "traytab0_T": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Mount runner0_preload",
+   "scope": "bench",
+   "mount": "runner0_preload",
+   "add": [],
+   "insert_dir": {
+    "runner0_preload": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit runner1",
+   "scope": "runner1_preload",
+   "add": [
+    "runner1"
+   ],
+   "insert_dir": {
+    "runner1": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit elbow2a_T",
+   "scope": "runner1_preload",
+   "add": [
+    "elbow2a_T"
+   ],
+   "insert_dir": {
+    "elbow2a_T": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Fit elbow1a_T",
+   "scope": "runner1_preload",
+   "add": [
+    "elbow1a_T"
+   ],
+   "insert_dir": {
+    "elbow1a_T": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Fit racktab0_T",
+   "scope": "runner1_preload",
+   "add": [
+    "racktab0_T"
+   ],
+   "insert_dir": {
+    "racktab0_T": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Fit scalefoot1_T",
+   "scope": "runner1_preload",
+   "add": [
+    "scalefoot1_T"
+   ],
+   "insert_dir": {
+    "scalefoot1_T": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Fit scalefoot0_T",
+   "scope": "runner1_preload",
+   "add": [
+    "scalefoot0_T"
+   ],
+   "insert_dir": {
+    "scalefoot0_T": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Mount runner1_preload",
+   "scope": "bench",
+   "mount": "runner1_preload",
+   "add": [],
+   "insert_dir": {
+    "runner1_preload": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit runner2",
+   "scope": "runner2_preload",
+   "add": [
+    "runner2"
+   ],
+   "insert_dir": {
+    "runner2": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit elbow3a_T",
+   "scope": "runner2_preload",
+   "add": [
+    "elbow3a_T"
+   ],
+   "insert_dir": {
+    "elbow3a_T": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Fit racktab1_T",
+   "scope": "runner2_preload",
+   "add": [
+    "racktab1_T"
+   ],
+   "insert_dir": {
+    "racktab1_T": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Fit stagetab1_T",
+   "scope": "runner2_preload",
+   "add": [
+    "stagetab1_T"
+   ],
+   "insert_dir": {
+    "stagetab1_T": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Fit stagetab0_T",
+   "scope": "runner2_preload",
+   "add": [
+    "stagetab0_T"
+   ],
+   "insert_dir": {
+    "stagetab0_T": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Mount runner2_preload",
+   "scope": "bench",
+   "mount": "runner2_preload",
+   "add": [],
+   "insert_dir": {
+    "runner2_preload": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit runner3",
+   "scope": "runner3_preload",
+   "add": [
+    "runner3"
+   ],
+   "insert_dir": {
+    "runner3": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit elbow4a_T",
+   "scope": "runner3_preload",
+   "add": [
+    "elbow4a_T"
+   ],
+   "insert_dir": {
+    "elbow4a_T": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Fit pourerhold0_T",
+   "scope": "runner3_preload",
+   "add": [
+    "pourerhold0_T"
+   ],
+   "insert_dir": {
+    "pourerhold0_T": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Fit pourerhold1_T",
+   "scope": "runner3_preload",
+   "add": [
+    "pourerhold1_T"
+   ],
+   "insert_dir": {
+    "pourerhold1_T": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "Mount runner3_preload",
+   "scope": "bench",
+   "mount": "runner3_preload",
+   "add": [],
+   "insert_dir": {
+    "runner3_preload": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install elbow0",
+   "scope": "bench",
+   "add": [
+    "elbow0"
+   ],
+   "insert_dir": {
+    "elbow0": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install elbow0a",
+   "scope": "bench",
+   "add": [
+    "elbow0a"
+   ],
+   "insert_dir": {
+    "elbow0a": [
+     1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install elbow0b",
+   "scope": "bench",
+   "add": [
+    "elbow0b"
+   ],
+   "insert_dir": {
+    "elbow0b": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install elbow1",
+   "scope": "bench",
+   "add": [
+    "elbow1"
+   ],
+   "insert_dir": {
+    "elbow1": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install elbow1a",
+   "scope": "bench",
+   "add": [
+    "elbow1a"
+   ],
+   "insert_dir": {
+    "elbow1a": [
+     1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install elbow1b",
+   "scope": "bench",
+   "add": [
+    "elbow1b"
+   ],
+   "insert_dir": {
+    "elbow1b": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install elbow2",
+   "scope": "bench",
+   "add": [
+    "elbow2"
+   ],
+   "insert_dir": {
+    "elbow2": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install elbow2a",
+   "scope": "bench",
+   "add": [
+    "elbow2a"
+   ],
+   "insert_dir": {
+    "elbow2a": [
+     -1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install elbow2b",
+   "scope": "bench",
+   "add": [
+    "elbow2b"
+   ],
+   "insert_dir": {
+    "elbow2b": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install elbow3",
+   "scope": "bench",
+   "add": [
+    "elbow3"
+   ],
+   "insert_dir": {
+    "elbow3": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install elbow3a",
+   "scope": "bench",
+   "add": [
+    "elbow3a"
+   ],
+   "insert_dir": {
+    "elbow3a": [
+     -1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install elbow3b",
+   "scope": "bench",
+   "add": [
+    "elbow3b"
+   ],
+   "insert_dir": {
+    "elbow3b": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install elbow4",
+   "scope": "bench",
+   "add": [
+    "elbow4"
+   ],
+   "insert_dir": {
+    "elbow4": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install elbow4a",
+   "scope": "bench",
+   "add": [
+    "elbow4a"
+   ],
+   "insert_dir": {
+    "elbow4a": [
+     1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install elbow4b",
+   "scope": "bench",
+   "add": [
+    "elbow4b"
+   ],
+   "insert_dir": {
+    "elbow4b": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install clamp0",
+   "scope": "bench",
+   "add": [
+    "clamp0"
+   ],
+   "insert_dir": {
+    "clamp0": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install clamp1",
+   "scope": "bench",
+   "add": [
+    "clamp1"
+   ],
+   "insert_dir": {
+    "clamp1": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install pourer_foot",
+   "scope": "pourer_foot_unit",
+   "add": [
+    "pourer_foot"
+   ],
+   "insert_dir": {
+    "pourer_foot": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install arm:pourer",
+   "scope": "pourer_foot_unit",
+   "add": [
+    "arm:pourer"
+   ],
+   "insert_dir": {
+    "arm:pourer": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install pourerpin0_N",
+   "scope": "pourer_foot_unit",
+   "add": [
+    "pourerpin0_N"
+   ],
+   "insert_dir": {
+    "pourerpin0_N": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "name": "Install pourerpin0",
+   "scope": "pourer_foot_unit",
+   "add": [
+    "pourerpin0"
+   ],
+   "insert_dir": {
+    "pourerpin0": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install pourerpin1_N",
+   "scope": "pourer_foot_unit",
+   "add": [
+    "pourerpin1_N"
+   ],
+   "insert_dir": {
+    "pourerpin1_N": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install pourerpin1",
+   "scope": "pourer_foot_unit",
+   "add": [
+    "pourerpin1"
+   ],
+   "insert_dir": {
+    "pourerpin1": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "name": "Fit pourer_foot_unit",
+   "scope": "bench",
+   "mount": "pourer_foot_unit",
+   "add": [],
+   "insert_dir": {
+    "pourer_foot_unit": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install pourerhold0",
+   "scope": "bench",
+   "add": [
+    "pourerhold0"
+   ],
+   "insert_dir": {
+    "pourerhold0": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install pourerhold1",
+   "scope": "bench",
+   "add": [
+    "pourerhold1"
+   ],
+   "insert_dir": {
+    "pourerhold1": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install transfer_foot",
+   "scope": "transfer_foot_unit",
+   "add": [
+    "transfer_foot"
+   ],
+   "insert_dir": {
+    "transfer_foot": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install arm:transfer",
+   "scope": "transfer_foot_unit",
+   "add": [
+    "arm:transfer"
+   ],
+   "insert_dir": {
+    "arm:transfer": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install transferpin0_N",
+   "scope": "transfer_foot_unit",
+   "add": [
+    "transferpin0_N"
+   ],
+   "insert_dir": {
+    "transferpin0_N": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "name": "Install transferpin0",
+   "scope": "transfer_foot_unit",
+   "add": [
+    "transferpin0"
+   ],
+   "insert_dir": {
+    "transferpin0": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install transferpin1_N",
+   "scope": "transfer_foot_unit",
+   "add": [
+    "transferpin1_N"
+   ],
+   "insert_dir": {
+    "transferpin1_N": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install transferpin1",
+   "scope": "transfer_foot_unit",
+   "add": [
+    "transferpin1"
+   ],
+   "insert_dir": {
+    "transferpin1": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "name": "Fit transfer_foot_unit",
+   "scope": "bench",
+   "mount": "transfer_foot_unit",
+   "add": [],
+   "insert_dir": {
+    "transfer_foot_unit": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install transferhold0",
+   "scope": "bench",
+   "add": [
+    "transferhold0"
+   ],
+   "insert_dir": {
+    "transferhold0": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install transferhold1",
+   "scope": "bench",
+   "add": [
+    "transferhold1"
+   ],
+   "insert_dir": {
+    "transferhold1": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install carousel_cassette",
+   "scope": "carousel_drive",
+   "add": [
+    "carousel_cassette"
+   ],
+   "insert_dir": {
+    "carousel_cassette": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install carousel_motor",
+   "scope": "carousel_drive",
+   "add": [
+    "carousel_motor"
+   ],
+   "insert_dir": {
+    "carousel_motor": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install carouselear0_N",
+   "scope": "carousel_drive",
+   "add": [
+    "carouselear0_N"
+   ],
+   "insert_dir": {
+    "carouselear0_N": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install carouselear0",
+   "scope": "carousel_drive",
+   "add": [
+    "carouselear0"
+   ],
+   "insert_dir": {
+    "carouselear0": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install carouselear1_N",
+   "scope": "carousel_drive",
+   "add": [
+    "carouselear1_N"
+   ],
+   "insert_dir": {
+    "carouselear1_N": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install carouselear1",
+   "scope": "carousel_drive",
+   "add": [
+    "carouselear1"
+   ],
+   "insert_dir": {
+    "carouselear1": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install carousel_bearing",
+   "scope": "carousel_drive",
+   "add": [
+    "carousel_bearing"
+   ],
+   "insert_dir": {
+    "carousel_bearing": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit carousel_drive",
+   "scope": "bench",
+   "mount": "carousel_drive",
+   "add": [],
+   "insert_dir": {
+    "carousel_drive": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install carouseltab0",
+   "scope": "bench",
+   "add": [
+    "carouseltab0"
+   ],
+   "insert_dir": {
+    "carouseltab0": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install carouseltab1",
+   "scope": "bench",
+   "add": [
+    "carouseltab1"
+   ],
+   "insert_dir": {
+    "carouseltab1": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install rack",
+   "scope": "bench",
+   "add": [
+    "rack"
+   ],
+   "insert_dir": {
+    "rack": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install racktab0",
+   "scope": "bench",
+   "add": [
+    "racktab0"
+   ],
+   "insert_dir": {
+    "racktab0": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install racktab1",
+   "scope": "bench",
+   "add": [
+    "racktab1"
+   ],
+   "insert_dir": {
+    "racktab1": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install scale_tower",
+   "scope": "bench",
+   "add": [
+    "scale_tower"
+   ],
+   "insert_dir": {
+    "scale_tower": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install scalefoot0",
+   "scope": "bench",
+   "add": [
+    "scalefoot0"
+   ],
+   "insert_dir": {
+    "scalefoot0": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install scalefoot1",
+   "scope": "bench",
+   "add": [
+    "scalefoot1"
+   ],
+   "insert_dir": {
+    "scalefoot1": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit live_shoe",
+   "scope": "weighing_head",
+   "add": [
+    "live_shoe"
+   ],
+   "insert_dir": {
+    "live_shoe": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit scale_bar",
+   "scope": "weighing_head",
+   "add": [
+    "scale_bar"
+   ],
+   "insert_dir": {
+    "scale_bar": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit pan",
+   "scope": "weighing_head",
+   "add": [
+    "pan"
+   ],
+   "insert_dir": {
+    "pan": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit liveshoe0_N",
+   "scope": "weighing_head",
+   "add": [
+    "liveshoe0_N"
+   ],
+   "insert_dir": {
+    "liveshoe0_N": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "name": "Fit liveshoe0",
+   "scope": "weighing_head",
+   "add": [
+    "liveshoe0"
+   ],
+   "insert_dir": {
+    "liveshoe0": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit liveshoe1_N",
+   "scope": "weighing_head",
+   "add": [
+    "liveshoe1_N"
+   ],
+   "insert_dir": {
+    "liveshoe1_N": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "name": "Fit liveshoe1",
+   "scope": "weighing_head",
+   "add": [
+    "liveshoe1"
+   ],
+   "insert_dir": {
+    "liveshoe1": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Mount weighing_head",
+   "scope": "bench",
+   "mount": "weighing_head",
+   "add": [],
+   "insert_dir": {
+    "weighing_head": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install scale_cap",
+   "scope": "bench",
+   "add": [
+    "scale_cap"
+   ],
+   "insert_dir": {
+    "scale_cap": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install scalecap0_N",
+   "scope": "bench",
+   "add": [
+    "scalecap0_N"
+   ],
+   "insert_dir": {
+    "scalecap0_N": [
+     1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install scalecap0",
+   "scope": "bench",
+   "add": [
+    "scalecap0"
+   ],
+   "insert_dir": {
+    "scalecap0": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install scalecap1_N",
+   "scope": "bench",
+   "add": [
+    "scalecap1_N"
+   ],
+   "insert_dir": {
+    "scalecap1_N": [
+     -1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install scalecap1",
+   "scope": "bench",
+   "add": [
+    "scalecap1"
+   ],
+   "insert_dir": {
+    "scalecap1": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install electronics_tray",
+   "scope": "bench",
+   "add": [
+    "electronics_tray"
+   ],
+   "insert_dir": {
+    "electronics_tray": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install controller",
+   "scope": "bench",
+   "add": [
+    "controller"
+   ],
+   "insert_dir": {
+    "controller": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install traytab0",
+   "scope": "bench",
+   "add": [
+    "traytab0"
+   ],
+   "insert_dir": {
+    "traytab0": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install traytab1",
+   "scope": "bench",
+   "add": [
+    "traytab1"
+   ],
+   "insert_dir": {
+    "traytab1": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit carousel_horn",
+   "scope": "carousel_rotor",
+   "add": [
+    "carousel_horn"
+   ],
+   "insert_dir": {
+    "carousel_horn": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit wheel",
+   "scope": "carousel_rotor",
+   "add": [
+    "wheel"
+   ],
+   "insert_dir": {
+    "wheel": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit carouseldisc0",
+   "scope": "carousel_rotor",
+   "add": [
+    "carouseldisc0"
+   ],
+   "insert_dir": {
+    "carouseldisc0": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit carouseldisc1",
+   "scope": "carousel_rotor",
+   "add": [
+    "carouseldisc1"
+   ],
+   "insert_dir": {
+    "carouseldisc1": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit carouseldisc2",
+   "scope": "carousel_rotor",
+   "add": [
+    "carouseldisc2"
+   ],
+   "insert_dir": {
+    "carouseldisc2": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit carouseldisc3",
+   "scope": "carousel_rotor",
+   "add": [
+    "carouseldisc3"
+   ],
+   "insert_dir": {
+    "carouseldisc3": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Mount carousel_rotor",
+   "scope": "bench",
+   "mount": "carousel_rotor",
+   "add": [],
+   "insert_dir": {
+    "carousel_rotor": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install stage_cassette",
+   "scope": "stage_drive",
+   "add": [
+    "stage_cassette"
+   ],
+   "insert_dir": {
+    "stage_cassette": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install stage_motor",
+   "scope": "stage_drive",
+   "add": [
+    "stage_motor"
+   ],
+   "insert_dir": {
+    "stage_motor": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install stageear0_N",
+   "scope": "stage_drive",
+   "add": [
+    "stageear0_N"
+   ],
+   "insert_dir": {
+    "stageear0_N": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install stageear0",
+   "scope": "stage_drive",
+   "add": [
+    "stageear0"
+   ],
+   "insert_dir": {
+    "stageear0": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install stageear1_N",
+   "scope": "stage_drive",
+   "add": [
+    "stageear1_N"
+   ],
+   "insert_dir": {
+    "stageear1_N": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install stageear1",
+   "scope": "stage_drive",
+   "add": [
+    "stageear1"
+   ],
+   "insert_dir": {
+    "stageear1": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install stage_bearing",
+   "scope": "stage_drive",
+   "add": [
+    "stage_bearing"
+   ],
+   "insert_dir": {
+    "stage_bearing": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit stage_drive",
+   "scope": "bench",
+   "mount": "stage_drive",
+   "add": [],
+   "insert_dir": {
+    "stage_drive": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install stagetab0",
+   "scope": "bench",
+   "add": [
+    "stagetab0"
+   ],
+   "insert_dir": {
+    "stagetab0": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install stagetab1",
+   "scope": "bench",
+   "add": [
+    "stagetab1"
+   ],
+   "insert_dir": {
+    "stagetab1": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit stage_horn",
+   "scope": "stage_rotor",
+   "add": [
+    "stage_horn"
+   ],
+   "insert_dir": {
+    "stage_horn": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit swing",
+   "scope": "stage_rotor",
+   "add": [
+    "swing"
+   ],
+   "insert_dir": {
+    "swing": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit stagedisc0",
+   "scope": "stage_rotor",
+   "add": [
+    "stagedisc0"
+   ],
+   "insert_dir": {
+    "stagedisc0": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit stagedisc1",
+   "scope": "stage_rotor",
+   "add": [
+    "stagedisc1"
+   ],
+   "insert_dir": {
+    "stagedisc1": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit stagedisc2",
+   "scope": "stage_rotor",
+   "add": [
+    "stagedisc2"
+   ],
+   "insert_dir": {
+    "stagedisc2": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Fit stagedisc3",
+   "scope": "stage_rotor",
+   "add": [
+    "stagedisc3"
+   ],
+   "insert_dir": {
+    "stagedisc3": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Mount stage_rotor",
+   "scope": "bench",
+   "mount": "stage_rotor",
+   "add": [],
+   "insert_dir": {
+    "stage_rotor": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install flask",
+   "scope": "bench",
+   "add": [
+    "flask"
+   ],
+   "insert_dir": {
+    "flask": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install funnel_yoke",
+   "scope": "bench",
+   "add": [
+    "funnel_yoke"
+   ],
+   "insert_dir": {
+    "funnel_yoke": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install cup1",
+   "scope": "bench",
+   "add": [
+    "cup1"
+   ],
+   "insert_dir": {
+    "cup1": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install cup2",
+   "scope": "bench",
+   "add": [
+    "cup2"
+   ],
+   "insert_dir": {
+    "cup2": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install cup3",
+   "scope": "bench",
+   "add": [
+    "cup3"
+   ],
+   "insert_dir": {
+    "cup3": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install cup4",
+   "scope": "bench",
+   "add": [
+    "cup4"
+   ],
+   "insert_dir": {
+    "cup4": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install meter_body",
+   "scope": "bench",
+   "add": [
+    "meter_body"
+   ],
+   "insert_dir": {
+    "meter_body": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install metertab0",
+   "scope": "bench",
+   "add": [
+    "metertab0"
+   ],
+   "insert_dir": {
+    "metertab0": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install metertab1",
+   "scope": "bench",
+   "add": [
+    "metertab1"
+   ],
+   "insert_dir": {
+    "metertab1": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install auger_motor",
+   "scope": "bench",
+   "add": [
+    "auger_motor"
+   ],
+   "insert_dir": {
+    "auger_motor": [
+     -1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install meterear0_N",
+   "scope": "bench",
+   "add": [
+    "meterear0_N"
+   ],
+   "insert_dir": {
+    "meterear0_N": [
+     1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install meterear0",
+   "scope": "bench",
+   "add": [
+    "meterear0"
+   ],
+   "insert_dir": {
+    "meterear0": [
+     -1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install meterear1_N",
+   "scope": "bench",
+   "add": [
+    "meterear1_N"
+   ],
+   "insert_dir": {
+    "meterear1_N": [
+     1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install meterear1",
+   "scope": "bench",
+   "add": [
+    "meterear1"
+   ],
+   "insert_dir": {
+    "meterear1": [
+     -1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Fit auger_horn",
+   "scope": "meter_rotor",
+   "add": [
+    "auger_horn"
+   ],
+   "insert_dir": {
+    "auger_horn": [
+     -1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Fit meter_dog",
+   "scope": "meter_rotor",
+   "add": [
+    "meter_dog"
+   ],
+   "insert_dir": {
+    "meter_dog": [
+     -1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Fit meterdisc0",
+   "scope": "meter_rotor",
+   "add": [
+    "meterdisc0"
+   ],
+   "insert_dir": {
+    "meterdisc0": [
+     -1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Fit meterdisc1",
+   "scope": "meter_rotor",
+   "add": [
+    "meterdisc1"
+   ],
+   "insert_dir": {
+    "meterdisc1": [
+     -1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Fit meterdisc2",
+   "scope": "meter_rotor",
+   "add": [
+    "meterdisc2"
+   ],
+   "insert_dir": {
+    "meterdisc2": [
+     -1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Fit meterdisc3",
+   "scope": "meter_rotor",
+   "add": [
+    "meterdisc3"
+   ],
+   "insert_dir": {
+    "meterdisc3": [
+     -1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Fit dogpin_N",
+   "scope": "meter_rotor",
+   "add": [
+    "dogpin_N"
+   ],
+   "insert_dir": {
+    "dogpin_N": [
+     -1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Fit meter_screw",
+   "scope": "meter_rotor",
+   "add": [
+    "meter_screw"
+   ],
+   "insert_dir": {
+    "meter_screw": [
+     -1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Fit dogpin",
+   "scope": "meter_rotor",
+   "add": [
+    "dogpin"
+   ],
+   "insert_dir": {
+    "dogpin": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Mount meter_rotor",
+   "scope": "bench",
+   "mount": "meter_rotor",
+   "add": [],
+   "insert_dir": {
+    "meter_rotor": [
+     -1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install meter_tube",
+   "scope": "bench",
+   "add": [
+    "meter_tube"
+   ],
+   "insert_dir": {
+    "meter_tube": [
+     -1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install tubetab0_N",
+   "scope": "bench",
+   "add": [
+    "tubetab0_N"
+   ],
+   "insert_dir": {
+    "tubetab0_N": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install tubetab0",
+   "scope": "bench",
+   "add": [
+    "tubetab0"
+   ],
+   "insert_dir": {
+    "tubetab0": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install tubetab1_N",
+   "scope": "bench",
+   "add": [
+    "tubetab1_N"
+   ],
+   "insert_dir": {
+    "tubetab1_N": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Install tubetab1",
+   "scope": "bench",
+   "add": [
+    "tubetab1"
+   ],
+   "insert_dir": {
+    "tubetab1": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install feed_bin",
+   "scope": "bench",
+   "add": [
+    "feed_bin"
+   ],
+   "insert_dir": {
+    "feed_bin": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install dev",
+   "scope": "bench",
+   "add": [
+    "dev"
+   ],
+   "insert_dir": {
+    "dev": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install water",
+   "scope": "bench",
+   "add": [
+    "water"
+   ],
+   "insert_dir": {
+    "water": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install soap",
+   "scope": "bench",
+   "add": [
+    "soap"
+   ],
+   "insert_dir": {
+    "soap": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "name": "Install funnel",
+   "scope": "bench",
+   "add": [
+    "funnel"
+   ],
+   "insert_dir": {
+    "funnel": [
+     0,
+     0,
+     -1
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+  "cases": 81,
+  "max_axis_grasp_offset_mm": [
+    7.6996059758568745,
+    [
+      [
+        [
+          -2.0,
+          2.0,
+          -0.5
+        ],
+        [
+          2.0,
+          2.0,
+          0.5
+        ]
+      ],
+      4,
+      5.02,
+      "pourer",
+      "P1"
+    ]
+  ],
+  "witness_jaw_surface_gaps_mm": {
+    "fixed_cup_jaw": 6.21115325571277,
+    "pivot_cup_jaw": 0.0
+  },
+  "max_release_center_offset_mm": [
+    1.7779486059745486,
+    [
+      [
+        [
+          -2.0,
+          2.0,
+          -0.5
+        ],
+        [
+          2.0,
+          2.0,
+          0.5
+        ]
+      ],
+      4,
+      29.0,
+      "pourer",
+      "P1"
+    ]
+  ],
+  "max_pour_end_lip_error_mm": [
+    10.601264724416362,
+    [
+      [
+        [
+          -2.0,
+          2.0,
+          -0.5
+        ],
+        [
+          2.0,
+          2.0,
+          0.5
+        ]
+      ],
+      3,
+      15.66,
+      "pourer",
+      "developer"
+    ]
+  ],
+  "scale_radial_play_mm": 1.9
+}

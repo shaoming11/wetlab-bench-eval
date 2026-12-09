@@ -1,0 +1,116 @@
+[
+  {
+    "seed_replay": 0,
+    "worst": {
+      "step": "s3",
+      "t": 18.8,
+      "object": "developer",
+      "target": "P1",
+      "margin": -27.52216133857005,
+      "tilt": 0.0
+    },
+    "minimum_margin_after_1deg": 27.040894774473372,
+    "negative_samples": [
+      {
+        "step": "s3",
+        "t": 18.8,
+        "object": "developer",
+        "target": "P1",
+        "margin": -27.52216133857005,
+        "tilt": 0.0
+      },
+      {
+        "step": "s4",
+        "t": 21.6,
+        "object": "P1",
+        "target": "funnel",
+        "margin": -4.789206948958494,
+        "tilt": 0.0
+      },
+      {
+        "step": "s7",
+        "t": 21.6,
+        "object": "P2",
+        "target": "funnel",
+        "margin": -3.7980767055078317,
+        "tilt": 0.0
+      }
+    ]
+  },
+  {
+    "seed_replay": 1,
+    "worst": {
+      "step": "s3",
+      "t": 18.8,
+      "object": "developer",
+      "target": "P1",
+      "margin": -26.233726151041346,
+      "tilt": 0.0
+    },
+    "minimum_margin_after_1deg": 25.790204074895357,
+    "negative_samples": [
+      {
+        "step": "s3",
+        "t": 18.8,
+        "object": "developer",
+        "target": "P1",
+        "margin": -26.233726151041346,
+        "tilt": 0.0
+      },
+      {
+        "step": "s4",
+        "t": 21.6,
+        "object": "P1",
+        "target": "funnel",
+        "margin": -6.075027547307229,
+        "tilt": 0.0
+      },
+      {
+        "step": "s7",
+        "t": 21.6,
+        "object": "P2",
+        "target": "funnel",
+        "margin": -5.213796174973538,
+        "tilt": 0.0
+      }
+    ]
+  },
+  {
+    "seed_replay": 2,
+    "worst": {
+      "step": "s3",
+      "t": 18.8,
+      "object": "developer",
+      "target": "P1",
+      "margin": -28.61539379607097,
+      "tilt": 0.0
+    },
+    "minimum_margin_after_1deg": 26.08599501090676,
+    "negative_samples": [
+      {
+        "step": "s3",
+        "t": 18.8,
+        "object": "developer",
+        "target": "P1",
+        "margin": -28.61539379607097,
+        "tilt": 0.0
+      },
+      {
+        "step": "s4",
+        "t": 21.6,
+        "object": "P1",
+        "target": "funnel",
+        "margin": -4.736822779988707,
+        "tilt": 0.0
+      },
+      {
+        "step": "s7",
+        "t": 21.6,
+        "object": "P2",
+        "target": "funnel",
+        "margin": -3.8346401907681766,
+        "tilt": 0.0
+      }
+    ]
+  }
+]

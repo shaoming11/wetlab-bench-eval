@@ -1,0 +1,22 @@
+{
+  "funnel_bridge": {
+    "peak_von_mises_MPa": {
+      "x": 17.932005026848366,
+      "y": 51.531232464794805
+    },
+    "factored_force_N": 100,
+    "tetrahedra": 7127,
+    "fixed_nodes": 56,
+    "loaded_nodes": 176
+  },
+  "feeder_shell": {
+    "peak_von_mises_MPa": {
+      "x": 29.46225570327737,
+      "y": 68.08801956725206
+    },
+    "factored_force_N": 100,
+    "tetrahedra": 31421,
+    "fixed_nodes": 40,
+    "loaded_nodes": 152
+  }
+}

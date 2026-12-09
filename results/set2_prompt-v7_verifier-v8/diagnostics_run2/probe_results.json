@@ -1,0 +1,192 @@
+{
+  "insertion": {
+    "direction": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "passed": false,
+    "blocker": "scale_foot",
+    "offset_mm": 5.0,
+    "interference_mm3": 540.0
+  },
+  "exact_volumes": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0,
+    "5": 540.0,
+    "10": 540.0
+  },
+  "graph": {
+    "pan": {
+      "neighbors": [
+        "sense_strap"
+      ],
+      "component": [
+        "pan",
+        "sense_strap"
+      ]
+    },
+    "sense_strap": {
+      "neighbors": [
+        "pan"
+      ],
+      "component": [
+        "pan",
+        "sense_strap"
+      ]
+    },
+    "weigh_cell": {
+      "neighbors": [
+        "scale_foot"
+      ],
+      "component": [
+        "arm:pourer",
+        "arm:transfer",
+        "auger_bed",
+        "auger_horn",
+        "auger_motor",
+        "carousel_bed",
+        "carousel_horn",
+        "carousel_motor",
+        "clamp_aux",
+        "clamp_left",
+        "clamp_right",
+        "cross_left",
+        "cross_right",
+        "drive_dog",
+        "electronics_tray",
+        "enclosure",
+        "feed_head",
+        "fixed_strap",
+        "flask_sled",
+        "flight",
+        "funnel_bridge",
+        "mast",
+        "mast_shoe",
+        "pourer_pallet",
+        "rack",
+        "rotor",
+        "runner_aux",
+        "runner_left",
+        "runner_right",
+        "scale_foot",
+        "splice_left",
+        "splice_right",
+        "stage_bed",
+        "stage_horn",
+        "stage_motor",
+        "table",
+        "transfer_pallet",
+        "weigh_cell"
+      ]
+    },
+    "scale_foot": {
+      "neighbors": [
+        "cross_left",
+        "cross_right",
+        "fixed_strap",
+        "weigh_cell"
+      ],
+      "component": [
+        "arm:pourer",
+        "arm:transfer",
+        "auger_bed",
+        "auger_horn",
+        "auger_motor",
+        "carousel_bed",
+        "carousel_horn",
+        "carousel_motor",
+        "clamp_aux",
+        "clamp_left",
+        "clamp_right",
+        "cross_left",
+        "cross_right",
+        "drive_dog",
+        "electronics_tray",
+        "enclosure",
+        "feed_head",
+        "fixed_strap",
+        "flask_sled",
+        "flight",
+        "funnel_bridge",
+        "mast",
+        "mast_shoe",
+        "pourer_pallet",
+        "rack",
+        "rotor",
+        "runner_aux",
+        "runner_left",
+        "runner_right",
+        "scale_foot",
+        "splice_left",
+        "splice_right",
+        "stage_bed",
+        "stage_horn",
+        "stage_motor",
+        "table",
+        "transfer_pallet",
+        "weigh_cell"
+      ]
+    },
+    "fixed_strap": {
+      "neighbors": [
+        "scale_foot"
+      ],
+      "component": [
+        "arm:pourer",
+        "arm:transfer",
+        "auger_bed",
+        "auger_horn",
+        "auger_motor",
+        "carousel_bed",
+        "carousel_horn",
+        "carousel_motor",
+        "clamp_aux",
+        "clamp_left",
+        "clamp_right",
+        "cross_left",
+        "cross_right",
+        "drive_dog",
+        "electronics_tray",
+        "enclosure",
+        "feed_head",
+        "fixed_strap",
+        "flask_sled",
+        "flight",
+        "funnel_bridge",
+        "mast",
+        "mast_shoe",
+        "pourer_pallet",
+        "rack",
+        "rotor",
+        "runner_aux",
+        "runner_left",
+        "runner_right",
+        "scale_foot",
+        "splice_left",
+        "splice_right",
+        "stage_bed",
+        "stage_horn",
+        "stage_motor",
+        "table",
+        "transfer_pallet",
+        "weigh_cell"
+      ]
+    }
+  },
+  "clearance": {
+    "min_clear": 0.0,
+    "min_pair": "transfer:gripper x P2",
+    "min_at": [
+      "s2",
+      6.76
+    ],
+    "contacts": 4
+  },
+  "developer_pair": [
+    0.27,
+    "s6",
+    5.3
+  ]
+}

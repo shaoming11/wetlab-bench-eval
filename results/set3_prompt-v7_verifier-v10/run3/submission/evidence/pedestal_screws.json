@@ -1,0 +1,12 @@
+{
+  "feeder_pedestal_rail_1": {
+    "part": "fasteners/SHCS_ISO4762_M5x20",
+    "bearing_face_height": 34.4,
+    "common_volume_mm3": 0.0
+  },
+  "feeder_pedestal_rail_2": {
+    "part": "fasteners/SHCS_ISO4762_M5x20",
+    "bearing_face_height": 34.4,
+    "common_volume_mm3": 0.0
+  }
+}

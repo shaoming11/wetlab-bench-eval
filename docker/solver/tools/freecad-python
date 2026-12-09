@@ -1,0 +1,4 @@
+#!/bin/sh
+# Debian's FreeCAD bindings are outside the ordinary Python import path.
+export PYTHONPATH="/usr/lib/freecad-python3/lib:/usr/lib/freecad/Mod:/usr/share/freecad/Mod${PYTHONPATH:+:$PYTHONPATH}"
+exec /opt/wetlab-venv/bin/python "$@"

@@ -1,0 +1,711 @@
+{
+  "angle_increment_deg": 6,
+  "test": "Real short-leg key at first thread contact. Each certified interval is subdivided until an FCL distance lower bound exceeds the maximum rigid point motion. Axial insertion and withdrawal checked at the arc endpoints. Excludes the screw itself. Not a nut retention or part insertion test.",
+  "screws": [
+    {
+      "id": "carousel_flange_0",
+      "scope": "carousel_rotor",
+      "engagement_to_face_mm": 2.0,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "carousel_flange_1",
+      "scope": "carousel_rotor",
+      "engagement_to_face_mm": 2.0,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "carousel_flange_2",
+      "scope": "carousel_rotor",
+      "engagement_to_face_mm": 2.0,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "carousel_flange_3",
+      "scope": "carousel_rotor",
+      "engagement_to_face_mm": 2.0,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "stage_flange_0",
+      "scope": "stage_rotor",
+      "engagement_to_face_mm": 2.0,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "stage_flange_1",
+      "scope": "stage_rotor",
+      "engagement_to_face_mm": 2.0,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "stage_flange_2",
+      "scope": "stage_rotor",
+      "engagement_to_face_mm": 2.0,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "stage_flange_3",
+      "scope": "stage_rotor",
+      "engagement_to_face_mm": 2.0,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "bridge_bolt_0",
+      "scope": "stage_rotor",
+      "engagement_to_face_mm": 2.9,
+      "best_sampled_swing_deg": 228,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 102.0,
+      "blockers": {
+        "funnel_bridge": 21
+      }
+    },
+    {
+      "id": "bridge_bolt_1",
+      "scope": "stage_rotor",
+      "engagement_to_face_mm": 2.9,
+      "best_sampled_swing_deg": 228,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {
+        "funnel_bridge": 21
+      }
+    },
+    {
+      "id": "feed_flange_0",
+      "scope": "feeder_rotor",
+      "engagement_to_face_mm": 2.0,
+      "best_sampled_swing_deg": 222,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": null,
+      "blockers": {
+        "feed_screw": 22
+      }
+    },
+    {
+      "id": "feed_flange_1",
+      "scope": "feeder_rotor",
+      "engagement_to_face_mm": 2.0,
+      "best_sampled_swing_deg": 222,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": null,
+      "blockers": {
+        "feed_screw": 22
+      }
+    },
+    {
+      "id": "feed_flange_2",
+      "scope": "feeder_rotor",
+      "engagement_to_face_mm": 2.0,
+      "best_sampled_swing_deg": 222,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": null,
+      "blockers": {
+        "feed_screw": 22
+      }
+    },
+    {
+      "id": "feed_flange_3",
+      "scope": "feeder_rotor",
+      "engagement_to_face_mm": 2.0,
+      "best_sampled_swing_deg": 222,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": null,
+      "blockers": {
+        "feed_screw": 22
+      }
+    },
+    {
+      "id": "elbow_0_aft",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.2,
+      "best_sampled_swing_deg": 120,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": null,
+      "blockers": {
+        "spine_1": 3,
+        "spine_0": 15,
+        "table": 29
+      }
+    },
+    {
+      "id": "elbow_0_side",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.2,
+      "best_sampled_swing_deg": 132,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": null,
+      "blockers": {
+        "table": 27,
+        "rear_left": 15
+      }
+    },
+    {
+      "id": "elbow_1_aft",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.2,
+      "best_sampled_swing_deg": 132,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": null,
+      "blockers": {
+        "spine_1": 15,
+        "table": 29
+      }
+    },
+    {
+      "id": "elbow_1_side",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.2,
+      "best_sampled_swing_deg": 132,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": null,
+      "blockers": {
+        "table": 27,
+        "rear_left": 15
+      }
+    },
+    {
+      "id": "elbow_2_aft",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.2,
+      "best_sampled_swing_deg": 132,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": null,
+      "blockers": {
+        "spine_2": 15,
+        "table": 29
+      }
+    },
+    {
+      "id": "elbow_2_side",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.2,
+      "best_sampled_swing_deg": 132,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": null,
+      "blockers": {
+        "table": 27,
+        "rear_right": 15
+      }
+    },
+    {
+      "id": "elbow_3_aft",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.2,
+      "best_sampled_swing_deg": 132,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": null,
+      "blockers": {
+        "spine_3": 15,
+        "table": 29
+      }
+    },
+    {
+      "id": "elbow_3_side",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.2,
+      "best_sampled_swing_deg": 132,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 138.0,
+      "blockers": {
+        "table": 27,
+        "rear_right": 15
+      }
+    },
+    {
+      "id": "cross_clip_0_top",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.2,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "cross_clip_0_foot",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.2,
+      "best_sampled_swing_deg": 330,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 60.0,
+      "blockers": {
+        "cross_clip_0_top": 4
+      }
+    },
+    {
+      "id": "cross_clip_1_top",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.2,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "cross_clip_1_foot",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.2,
+      "best_sampled_swing_deg": 216,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 60.0,
+      "blockers": {
+        "cross_clip_1_top": 4,
+        "cross_clip_0_top": 1
+      }
+    },
+    {
+      "id": "cross_clip_2_top",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.2,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "cross_clip_2_foot",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.2,
+      "best_sampled_swing_deg": 330,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {
+        "cross_clip_2_top": 4
+      }
+    },
+    {
+      "id": "cross_clip_3_top",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.2,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "cross_clip_3_foot",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.2,
+      "best_sampled_swing_deg": 330,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {
+        "cross_clip_3_top": 4
+      }
+    },
+    {
+      "id": "aft_splice_0",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.8,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "aft_splice_1",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.8,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "nose_splice_0",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.8,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "nose_splice_1",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.8,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "transfer_shoe_front",
+      "scope": "bench",
+      "engagement_to_face_mm": 4.2,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "transfer_shoe_rear",
+      "scope": "bench",
+      "engagement_to_face_mm": 4.2,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "transfer_hold_0",
+      "scope": "bench",
+      "engagement_to_face_mm": 2.4,
+      "best_sampled_swing_deg": 186,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 84.0,
+      "blockers": {
+        "transfer:geom0": 23,
+        "transfer:geom1": 12,
+        "transfer:geom2": 14,
+        "transfer:geom3": 8,
+        "transfer:geom6": 5
+      }
+    },
+    {
+      "id": "transfer_hold_1",
+      "scope": "bench",
+      "engagement_to_face_mm": 2.4,
+      "best_sampled_swing_deg": 198,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": null,
+      "blockers": {
+        "transfer:geom3": 8,
+        "transfer:geom0": 23,
+        "transfer:geom1": 12,
+        "transfer:geom2": 14,
+        "transfer:geom6": 5
+      }
+    },
+    {
+      "id": "pourer_shoe_front",
+      "scope": "bench",
+      "engagement_to_face_mm": 4.2,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "pourer_shoe_rear",
+      "scope": "bench",
+      "engagement_to_face_mm": 4.2,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "pourer_hold_0",
+      "scope": "bench",
+      "engagement_to_face_mm": 2.4,
+      "best_sampled_swing_deg": 204,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": null,
+      "blockers": {
+        "pourer:geom0": 23,
+        "pourer:geom1": 12,
+        "pourer:geom2": 14,
+        "pourer:geom3": 8,
+        "pourer:geom6": 5
+      }
+    },
+    {
+      "id": "pourer_hold_1",
+      "scope": "bench",
+      "engagement_to_face_mm": 2.4,
+      "best_sampled_swing_deg": 186,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {
+        "pourer:geom3": 8,
+        "pourer:geom0": 23,
+        "pourer:geom1": 12,
+        "pourer:geom2": 14,
+        "pourer:geom6": 5
+      }
+    },
+    {
+      "id": "cell_fixed_0",
+      "scope": "weigh_module",
+      "engagement_to_face_mm": 7.7,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "cell_fixed_1",
+      "scope": "weigh_module",
+      "engagement_to_face_mm": 7.7,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "cell_live_0",
+      "scope": "weigh_module",
+      "engagement_to_face_mm": 7.0,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "cell_live_1",
+      "scope": "weigh_module",
+      "engagement_to_face_mm": 7.0,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "scale_rail_0",
+      "scope": "bench",
+      "engagement_to_face_mm": 4.2,
+      "best_sampled_swing_deg": 294,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 66.0,
+      "blockers": {
+        "pan": 10
+      }
+    },
+    {
+      "id": "scale_rail_1",
+      "scope": "bench",
+      "engagement_to_face_mm": 4.2,
+      "best_sampled_swing_deg": 270,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 90.0,
+      "blockers": {
+        "pan": 14
+      }
+    },
+    {
+      "id": "rack_bolt_0",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.8,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "rack_bolt_1",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.8,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "carousel_dock_0",
+      "scope": "bench",
+      "engagement_to_face_mm": 4.2,
+      "best_sampled_swing_deg": 192,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 54.0,
+      "blockers": {
+        "carousel_base": 27
+      }
+    },
+    {
+      "id": "carousel_dock_1",
+      "scope": "bench",
+      "engagement_to_face_mm": 4.2,
+      "best_sampled_swing_deg": 228,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 48.0,
+      "blockers": {
+        "carousel_base": 21
+      }
+    },
+    {
+      "id": "carousel_ear_0",
+      "scope": "bench",
+      "engagement_to_face_mm": 6.0,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "carousel_ear_1",
+      "scope": "bench",
+      "engagement_to_face_mm": 6.0,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 12.0,
+      "blockers": {}
+    },
+    {
+      "id": "stage_dock_0",
+      "scope": "bench",
+      "engagement_to_face_mm": 4.2,
+      "best_sampled_swing_deg": 60,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 306.0,
+      "blockers": {
+        "stage_base": 27,
+        "rack": 11
+      }
+    },
+    {
+      "id": "stage_dock_1",
+      "scope": "bench",
+      "engagement_to_face_mm": 4.2,
+      "best_sampled_swing_deg": 192,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {
+        "stage_base": 27
+      }
+    },
+    {
+      "id": "stage_ear_0",
+      "scope": "bench",
+      "engagement_to_face_mm": 6.0,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "stage_ear_1",
+      "scope": "bench",
+      "engagement_to_face_mm": 6.0,
+      "best_sampled_swing_deg": 360,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {}
+    },
+    {
+      "id": "enclosure_0",
+      "scope": "bench",
+      "engagement_to_face_mm": 4.2,
+      "best_sampled_swing_deg": 252,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {
+        "transfer:geom1": 17,
+        "transfer_hold_0": 1,
+        "transfer_hold_1": 1
+      }
+    },
+    {
+      "id": "enclosure_1",
+      "scope": "bench",
+      "engagement_to_face_mm": 4.2,
+      "best_sampled_swing_deg": 252,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 72.0,
+      "blockers": {
+        "pourer:geom1": 17,
+        "pourer_hold_0": 1,
+        "pourer_hold_1": 1
+      }
+    },
+    {
+      "id": "box_bail_0",
+      "scope": "bench",
+      "engagement_to_face_mm": 4.5,
+      "best_sampled_swing_deg": 132,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 204.0,
+      "blockers": {
+        "controller": 27,
+        "box_bail": 23,
+        "transfer:geom1": 1,
+        "pourer:geom1": 1
+      }
+    },
+    {
+      "id": "box_bail_1",
+      "scope": "bench",
+      "engagement_to_face_mm": 4.5,
+      "best_sampled_swing_deg": 192,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {
+        "controller": 27,
+        "box_bail": 23
+      }
+    },
+    {
+      "id": "feed_foot_0",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.2,
+      "best_sampled_swing_deg": 150,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 72.0,
+      "blockers": {
+        "carousel_base": 13,
+        "feeder_shell": 30,
+        "carousel_servo": 2
+      }
+    },
+    {
+      "id": "feed_foot_1",
+      "scope": "bench",
+      "engagement_to_face_mm": 3.2,
+      "best_sampled_swing_deg": 72,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": null,
+      "blockers": {
+        "carousel_base": 17,
+        "carousel_servo": 3,
+        "feeder_shell": 26
+      }
+    },
+    {
+      "id": "feed_ear_0",
+      "scope": "bench",
+      "engagement_to_face_mm": 6.0,
+      "best_sampled_swing_deg": 210,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 156.0,
+      "blockers": {
+        "feed_motor": 24
+      }
+    },
+    {
+      "id": "feed_ear_1",
+      "scope": "bench",
+      "engagement_to_face_mm": 6.0,
+      "best_sampled_swing_deg": 210,
+      "certified_sixty_deg": true,
+      "clear_axial_in_and_out_arc_start_deg": 0.0,
+      "blockers": {
+        "feed_motor": 24
+      }
+    }
+  ]
+}

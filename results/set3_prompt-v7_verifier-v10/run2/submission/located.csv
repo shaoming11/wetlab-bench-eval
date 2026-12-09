@@ -1,0 +1,17 @@
+part,locating_part,feature,lift_out_direction,transport
+carousel_bearing,carousel_cassette,pocket,0 0 1,restrained
+scale_bar,scale_tower,slot,0 0 1,restrained
+live_shoe,scale_bar,slot,0 0 1,restrained
+controller,electronics_tray,pocket,0 0 1,restrained
+stage_bearing,stage_cassette,pocket,0 0 1,restrained
+funnel_yoke,swing,slot,0 0 1,restrained
+feed_bin,meter_tube,slot,0 0 1,restrained
+cup1,wheel,pocket,0 0 1,removed
+cup2,wheel,pocket,0 0 1,removed
+cup3,wheel,pocket,0 0 1,removed
+cup4,wheel,pocket,0 0 1,removed
+dev,rack,pocket,0 0 1,removed
+water,rack,pocket,0 0 1,removed
+soap,rack,pocket,0 0 1,removed
+flask,swing,pocket,0 0 1,removed
+funnel,funnel_yoke,ring,0 0 1,removed

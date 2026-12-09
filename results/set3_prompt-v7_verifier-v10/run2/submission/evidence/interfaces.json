@@ -1,0 +1,14 @@
+{
+ "carousel": {
+  "common_volume_mm3": 91.04380769249582,
+  "mean_thickness_mm": 0.6464447678857145
+ },
+ "stage": {
+  "common_volume_mm3": 91.04380769249609,
+  "mean_thickness_mm": 0.6464447678857158
+ },
+ "auger": {
+  "common_volume_mm3": 91.04374707708925,
+  "mean_thickness_mm": 0.646444376702521
+ }
+}

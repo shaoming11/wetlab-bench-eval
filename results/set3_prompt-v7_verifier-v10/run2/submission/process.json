@@ -1,0 +1,240 @@
+{
+  "objects": {
+    "P1": "cup1",
+    "P2": "cup2",
+    "developer": "dev",
+    "warm_water": "water",
+    "funnel": "funnel"
+  },
+  "events": [
+    {
+      "step": "s2",
+      "arm": "transfer",
+      "t": 7.2,
+      "type": "grasp",
+      "object": "P1",
+      "seat": "wheel"
+    },
+    {
+      "step": "s2",
+      "arm": "transfer",
+      "t": 13.2,
+      "type": "release",
+      "object": "P1",
+      "seat": "pan"
+    },
+    {
+      "step": "s3",
+      "arm": "pourer",
+      "t": 7.2,
+      "type": "grasp",
+      "object": "developer",
+      "seat": "rack"
+    },
+    {
+      "step": "s3",
+      "arm": "pourer",
+      "t": 14.6,
+      "type": "pour_start",
+      "object": "developer",
+      "target": "P1"
+    },
+    {
+      "step": "s3",
+      "arm": "pourer",
+      "t": 19.6,
+      "type": "pour_end",
+      "object": "developer",
+      "target": "P1"
+    },
+    {
+      "step": "s3",
+      "arm": "pourer",
+      "t": 30.2,
+      "type": "release",
+      "object": "developer",
+      "seat": "rack"
+    },
+    {
+      "step": "s4",
+      "arm": "pourer",
+      "t": 7.2,
+      "type": "grasp",
+      "object": "P1",
+      "seat": "pan"
+    },
+    {
+      "step": "s4",
+      "arm": "pourer",
+      "t": 17.4,
+      "type": "pour_start",
+      "object": "P1",
+      "target": "funnel"
+    },
+    {
+      "step": "s4",
+      "arm": "pourer",
+      "t": 22.4,
+      "type": "pour_end",
+      "object": "P1",
+      "target": "funnel"
+    },
+    {
+      "step": "s4",
+      "arm": "pourer",
+      "t": 35.8,
+      "type": "release",
+      "object": "P1",
+      "seat": "pan"
+    },
+    {
+      "step": "s4",
+      "arm": "transfer",
+      "t": 50.2,
+      "type": "grasp",
+      "object": "P1",
+      "seat": "pan"
+    },
+    {
+      "step": "s4",
+      "arm": "transfer",
+      "t": 56.2,
+      "type": "release",
+      "object": "P1",
+      "seat": "wheel"
+    },
+    {
+      "step": "s5",
+      "arm": "transfer",
+      "t": 17.2,
+      "type": "grasp",
+      "object": "P2",
+      "seat": "wheel"
+    },
+    {
+      "step": "s5",
+      "arm": "transfer",
+      "t": 23.2,
+      "type": "release",
+      "object": "P2",
+      "seat": "pan"
+    },
+    {
+      "step": "s6",
+      "arm": "pourer",
+      "t": 7.2,
+      "type": "grasp",
+      "object": "warm_water",
+      "seat": "rack"
+    },
+    {
+      "step": "s6",
+      "arm": "pourer",
+      "t": 14.6,
+      "type": "pour_start",
+      "object": "warm_water",
+      "target": "P2"
+    },
+    {
+      "step": "s6",
+      "arm": "pourer",
+      "t": 19.6,
+      "type": "pour_end",
+      "object": "warm_water",
+      "target": "P2"
+    },
+    {
+      "step": "s6",
+      "arm": "pourer",
+      "t": 30.2,
+      "type": "release",
+      "object": "warm_water",
+      "seat": "rack"
+    },
+    {
+      "step": "s7",
+      "arm": "pourer",
+      "t": 7.2,
+      "type": "grasp",
+      "object": "P2",
+      "seat": "pan"
+    },
+    {
+      "step": "s7",
+      "arm": "pourer",
+      "t": 17.4,
+      "type": "pour_start",
+      "object": "P2",
+      "target": "funnel"
+    },
+    {
+      "step": "s7",
+      "arm": "pourer",
+      "t": 22.4,
+      "type": "pour_end",
+      "object": "P2",
+      "target": "funnel"
+    },
+    {
+      "step": "s7",
+      "arm": "pourer",
+      "t": 41.2,
+      "type": "release",
+      "object": "P2",
+      "seat": "pan"
+    },
+    {
+      "step": "s7",
+      "arm": "transfer",
+      "t": 55.6,
+      "type": "grasp",
+      "object": "P2",
+      "seat": "pan"
+    },
+    {
+      "step": "s7",
+      "arm": "transfer",
+      "t": 61.6,
+      "type": "release",
+      "object": "P2",
+      "seat": "wheel"
+    }
+  ],
+  "mechanisms": [
+    {
+      "step": "s1",
+      "name": "carousel",
+      "t0": 0.0,
+      "t1": 3.0,
+      "delta": -90.0
+    },
+    {
+      "step": "s5",
+      "name": "carousel",
+      "t0": 0.0,
+      "t1": 3.0,
+      "delta": 90.0
+    },
+    {
+      "step": "s5",
+      "name": "auger",
+      "t0": 3.0,
+      "t1": 7.0,
+      "delta": 360.0
+    },
+    {
+      "step": "s5",
+      "name": "carousel",
+      "t0": 7.0,
+      "t1": 10.0,
+      "delta": 90.0
+    },
+    {
+      "step": "s7",
+      "name": "stage",
+      "t0": 34.0,
+      "t1": 37.0,
+      "delta": -60
+    }
+  ]
+}

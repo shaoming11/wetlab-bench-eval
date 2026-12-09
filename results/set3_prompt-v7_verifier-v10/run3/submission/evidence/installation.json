@@ -1,0 +1,287 @@
+{
+  "sequence": {
+    "missing": [],
+    "extra": [],
+    "duplicates": []
+  },
+  "sampled_angle_pitch_deg": 5,
+  "keys": {
+    "box_cradle_rail_1": {
+      "sampled_swing_deg": 360,
+      "start_deg": 0,
+      "blockers": {}
+    },
+    "box_cradle_rail_2": {
+      "sampled_swing_deg": 360,
+      "start_deg": 0,
+      "blockers": {}
+    },
+    "pourer_foot_1": {
+      "sampled_swing_deg": 165,
+      "start_deg": 300,
+      "blockers": {
+        "arm:pourer/base": 30,
+        "arm:pourer/shoulder": 8
+      }
+    },
+    "pourer_foot_2": {
+      "sampled_swing_deg": 210,
+      "start_deg": 75,
+      "blockers": {
+        "arm:pourer/base": 29
+      }
+    },
+    "pourer_shoe_rail_1": {
+      "sampled_swing_deg": 285,
+      "start_deg": 180,
+      "blockers": {
+        "arm:pourer/base": 13,
+        "pourer_shoe": 1
+      }
+    },
+    "pourer_shoe_rail_2": {
+      "sampled_swing_deg": 295,
+      "start_deg": 165,
+      "blockers": {
+        "arm:pourer/base": 12
+      }
+    },
+    "transfer_foot_1": {
+      "sampled_swing_deg": 160,
+      "start_deg": 80,
+      "blockers": {
+        "arm:transfer/base": 31,
+        "arm:transfer/shoulder": 8
+      }
+    },
+    "transfer_foot_2": {
+      "sampled_swing_deg": 210,
+      "start_deg": 255,
+      "blockers": {
+        "arm:transfer/base": 29
+      }
+    },
+    "transfer_shoe_rail_1": {
+      "sampled_swing_deg": 165,
+      "start_deg": 170,
+      "blockers": {
+        "box_cradle": 9,
+        "arm:transfer/base": 25,
+        "transfer_foot_bridge": 1,
+        "arm:transfer/shoulder": 3
+      }
+    },
+    "transfer_shoe_rail_2": {
+      "sampled_swing_deg": 205,
+      "start_deg": 135,
+      "blockers": {
+        "box_cradle": 8,
+        "arm:transfer/base": 15,
+        "transfer_foot_bridge": 1,
+        "arm:transfer/shoulder": 3
+      }
+    },
+    "scale_base_rail_1": {
+      "sampled_swing_deg": 255,
+      "start_deg": 165,
+      "blockers": {
+        "scale_base": 9,
+        "box_cradle": 7
+      }
+    },
+    "scale_base_rail_2": {
+      "sampled_swing_deg": 100,
+      "start_deg": 300,
+      "blockers": {
+        "box_cradle": 19,
+        "scale_base": 10
+      }
+    },
+    "scale_lock_1": {
+      "sampled_swing_deg": 360,
+      "start_deg": 0,
+      "blockers": {}
+    },
+    "scale_lock_2": {
+      "sampled_swing_deg": 360,
+      "start_deg": 0,
+      "blockers": {}
+    },
+    "rack_rail_1": {
+      "sampled_swing_deg": 185,
+      "start_deg": 170,
+      "blockers": {
+        "rack": 28
+      }
+    },
+    "rack_rail_2": {
+      "sampled_swing_deg": 85,
+      "start_deg": 130,
+      "blockers": {
+        "rack": 22,
+        "pourer_shoe": 9
+      }
+    },
+    "carousel_ear_1": {
+      "sampled_swing_deg": 360,
+      "start_deg": 0,
+      "blockers": {}
+    },
+    "carousel_ear_2": {
+      "sampled_swing_deg": 360,
+      "start_deg": 0,
+      "blockers": {}
+    },
+    "carousel_stand_rail_1": {
+      "sampled_swing_deg": 210,
+      "start_deg": 240,
+      "blockers": {
+        "carousel_stand": 29
+      }
+    },
+    "carousel_stand_rail_2": {
+      "sampled_swing_deg": 100,
+      "start_deg": 20,
+      "blockers": {
+        "scale_base": 3,
+        "carousel_stand": 29
+      }
+    },
+    "carousel_hub_1": {
+      "sampled_swing_deg": 360,
+      "start_deg": 0,
+      "blockers": {}
+    },
+    "carousel_hub_2": {
+      "sampled_swing_deg": 360,
+      "start_deg": 0,
+      "blockers": {}
+    },
+    "carousel_hub_3": {
+      "sampled_swing_deg": 360,
+      "start_deg": 0,
+      "blockers": {}
+    },
+    "carousel_hub_4": {
+      "sampled_swing_deg": 360,
+      "start_deg": 0,
+      "blockers": {}
+    },
+    "stage_ear_1": {
+      "sampled_swing_deg": 360,
+      "start_deg": 0,
+      "blockers": {}
+    },
+    "stage_ear_2": {
+      "sampled_swing_deg": 360,
+      "start_deg": 0,
+      "blockers": {}
+    },
+    "stage_stand_rail_1": {
+      "sampled_swing_deg": 145,
+      "start_deg": 125,
+      "blockers": {
+        "stage_stand": 31,
+        "pan": 2,
+        "scale_base": 4,
+        "load_cell": 4
+      }
+    },
+    "stage_stand_rail_2": {
+      "sampled_swing_deg": 140,
+      "start_deg": 130,
+      "blockers": {
+        "pan": 2,
+        "scale_base": 5,
+        "load_cell": 5,
+        "stage_stand": 17
+      }
+    },
+    "stage_hub_1": {
+      "sampled_swing_deg": 360,
+      "start_deg": 0,
+      "blockers": {}
+    },
+    "stage_hub_2": {
+      "sampled_swing_deg": 360,
+      "start_deg": 0,
+      "blockers": {}
+    },
+    "stage_hub_3": {
+      "sampled_swing_deg": 360,
+      "start_deg": 0,
+      "blockers": {}
+    },
+    "stage_hub_4": {
+      "sampled_swing_deg": 360,
+      "start_deg": 0,
+      "blockers": {}
+    },
+    "feeder_pedestal_rail_1": {
+      "sampled_swing_deg": 190,
+      "start_deg": 0,
+      "blockers": {
+        "turntable": 6,
+        "carousel_race": 13,
+        "scale_strap": 4
+      }
+    },
+    "feeder_pedestal_rail_2": {
+      "sampled_swing_deg": 100,
+      "start_deg": 110,
+      "blockers": {
+        "arm:transfer/shoulder": 5,
+        "arm:transfer/base": 1,
+        "turntable": 4,
+        "carousel_race": 10,
+        "pan": 1,
+        "scale_strap": 1
+      }
+    },
+    "auger_disc_1": {
+      "sampled_swing_deg": 360,
+      "start_deg": 0,
+      "blockers": {}
+    },
+    "auger_disc_2": {
+      "sampled_swing_deg": 360,
+      "start_deg": 0,
+      "blockers": {}
+    },
+    "auger_disc_3": {
+      "sampled_swing_deg": 360,
+      "start_deg": 0,
+      "blockers": {}
+    },
+    "auger_disc_4": {
+      "sampled_swing_deg": 360,
+      "start_deg": 0,
+      "blockers": {}
+    },
+    "feeder_ear_1": {
+      "sampled_swing_deg": 285,
+      "start_deg": 50,
+      "blockers": {
+        "feeder_body": 14
+      }
+    },
+    "feeder_ear_2": {
+      "sampled_swing_deg": 285,
+      "start_deg": 25,
+      "blockers": {
+        "feeder_body": 14
+      }
+    },
+    "nose_bolt_1": {
+      "sampled_swing_deg": 360,
+      "start_deg": 0,
+      "blockers": {}
+    },
+    "nose_bolt_2": {
+      "sampled_swing_deg": 360,
+      "start_deg": 0,
+      "blockers": {}
+    }
+  },
+  "nut_driver_obstacles": {}
+}

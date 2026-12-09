@@ -1,0 +1,20 @@
+{
+ "exact_common_tests": 753,
+ "overlaps": {
+  "carousel_horn/carousel_motor": [
+   2.0,
+   50.57990864469974,
+   0.6603791058438376
+  ],
+  "stage_horn/stage_motor": [
+   2.0,
+   50.57990864469975,
+   0.6603791058438376
+  ],
+  "auger_horn/auger_motor": [
+   2.0,
+   50.579875062754965,
+   0.6603788714823176
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "key": "fasteners/SHCS_ISO4762_M3x8",
+    "AF": 2.5,
+    "envelope_radius_mm": 1.4433756729740645,
+    "envelope_to_metal_mm": 0.6564881675981367,
+    "common_mm3": 0.0
+  },
+  {
+    "key": "fasteners/SHCS_ISO4762_M3x16",
+    "AF": 2.5,
+    "envelope_radius_mm": 1.4433756729740645,
+    "envelope_to_metal_mm": 0.6564864849596357,
+    "common_mm3": 0.0
+  },
+  {
+    "key": "fasteners/SHCS_ISO4762_M3x20",
+    "AF": 2.5,
+    "envelope_radius_mm": 1.4433756729740645,
+    "envelope_to_metal_mm": 0.656500634039624,
+    "common_mm3": 0.0
+  },
+  {
+    "key": "fasteners/SHCS_ISO4762_M3x25",
+    "AF": 2.5,
+    "envelope_radius_mm": 1.4433756729740645,
+    "envelope_to_metal_mm": 0.656489953405571,
+    "common_mm3": 0.0
+  },
+  {
+    "key": "fasteners/SHCS_ISO4762_M4x20",
+    "AF": 3.0,
+    "envelope_radius_mm": 1.7320508075688774,
+    "envelope_to_metal_mm": 0.0009999999999998899,
+    "common_mm3": 0.0
+  }
+]

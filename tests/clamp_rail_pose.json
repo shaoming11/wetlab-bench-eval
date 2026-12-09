@@ -1,0 +1,29 @@
+{
+ "note": "clamp_01 pose relative to rail_03 in the converted reference submission; used by tests/fixtures.py when work/reference_submission is absent",
+ "rel": [
+  [
+   0.0,
+   1.0,
+   0.0,
+   412.0
+  ],
+  [
+   -1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   1.0,
+   -10.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ]
+}

@@ -1,0 +1,469 @@
+{
+  "title": "Stage 3: does it hold together",
+  "passed": true,
+  "n_checks": 3,
+  "n_passed": 3,
+  "checks": [
+    {
+      "id": "3.1",
+      "name": "No free motion: every part has 2 fasteners, or 1 fastener plus a locating feature, or is located; nothing floats",
+      "passed": true,
+      "measured": 0,
+      "threshold": 0,
+      "unit": "free parts",
+      "detail": "",
+      "items": [
+        {
+          "id": "arm:pourer",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "arm:transfer",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "auger_bed",
+          "fasteners": 4,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "auger_horn",
+          "fasteners": 6,
+          "located": false,
+          "mechanism_link": true,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "auger_motor",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "carousel_bed",
+          "fasteners": 4,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "carousel_horn",
+          "fasteners": 6,
+          "located": false,
+          "mechanism_link": true,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "carousel_motor",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "clamp_aux",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "clamp_left",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "clamp_right",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "cross_left",
+          "fasteners": 5,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "cross_right",
+          "fasteners": 5,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "drive_dog",
+          "fasteners": 6,
+          "located": false,
+          "mechanism_link": true,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "electronics_tray",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "enclosure",
+          "fasteners": 0,
+          "located": true,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "feed_head",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "fixed_strap",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "flask_sled",
+          "fasteners": 4,
+          "located": false,
+          "mechanism_link": true,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "flight",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": true,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "funnel_bridge",
+          "fasteners": 0,
+          "located": true,
+          "mechanism_link": true,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "mast",
+          "fasteners": 6,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "mast_shoe",
+          "fasteners": 4,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "pan",
+          "fasteners": 2,
+          "located": true,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "pourer_pallet",
+          "fasteners": 4,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "rack",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "rotor",
+          "fasteners": 4,
+          "located": false,
+          "mechanism_link": true,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "runner_aux",
+          "fasteners": 4,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "runner_left",
+          "fasteners": 3,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "runner_right",
+          "fasteners": 5,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "scale_foot",
+          "fasteners": 4,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "sense_strap",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "splice_left",
+          "fasteners": 3,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "splice_right",
+          "fasteners": 3,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "stage_bed",
+          "fasteners": 4,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "stage_horn",
+          "fasteners": 6,
+          "located": false,
+          "mechanism_link": true,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "stage_motor",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "transfer_pallet",
+          "fasteners": 4,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "weigh_cell",
+          "fasteners": 0,
+          "located": true,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "name": "Located parts stay put when the bench is tilted 30 deg toward each side",
+      "passed": true,
+      "measured": 0,
+      "threshold": 0,
+      "unit": "parts",
+      "detail": "",
+      "items": [
+        {
+          "id": "P1",
+          "locating_part": "rotor",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "P2",
+          "locating_part": "rotor",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "P3",
+          "locating_part": "rotor",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "P4",
+          "locating_part": "rotor",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "developer",
+          "locating_part": "rack",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "enclosure",
+          "locating_part": "electronics_tray",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "flask",
+          "locating_part": "flask_sled",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "funnel",
+          "locating_part": "funnel_bridge",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "funnel_bridge",
+          "locating_part": "flask_sled",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "pan",
+          "locating_part": "weigh_cell",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "soap_dye",
+          "locating_part": "rack",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "warm_water",
+          "locating_part": "rack",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "weigh_cell",
+          "locating_part": "scale_foot",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        }
+      ]
+    },
+    {
+      "id": "3.3",
+      "name": "Loose items: all glassware is located and every located part is declared removed or restrained for transport",
+      "passed": true,
+      "measured": 0,
+      "threshold": 0,
+      "unit": "items",
+      "detail": "",
+      "items": []
+    }
+  ]
+}

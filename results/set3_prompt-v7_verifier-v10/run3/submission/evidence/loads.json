@@ -1,0 +1,46 @@
+{
+  "turntable": {
+    "check_torque_Nmm": 4410,
+    "nominal_mesh_mm": 4,
+    "tetrahedra": 23107,
+    "nodes": 7199,
+    "restrained_nodes": 148,
+    "load_nodes": 137,
+    "max_von_mises_MPa": 3.9909850242847247,
+    "p99_von_mises_MPa": 1.3581388063787456,
+    "max_component_shear_MPa": 1.740001
+  },
+  "swing_plate": {
+    "check_torque_Nmm": 4410,
+    "nominal_mesh_mm": 4,
+    "tetrahedra": 15634,
+    "nodes": 4960,
+    "restrained_nodes": 148,
+    "load_nodes": 104,
+    "max_von_mises_MPa": 3.805666918510371,
+    "p99_von_mises_MPa": 1.4445376949497497,
+    "max_component_shear_MPa": 1.822073
+  },
+  "feed_coupling": {
+    "check_torque_Nmm": 760,
+    "nominal_mesh_mm": 1.3,
+    "tetrahedra": 34072,
+    "nodes": 7635,
+    "restrained_nodes": 266,
+    "load_nodes": 931,
+    "max_von_mises_MPa": 0.9443126451204266,
+    "p99_von_mises_MPa": 0.5144848176059025,
+    "max_component_shear_MPa": 0.4411718
+  },
+  "feed_screw": {
+    "check_torque_Nmm": 760,
+    "nominal_mesh_mm": 1.8,
+    "tetrahedra": 17641,
+    "nodes": 4543,
+    "restrained_nodes": 373,
+    "load_nodes": 168,
+    "max_von_mises_MPa": 7.191236258337551,
+    "p99_von_mises_MPa": 5.019361491586372,
+    "max_component_shear_MPa": 2.572185
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "scope": "FIRST SOLVER ATTEMPT \u2014 grading-time snapshot only",
+  "source_submission": "final_evaluation_v4/excluded_run/workspace_at_grading/submission",
+  "cases": [
+    {
+      "moving": "feeder_motor",
+      "blocker": "feeder_cartridge",
+      "declared_insert_direction": [
+        -1,
+        0,
+        0
+      ],
+      "backward_offset_mm": 1,
+      "baseline_common_mm3": 0.0,
+      "displaced_common_mm3": 20.490477569069974,
+      "new_interference_mm3": 20.490477569069974,
+      "translation_mm": [
+        1.0,
+        -0.0,
+        -0.0
+      ]
+    },
+    {
+      "moving": "stage_motor",
+      "blocker": "stage_gantry",
+      "declared_insert_direction": [
+        0,
+        0,
+        1
+      ],
+      "backward_offset_mm": 1,
+      "baseline_common_mm3": 0.0,
+      "displaced_common_mm3": 40.382986107125866,
+      "new_interference_mm3": 40.382986107125866,
+      "translation_mm": [
+        -0.0,
+        -0.0,
+        -1.0
+      ]
+    },
+    {
+      "moving": "feeder_bridge",
+      "blocker": "index_plate",
+      "declared_insert_direction": [
+        0,
+        0,
+        -1
+      ],
+      "backward_offset_mm": 40,
+      "baseline_common_mm3": 0.0,
+      "displaced_common_mm3": 29078.155936015442,
+      "new_interference_mm3": 29078.155936015442,
+      "translation_mm": [
+        -0.0,
+        -0.0,
+        40.0
+      ]
+    }
+  ],
+  "relevant_sequence_steps": [
+    {
+      "step_index": 21,
+      "name": "Fit the index plate after tightening stand anchors",
+      "scope": "bench",
+      "add": [
+        "index_plate",
+        "index_drive_0",
+        "index_drive_1",
+        "index_drive_2",
+        "index_drive_3"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "step_index": 22,
+      "name": "Build suspended stage drive",
+      "scope": "stage_pod",
+      "add": [
+        "stage_gantry",
+        "stage_motor",
+        "stage_horn",
+        "stage_ear_0_nut",
+        "stage_ear_0",
+        "stage_ear_1_nut",
+        "stage_ear_1",
+        "swing_cradle",
+        "stage_drive_0",
+        "stage_drive_1",
+        "stage_drive_2",
+        "stage_drive_3"
+      ],
+      "insert_dir": {
+        "stage_motor": [
+          -0.0,
+          0.0,
+          1.0
+        ],
+        "stage_horn": [
+          -0.0,
+          0.0,
+          1.0
+        ],
+        "stage_ear_0_nut": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "stage_ear_0": [
+          -0.0,
+          0.0,
+          1.0
+        ],
+        "stage_ear_1_nut": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "stage_ear_1": [
+          -0.0,
+          0.0,
+          1.0
+        ],
+        "stage_drive_0": [
+          -0.0,
+          0.0,
+          1.0
+        ],
+        "stage_drive_1": [
+          -0.0,
+          0.0,
+          1.0
+        ],
+        "stage_drive_2": [
+          -0.0,
+          0.0,
+          1.0
+        ],
+        "stage_drive_3": [
+          -0.0,
+          0.0,
+          1.0
+        ],
+        "swing_cradle": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "step_index": 25,
+      "name": "Fix motor ears to the detachable cartridge",
+      "scope": "motor_cart",
+      "add": [
+        "feeder_cartridge",
+        "feeder_motor",
+        "feeder_ear_0_nut",
+        "feeder_ear_0",
+        "feeder_ear_1_nut",
+        "feeder_ear_1"
+      ],
+      "insert_dir": {
+        "feeder_motor": [
+          -1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "step_index": 27,
+      "name": "Drop bearing into axial capture slot; load the captive nuts",
+      "scope": "feeder",
+      "add": [
+        "feeder_bridge",
+        "scroll_bearing",
+        "cartridge_bolt_0_nut",
+        "cartridge_bolt_1_nut"
+      ],
+      "insert_dir": {
+        "cartridge_bolt_0_nut": [
+          0,
+          0,
+          1
+        ],
+        "cartridge_bolt_1_nut": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "step_index": 29,
+      "name": "Attach feeder bridge cantilever to front rail",
+      "scope": "bench",
+      "add": [
+        "feeder_anchor_0",
+        "feeder_anchor_1"
+      ],
+      "insert_dir": {
+        "feeder_anchor_0": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "feeder_anchor_1": [
+          -0.0,
+          -0.0,
+          -1.0
+        ]
+      },
+      "mount": "feeder"
+    }
+  ]
+}

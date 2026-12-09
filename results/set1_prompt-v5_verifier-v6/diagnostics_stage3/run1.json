@@ -1,0 +1,570 @@
+{
+  "title": "Stage 3: does it hold together",
+  "passed": false,
+  "n_checks": 3,
+  "n_passed": 1,
+  "checks": [
+    {
+      "id": "3.1",
+      "name": "No free motion: every part has 2 fasteners, or 1 fastener plus a locating feature, or is located; nothing floats",
+      "passed": false,
+      "measured": 1,
+      "threshold": 0,
+      "unit": "free parts",
+      "detail": "neck_crown",
+      "items": [
+        {
+          "id": "arm:pourer",
+          "fasteners": 3,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "arm:transfer",
+          "fasteners": 3,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "auger_horn",
+          "fasteners": 6,
+          "located": false,
+          "mechanism_link": true,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "auger_motor",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "back_splice",
+          "fasteners": 4,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "balance",
+          "fasteners": 3,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "balance_elbow",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "balance_foot",
+          "fasteners": 4,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "bottles",
+          "fasteners": 3,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "bottles_elbow",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "carousel_bearing",
+          "fasteners": 0,
+          "located": true,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "carousel_cradle",
+          "fasteners": 4,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "carousel_deck",
+          "fasteners": 0,
+          "located": true,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "carousel_horn",
+          "fasteners": 6,
+          "located": false,
+          "mechanism_link": true,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "carousel_servo",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "cell",
+          "fasteners": 4,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "controller",
+          "fasteners": 0,
+          "located": true,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "driver_dog",
+          "fasteners": 4,
+          "located": false,
+          "mechanism_link": true,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "e_tray",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "feed",
+          "fasteners": 5,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "feed_bridge",
+          "fasteners": 6,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "feed_elbow",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "feed_end",
+          "fasteners": 2,
+          "located": true,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "feed_screw",
+          "fasteners": 0,
+          "located": true,
+          "mechanism_link": true,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "hopper",
+          "fasteners": 0,
+          "located": true,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "index",
+          "fasteners": 3,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "index_elbow",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "left_clamp",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "motor_flange",
+          "fasteners": 4,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "neck_crown",
+          "fasteners": 0,
+          "located": true,
+          "mechanism_link": true,
+          "connected_to_table": false,
+          "passed": false
+        },
+        {
+          "id": "pan",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "platen",
+          "fasteners": 4,
+          "located": false,
+          "mechanism_link": true,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "pourer_saddle",
+          "fasteners": 5,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "rack",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "right_clamp",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "spine_L",
+          "fasteners": 6,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "spine_R",
+          "fasteners": 7,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "stage_bearing",
+          "fasteners": 0,
+          "located": true,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "stage_cradle",
+          "fasteners": 4,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "stage_deck",
+          "fasteners": 0,
+          "located": true,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "stage_horn",
+          "fasteners": 6,
+          "located": false,
+          "mechanism_link": true,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "stage_servo",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "swing",
+          "fasteners": 3,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "swing_elbow",
+          "fasteners": 2,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "transfer_saddle",
+          "fasteners": 5,
+          "located": false,
+          "mechanism_link": false,
+          "connected_to_table": true,
+          "passed": true
+        },
+        {
+          "id": "turntable",
+          "fasteners": 4,
+          "located": false,
+          "mechanism_link": true,
+          "connected_to_table": true,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "name": "Located parts stay put when the bench is tilted 30 deg toward each side",
+      "passed": false,
+      "measured": 2,
+      "threshold": 0,
+      "unit": "parts",
+      "detail": "feed_end: tilted gravity has a component along the lift-out direction; feed_screw: tilted gravity has a component along the lift-out direction",
+      "items": [
+        {
+          "id": "P1",
+          "locating_part": "turntable",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "P2",
+          "locating_part": "turntable",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "carousel_bearing",
+          "locating_part": "carousel_deck",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "carousel_deck",
+          "locating_part": "carousel_cradle",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "controller",
+          "locating_part": "e_tray",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "developer",
+          "locating_part": "rack",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "feed_end",
+          "locating_part": "feed_bridge",
+          "passed": false,
+          "detail": "tilted gravity has a component along the lift-out direction",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": true,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "feed_screw",
+          "locating_part": "driver_dog",
+          "passed": false,
+          "detail": "tilted gravity has a component along the lift-out direction",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": true,
+          "settled_mm": 0.25
+        },
+        {
+          "id": "flask",
+          "locating_part": "platen",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "funnel",
+          "locating_part": "neck_crown",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "hopper",
+          "locating_part": "feed_bridge",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "neck_crown",
+          "locating_part": "flask",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "soap_dye",
+          "locating_part": "rack",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "spare_A",
+          "locating_part": "turntable",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "spare_B",
+          "locating_part": "turntable",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "stage_bearing",
+          "locating_part": "stage_deck",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "stage_deck",
+          "locating_part": "stage_cradle",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        },
+        {
+          "id": "warm_water",
+          "locating_part": "rack",
+          "passed": true,
+          "detail": "",
+          "lateral_play_mm": 0.25,
+          "gravity_lifts_out": false,
+          "settled_mm": 0.0
+        }
+      ]
+    },
+    {
+      "id": "3.3",
+      "name": "Loose items: all glassware is located and every located part is declared removed or restrained for transport",
+      "passed": true,
+      "measured": 0,
+      "threshold": 0,
+      "unit": "items",
+      "detail": "",
+      "items": []
+    }
+  ]
+}

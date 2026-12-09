@@ -1,0 +1,47 @@
+{
+  "wheel": {
+    "tets": 21462,
+    "fixed_nodes": 148,
+    "loaded_nodes": 58,
+    "torque_Nm": 4.41,
+    "peak_principal_MPa": 9.678699011191052,
+    "peak_shear_MPa": 3.2927847078980466,
+    "peak_layer_normal_MPa": 4.783940035244037,
+    "peak_xyz_normal_MPa": [
+      7.168532366911,
+      8.561591150853902,
+      4.783940035244037
+    ],
+    "max_displacement_mm": 0.13088387636225077
+  },
+  "swing": {
+    "tets": 19438,
+    "fixed_nodes": 149,
+    "loaded_nodes": 699,
+    "torque_Nm": 4.41,
+    "peak_principal_MPa": 13.170863061803516,
+    "peak_shear_MPa": 9.825105553868491,
+    "peak_layer_normal_MPa": 8.38898784409309,
+    "peak_xyz_normal_MPa": [
+      10.740602271448495,
+      13.16294002959944,
+      11.656264492865134
+    ],
+    "max_displacement_mm": 3.1969838381534887
+  },
+  "meter_screw": {
+    "tets": 3947,
+    "fixed_nodes": 100,
+    "loaded_nodes": 36,
+    "torque_Nm": 0.76,
+    "peak_principal_MPa": 17.146369563828753,
+    "peak_shear_MPa": 4.726041645856086,
+    "peak_layer_normal_MPa": 9.404181178382153,
+    "peak_xyz_normal_MPa": [
+      9.404181178382153,
+      12.239711509724597,
+      14.348761220021254
+    ],
+    "max_displacement_mm": 0.9359741392613707
+  }
+}

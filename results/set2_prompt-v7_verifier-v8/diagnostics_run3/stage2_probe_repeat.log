@@ -1,0 +1,331 @@
+{
+  "thread": [
+    {
+      "id": "pourer_foot0",
+      "screw_part": "fasteners/SHCS_ISO4762_M5x25",
+      "receiver_part": "fasteners/nyloc_nut_DIN985_M5",
+      "screw_seat": [
+        236.78,
+        -0.35,
+        45.5
+      ],
+      "screw_tip": [
+        236.78,
+        -0.35,
+        20.5
+      ],
+      "nut_axial_world": [
+        [
+          236.78,
+          -0.35,
+          25.4
+        ],
+        [
+          236.78,
+          -0.35,
+          20.4
+        ]
+      ],
+      "nut_height": 5.0,
+      "overlap": 4.899999999999999,
+      "interval": [
+        20.1,
+        25.1
+      ],
+      "lateral": 0.0,
+      "angle": 0.0,
+      "protrusion": -0.10000000000000142
+    },
+    {
+      "id": "pourer_foot1",
+      "screw_part": "fasteners/SHCS_ISO4762_M5x25",
+      "receiver_part": "fasteners/nyloc_nut_DIN985_M5",
+      "screw_seat": [
+        137.22,
+        -0.35,
+        45.5
+      ],
+      "screw_tip": [
+        137.22,
+        -0.35,
+        20.5
+      ],
+      "nut_axial_world": [
+        [
+          137.22,
+          -0.35,
+          25.4
+        ],
+        [
+          137.22,
+          -0.35,
+          20.4
+        ]
+      ],
+      "nut_height": 5.0,
+      "overlap": 4.899999999999999,
+      "interval": [
+        20.1,
+        25.1
+      ],
+      "lateral": 0.0,
+      "angle": 0.0,
+      "protrusion": -0.10000000000000142
+    }
+  ],
+  "insertion": [
+    {
+      "part": "auger_rotor",
+      "blocker": "auger_head",
+      "offset_mm": 2.0,
+      "insert_direction": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "exact_step_final_overlap_mm3": 0.0,
+      "exact_step_shifted_overlap_mm3": 27.05303973822507,
+      "new_overlap_mm3": 27.05303973822507
+    },
+    {
+      "part": "auger_servo",
+      "blocker": "auger_head",
+      "offset_mm": 1.0,
+      "insert_direction": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "exact_step_final_overlap_mm3": 0.0,
+      "exact_step_shifted_overlap_mm3": 18.918504963605987,
+      "new_overlap_mm3": 18.918504963605987
+    },
+    {
+      "part": "auger_post",
+      "blocker": "carousel_deck",
+      "offset_mm": 40.0,
+      "insert_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exact_step_final_overlap_mm3": 0.0,
+      "exact_step_shifted_overlap_mm3": 3887.5686053042186,
+      "new_overlap_mm3": 3887.5686053042186
+    }
+  ],
+  "tools": [
+    {
+      "id": "auger_hub0",
+      "blocker": "auger_head",
+      "common_volumes": [
+        {
+          "end": "short",
+          "angle_deg": 0,
+          "seated_step_common_mm3": 21.69339218918596
+        },
+        {
+          "end": "short",
+          "angle_deg": 90,
+          "seated_step_common_mm3": 53.35744601503523
+        },
+        {
+          "end": "long",
+          "angle_deg": 0,
+          "seated_step_common_mm3": 10.825317547305506
+        },
+        {
+          "end": "long",
+          "angle_deg": 90,
+          "seated_step_common_mm3": 10.825317547305175
+        }
+      ]
+    },
+    {
+      "id": "auger_hub1",
+      "blocker": "auger_head",
+      "common_volumes": [
+        {
+          "end": "short",
+          "angle_deg": 0,
+          "seated_step_common_mm3": 21.693392189188977
+        },
+        {
+          "end": "short",
+          "angle_deg": 90,
+          "seated_step_common_mm3": 53.35744601504854
+        },
+        {
+          "end": "long",
+          "angle_deg": 0,
+          "seated_step_common_mm3": 10.825317547305527
+        },
+        {
+          "end": "long",
+          "angle_deg": 90,
+          "seated_step_common_mm3": 10.82531754730526
+        }
+      ]
+    },
+    {
+      "id": "auger_hub2",
+      "blocker": "auger_head",
+      "common_volumes": [
+        {
+          "end": "short",
+          "angle_deg": 0,
+          "seated_step_common_mm3": 96.36895130059835
+        },
+        {
+          "end": "short",
+          "angle_deg": 90,
+          "seated_step_common_mm3": 53.35744601505991
+        },
+        {
+          "end": "long",
+          "angle_deg": 0,
+          "seated_step_common_mm3": 10.825317547305453
+        },
+        {
+          "end": "long",
+          "angle_deg": 90,
+          "seated_step_common_mm3": 10.825317547305167
+        }
+      ]
+    },
+    {
+      "id": "auger_hub3",
+      "blocker": "auger_head",
+      "common_volumes": [
+        {
+          "end": "short",
+          "angle_deg": 0,
+          "seated_step_common_mm3": 96.36895130059608
+        },
+        {
+          "end": "short",
+          "angle_deg": 90,
+          "seated_step_common_mm3": 53.35744601503583
+        },
+        {
+          "end": "long",
+          "angle_deg": 0,
+          "seated_step_common_mm3": 10.825317547305472
+        },
+        {
+          "end": "long",
+          "angle_deg": 90,
+          "seated_step_common_mm3": 10.82531754730527
+        }
+      ]
+    },
+    {
+      "id": "scale1",
+      "blocker": "scale_pan",
+      "common_volumes": [
+        {
+          "end": "short",
+          "angle_deg": 0,
+          "seated_step_common_mm3": 351.3449630739496
+        },
+        {
+          "end": "short",
+          "angle_deg": 90,
+          "seated_step_common_mm3": 866.38198126965
+        },
+        {
+          "end": "long",
+          "angle_deg": 0,
+          "seated_step_common_mm3": 110.85125168441584
+        },
+        {
+          "end": "long",
+          "angle_deg": 90,
+          "seated_step_common_mm3": 110.85125168442138
+        }
+      ]
+    },
+    {
+      "id": "scale2",
+      "blocker": "scale_pan",
+      "common_volumes": [
+        {
+          "end": "short",
+          "angle_deg": 0,
+          "seated_step_common_mm3": 351.3449630740538
+        },
+        {
+          "end": "short",
+          "angle_deg": 90,
+          "seated_step_common_mm3": 155.31738973564725
+        },
+        {
+          "end": "long",
+          "angle_deg": 0,
+          "seated_step_common_mm3": 110.85125168441579
+        },
+        {
+          "end": "long",
+          "angle_deg": 90,
+          "seated_step_common_mm3": 110.8512516844213
+        }
+      ]
+    },
+    {
+      "id": "stage2",
+      "blocker": "stage_cradle",
+      "common_volumes": [
+        {
+          "end": "short",
+          "angle_deg": 0,
+          "seated_step_common_mm3": 139.39310229207084
+        },
+        {
+          "end": "short",
+          "angle_deg": 90,
+          "seated_step_common_mm3": 0.0
+        },
+        {
+          "end": "long",
+          "angle_deg": 0,
+          "seated_step_common_mm3": 0.0
+        },
+        {
+          "end": "long",
+          "angle_deg": 90,
+          "seated_step_common_mm3": 0.0
+        }
+      ]
+    }
+  ],
+  "stage2_withdrawal": {
+    "angle_deg": 207.75,
+    "seated_max_swing_deg": 258.5,
+    "pulls": [
+      {
+        "pull_mm": 0,
+        "exact_step_overlap_mm3": 0.0
+      },
+      {
+        "pull_mm": 1,
+        "exact_step_overlap_mm3": 0.0
+      },
+      {
+        "pull_mm": 2,
+        "exact_step_overlap_mm3": 0.0
+      },
+      {
+        "pull_mm": 3,
+        "exact_step_overlap_mm3": 7.297042789696231
+      },
+      {
+        "pull_mm": 4,
+        "exact_step_overlap_mm3": 31.480323869520255
+      },
+      {
+        "pull_mm": 5,
+        "exact_step_overlap_mm3": 62.92365025862775
+      }
+    ]
+  }
+}

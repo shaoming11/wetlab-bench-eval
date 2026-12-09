@@ -1,0 +1,104 @@
+{
+ "units": "mm",
+ "tools": {
+  "tools/hex_key_2p5mm": {
+   "type": "hex_key",
+   "across_flats": 2.5,
+   "long_leg": 112,
+   "short_leg": 18,
+   "files": [
+    "tools/hex_key_2p5mm.step",
+    "tools/hex_key_2p5mm.stl"
+   ],
+   "source": "Wera 950 L, part 05021610001: across flats, long-leg and short-leg lengths from the manufacturer datasheet",
+   "nominal": "straight ends; the bend is modelled as a sharp outer corner (outer envelope of the real bend); regular hex section",
+   "frame": "short leg on the Z axis with its tip at the origin, up to z = short_leg; long leg along +X, centreline at z = short_leg - AF/2, from x = -AF/2 to x = long_leg - AF/2"
+  },
+  "tools/hex_key_3mm": {
+   "type": "hex_key",
+   "across_flats": 3.0,
+   "long_leg": 126,
+   "short_leg": 20,
+   "files": [
+    "tools/hex_key_3mm.step",
+    "tools/hex_key_3mm.stl"
+   ],
+   "source": "Wera 950 L, part 05021615001: across flats, long-leg and short-leg lengths from the manufacturer datasheet",
+   "nominal": "straight ends; the bend is modelled as a sharp outer corner (outer envelope of the real bend); regular hex section",
+   "frame": "short leg on the Z axis with its tip at the origin, up to z = short_leg; long leg along +X, centreline at z = short_leg - AF/2, from x = -AF/2 to x = long_leg - AF/2"
+  },
+  "tools/hex_key_4mm": {
+   "type": "hex_key",
+   "across_flats": 4.0,
+   "long_leg": 140,
+   "short_leg": 25,
+   "files": [
+    "tools/hex_key_4mm.step",
+    "tools/hex_key_4mm.stl"
+   ],
+   "source": "Wera 950 L, part 05021620001: across flats, long-leg and short-leg lengths from the manufacturer datasheet",
+   "nominal": "straight ends; the bend is modelled as a sharp outer corner (outer envelope of the real bend); regular hex section",
+   "frame": "short leg on the Z axis with its tip at the origin, up to z = short_leg; long leg along +X, centreline at z = short_leg - AF/2, from x = -AF/2 to x = long_leg - AF/2"
+  },
+  "tools/nut_driver_5p5mm": {
+   "type": "nut_driver",
+   "across_flats": 5.5,
+   "nose_diameter": 8.4,
+   "blade_length": 125,
+   "total_length": 225,
+   "handle_diameter": 30.0,
+   "files": [
+    "tools/nut_driver_5p5mm.step",
+    "tools/nut_driver_5p5mm.stl"
+   ],
+   "source": "Ko-ken 167M socket driver: nose diameter D, blade length H3 and overall length L from the manufacturer catalogue",
+   "nominal": "blade modelled at the full nose diameter over its whole length; handle diameter 30 mm is a nominal envelope",
+   "frame": "tool axis = Z; socket opening at the origin; blade to z = blade_length; handle to z = total_length"
+  },
+  "tools/nut_driver_8mm": {
+   "type": "nut_driver",
+   "across_flats": 8.0,
+   "nose_diameter": 12.0,
+   "blade_length": 125,
+   "total_length": 235,
+   "handle_diameter": 30.0,
+   "files": [
+    "tools/nut_driver_8mm.step",
+    "tools/nut_driver_8mm.stl"
+   ],
+   "source": "Ko-ken 167M socket driver: nose diameter D, blade length H3 and overall length L from the manufacturer catalogue",
+   "nominal": "blade modelled at the full nose diameter over its whole length; handle diameter 30 mm is a nominal envelope",
+   "frame": "tool axis = Z; socket opening at the origin; blade to z = blade_length; handle to z = total_length"
+  },
+  "tools/long_nose_pliers_5p5mm_grip": {
+   "type": "pliers",
+   "across_flats": 5.5,
+   "jaw_thickness": 1.5,
+   "jaw_height": 2.2,
+   "jaw_length": 40.0,
+   "tip_past_axis": 1.5,
+   "files": [
+    "tools/long_nose_pliers_5p5mm_grip.step",
+    "tools/long_nose_pliers_5p5mm_grip.stl"
+   ],
+   "source": "nominal envelope of long-nose pliers gripping a nut on two opposite flats (not a manufacturer model)",
+   "nominal": "all dimensions nominal: two 1.5 mm jaws, 40 mm long, closed on the flats; body 14 x 8 x 70 mm behind them",
+   "frame": "nut axis = Z through the origin, jaws in the Z=0 plane gripping the flats at Y = +-AF/2, tips at X = +1.5, jaws and body extending toward -X (the direction the pliers come from)"
+  },
+  "tools/long_nose_pliers_8mm_grip": {
+   "type": "pliers",
+   "across_flats": 8.0,
+   "jaw_thickness": 1.5,
+   "jaw_height": 3.5,
+   "jaw_length": 40.0,
+   "tip_past_axis": 1.5,
+   "files": [
+    "tools/long_nose_pliers_8mm_grip.step",
+    "tools/long_nose_pliers_8mm_grip.stl"
+   ],
+   "source": "nominal envelope of long-nose pliers gripping a nut on two opposite flats (not a manufacturer model)",
+   "nominal": "all dimensions nominal: two 1.5 mm jaws, 40 mm long, closed on the flats; body 14 x 8 x 70 mm behind them",
+   "frame": "nut axis = Z through the origin, jaws in the Z=0 plane gripping the flats at Y = +-AF/2, tips at X = +1.5, jaws and body extending toward -X (the direction the pliers come from)"
+  }
+ }
+}

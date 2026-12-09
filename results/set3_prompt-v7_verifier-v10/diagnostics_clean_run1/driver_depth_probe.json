@@ -1,0 +1,156 @@
+[
+  {
+    "screw": "feed_ear_0",
+    "samples": [
+      {
+        "pull_mm": 0.3,
+        "nominal_nut_body_covered_mm": 3.700001221857293,
+        "overlap_mm3": {
+          "feeder_shell": 9.933440035597812,
+          "feed_screw": 0.0
+        }
+      },
+      {
+        "pull_mm": 0.5,
+        "nominal_nut_body_covered_mm": 3.5000012218572927,
+        "overlap_mm3": {
+          "feeder_shell": 9.396496677532491,
+          "feed_screw": 0.0
+        }
+      },
+      {
+        "pull_mm": 1.0,
+        "nominal_nut_body_covered_mm": 3.0000012218572927,
+        "overlap_mm3": {
+          "feeder_shell": 8.054138282369113,
+          "feed_screw": 0.0
+        }
+      },
+      {
+        "pull_mm": 1.5,
+        "nominal_nut_body_covered_mm": 2.5000012218572927,
+        "overlap_mm3": {
+          "feeder_shell": 6.711779887205733,
+          "feed_screw": 0.0
+        }
+      },
+      {
+        "pull_mm": 2.0,
+        "nominal_nut_body_covered_mm": 2.0000012218572927,
+        "overlap_mm3": {
+          "feeder_shell": 5.369421492042353,
+          "feed_screw": 0.0
+        }
+      },
+      {
+        "pull_mm": 2.5,
+        "nominal_nut_body_covered_mm": 1.5000012218572927,
+        "overlap_mm3": {
+          "feeder_shell": 4.0270630968789725,
+          "feed_screw": 0.0
+        }
+      },
+      {
+        "pull_mm": 3.0,
+        "nominal_nut_body_covered_mm": 1.0000012218572927,
+        "overlap_mm3": {
+          "feeder_shell": 2.684704701715593,
+          "feed_screw": 0.0
+        }
+      },
+      {
+        "pull_mm": 3.5,
+        "nominal_nut_body_covered_mm": 0.5000012218572927,
+        "overlap_mm3": {
+          "feeder_shell": 1.3423463065522134,
+          "feed_screw": 0.0
+        }
+      },
+      {
+        "pull_mm": 3.9,
+        "nominal_nut_body_covered_mm": 0.10000122185729277,
+        "overlap_mm3": {
+          "feeder_shell": 0.2684595904215709,
+          "feed_screw": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "screw": "feed_ear_1",
+    "samples": [
+      {
+        "pull_mm": 0.3,
+        "nominal_nut_body_covered_mm": 3.700001221857293,
+        "overlap_mm3": {
+          "feeder_shell": 4795.081411736545,
+          "feed_screw": 1135.5867917846183
+        }
+      },
+      {
+        "pull_mm": 0.5,
+        "nominal_nut_body_covered_mm": 3.5000012218572927,
+        "overlap_mm3": {
+          "feeder_shell": 4777.913406359016,
+          "feed_screw": 1125.5518374951982
+        }
+      },
+      {
+        "pull_mm": 1.0,
+        "nominal_nut_body_covered_mm": 3.0000012218572927,
+        "overlap_mm3": {
+          "feeder_shell": 4734.993392915194,
+          "feed_screw": 1100.464451771662
+        }
+      },
+      {
+        "pull_mm": 1.5,
+        "nominal_nut_body_covered_mm": 2.5000012218572927,
+        "overlap_mm3": {
+          "feeder_shell": 4692.073379471375,
+          "feed_screw": 1075.377066048121
+        }
+      },
+      {
+        "pull_mm": 2.0,
+        "nominal_nut_body_covered_mm": 2.0000012218572927,
+        "overlap_mm3": {
+          "feeder_shell": 4649.153366027558,
+          "feed_screw": 1049.593734188583
+        }
+      },
+      {
+        "pull_mm": 2.5,
+        "nominal_nut_body_covered_mm": 1.5000012218572927,
+        "overlap_mm3": {
+          "feeder_shell": 4606.2333525837375,
+          "feed_screw": 1019.1340073685296
+        }
+      },
+      {
+        "pull_mm": 3.0,
+        "nominal_nut_body_covered_mm": 1.0000012218572927,
+        "overlap_mm3": {
+          "feeder_shell": 4563.313339139914,
+          "feed_screw": 982.1572307791384
+        }
+      },
+      {
+        "pull_mm": 3.5,
+        "nominal_nut_body_covered_mm": 0.5000012218572927,
+        "overlap_mm3": {
+          "feeder_shell": 4520.393325696093,
+          "feed_screw": 938.6518669805616
+        }
+      },
+      {
+        "pull_mm": 3.9,
+        "nominal_nut_body_covered_mm": 0.10000122185729277,
+        "overlap_mm3": {
+          "feeder_shell": 4486.05731494104,
+          "feed_screw": 899.1469421675797
+        }
+      }
+    ]
+  }
+]

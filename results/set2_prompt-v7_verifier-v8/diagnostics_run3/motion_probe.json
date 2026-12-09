@@ -1,0 +1,35 @@
+{
+  "developer_displacement_max_abs": 2.842170943040401e-14,
+  "samples": [
+    {
+      "time_s": 3.8,
+      "mesh_distance_mm": 24.06797236909124,
+      "exact_distance_mm": 24.067972359017592,
+      "exact_common_mm3": 0.0
+    },
+    {
+      "time_s": 3.98,
+      "mesh_distance_mm": 0.0,
+      "exact_distance_mm": 0.0,
+      "exact_common_mm3": 13.559392590589827
+    },
+    {
+      "time_s": 4.0,
+      "mesh_distance_mm": 0.0,
+      "exact_distance_mm": 0.0,
+      "exact_common_mm3": 97.3068065445477
+    },
+    {
+      "time_s": 4.2,
+      "mesh_distance_mm": 0.0,
+      "exact_distance_mm": 0.0,
+      "exact_common_mm3": 928.1338578889784
+    },
+    {
+      "time_s": 4.5,
+      "mesh_distance_mm": 0.0,
+      "exact_distance_mm": 0.0,
+      "exact_common_mm3": 1343.2603883378097
+    }
+  ]
+}

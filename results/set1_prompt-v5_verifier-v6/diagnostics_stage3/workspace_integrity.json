@@ -1,0 +1,87 @@
+[
+  {
+    "rollout_id": "v6 run 1",
+    "checks": [
+      {
+        "file": "submission/COMPLETION.md",
+        "matches_saved_archive": true,
+        "sha256": "31ca25678532e00a3d7cb4f2de48c47523e65f984a32e08a626ecc746e199528"
+      },
+      {
+        "file": "submission/assembly.json",
+        "matches_saved_archive": true,
+        "sha256": "1c02f96cbc1a9d0ec0681223d66a5f34d89df97aafa60e4596226557ab804e74"
+      },
+      {
+        "file": "submission/fasteners.csv",
+        "matches_saved_archive": true,
+        "sha256": "54b93c551c75e9b4196f234bf4e26c415e9b88963ab31456f3a6f4bba4803ec9"
+      },
+      {
+        "file": "submission/located.csv",
+        "matches_saved_archive": true,
+        "sha256": "ca79abadce0ad499987e820a20095b116373cea8da75e7bf1fa1ba49050b9403"
+      }
+    ]
+  },
+  {
+    "rollout_id": "v6 run 2",
+    "checks": [
+      {
+        "file": "submission/COMPLETION.md",
+        "matches_saved_archive": true,
+        "sha256": "0359b081e149cf132f5820cae01b54f8a7a77de68c62b010bfd814930fd8a81a"
+      },
+      {
+        "file": "submission/assembly.json",
+        "matches_saved_archive": true,
+        "sha256": "d2883a3c30084bd10dbc6b9d5f76537221acf3584581555fc8357fec6038dbff"
+      },
+      {
+        "file": "submission/fasteners.csv",
+        "matches_saved_archive": true,
+        "sha256": "9edaaa5c86df5765caad9f93b277bd604b52cb74f97b9430bc615afef7d43f71"
+      },
+      {
+        "file": "submission/located.csv",
+        "matches_saved_archive": true,
+        "sha256": "56d2c089262bf79f944864a7907ec4baaec60463a15c273979588d579a152f8f"
+      }
+    ]
+  },
+  {
+    "rollout_id": "v6 run 3",
+    "checks": [
+      {
+        "file": "submission/COMPLETION.md",
+        "matches_saved_archive": true,
+        "sha256": "ec45aaefc294623fa144f46827bb1dd9aefb65bf475e25dcf2ec5c49cff7d438"
+      },
+      {
+        "file": "submission/assembly.json",
+        "matches_saved_archive": true,
+        "sha256": "16d29fe8ced2d6017f0d346566863ede7d8290285f3747cc38275e5b2c9c4db3"
+      },
+      {
+        "file": "submission/fasteners.csv",
+        "matches_saved_archive": true,
+        "sha256": "dfd3eff7ec789d2e639d39a3756f7d1846587451aae2c7ba4135587981893beb"
+      },
+      {
+        "file": "submission/located.csv",
+        "matches_saved_archive": true,
+        "sha256": "7127f243c102b33291615a509a956501067fab450d476533f9abfb60dd57a0a9"
+      },
+      {
+        "file": "submission/parts/ControllerDrawer.step",
+        "matches_saved_archive": true,
+        "sha256": "6e3f8646b549fe2c7d5349e6605a915bc8409498ca62a370c164a4d392b07299"
+      },
+      {
+        "file": "submission/parts/DrawerStop.step",
+        "matches_saved_archive": true,
+        "sha256": "adb001a9d4b6557901f7734b02f4b374a4b68fb0f343d320be5d5286341b590d"
+      }
+    ]
+  }
+]

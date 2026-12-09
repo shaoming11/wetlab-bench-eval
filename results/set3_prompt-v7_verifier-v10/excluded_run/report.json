@@ -1,0 +1,4834 @@
+{
+ "verifier_version": "1.0.0",
+ "submission": "/session/workspace/submission",
+ "stages": {
+  "stage0": {
+   "title": "Stage 0: gates",
+   "passed": true,
+   "n_checks": 8,
+   "n_passed": 8,
+   "checks": [
+    {
+     "id": "0.1",
+     "name": "Files load",
+     "passed": true,
+     "measured": 0,
+     "threshold": 0,
+     "unit": "problems",
+     "detail": "",
+     "items": []
+    },
+    {
+     "id": "0.2",
+     "name": "Library integrity and materials",
+     "passed": true,
+     "measured": 0,
+     "threshold": 0,
+     "unit": "problems",
+     "detail": "",
+     "items": []
+    },
+    {
+     "id": "0.3",
+     "name": "Site envelope (front keep-out, side edges, table plane; rear overhang allowed)",
+     "passed": true,
+     "measured": 0.0,
+     "threshold": 0.0,
+     "unit": "mm margin",
+     "detail": "",
+     "items": []
+    },
+    {
+     "id": "0.4",
+     "name": "Travel fit (carry-on 560 x 360 x 230)",
+     "passed": true,
+     "measured": 0.0,
+     "threshold": 0.0,
+     "unit": "mm outside",
+     "detail": "",
+     "items": []
+    },
+    {
+     "id": "0.5",
+     "name": "Bill of materials (library quantities, <= 8 uncut rails, print volume)",
+     "passed": true,
+     "measured": 0,
+     "threshold": 0,
+     "unit": "problems",
+     "detail": "",
+     "items": []
+    },
+    {
+     "id": "0.6",
+     "name": "No static interference (mean overlap thickness 2V/A)",
+     "passed": true,
+     "measured": 0.0,
+     "threshold": 0.3,
+     "unit": "mm",
+     "detail": "",
+     "items": []
+    },
+    {
+     "id": "0.7",
+     "name": "Trajectories present, continuous, within URDF joint limits",
+     "passed": true,
+     "measured": 0,
+     "threshold": 0,
+     "unit": "problems",
+     "detail": "",
+     "items": []
+    },
+    {
+     "id": "0.8",
+     "name": "Smooth motion (velocity, acceleration, jerk, singularity margin, tool speed)",
+     "passed": true,
+     "measured": {
+      "max_vel": 1.214,
+      "max_acc": 1.212,
+      "max_jerk": 11.3,
+      "min_sigma": 0.042,
+      "max_tool_speed": 0.273
+     },
+     "threshold": {
+      "max_vel": 4.5,
+      "max_acc": 15.0,
+      "max_jerk": 300.0,
+      "min_sigma": 0.02,
+      "max_tool_speed": 1.0
+     },
+     "unit": "rad/s, rad/s2, rad/s3, m/rad, m/s",
+     "detail": "",
+     "items": []
+    }
+   ]
+  },
+  "stage1": {
+   "title": "Stage 1: arm paths",
+   "passed": true,
+   "n_checks": 7,
+   "n_passed": 7,
+   "checks": [
+    {
+     "id": "1.1",
+     "name": "Minimum clearance of arms and held glassware (to the bench and between the arms)",
+     "passed": true,
+     "measured": 5.3,
+     "threshold": 3.0,
+     "unit": "mm",
+     "detail": "tightest: held:P2 x cell_live_0 at ('s7', 6.7); contact samples: 0",
+     "items": []
+    },
+    {
+     "id": "1.2",
+     "name": "No arm sweeps through the front keep-out",
+     "passed": true,
+     "measured": null,
+     "threshold": 0.0,
+     "unit": "mm",
+     "detail": "",
+     "items": []
+    },
+    {
+     "id": "1.3",
+     "name": "Grasps: both jaws on the beaker at every grasp",
+     "passed": true,
+     "measured": 0,
+     "threshold": 0,
+     "unit": "problems",
+     "detail": "",
+     "items": [
+      {
+       "step": "s2",
+       "arm": "transfer",
+       "object": "P1",
+       "jaw_gaps_mm": {
+        "gripper": 0.0,
+        "moving_jaw_so101_v1": 0.0
+       },
+       "passed": true
+      },
+      {
+       "step": "s3",
+       "arm": "pourer",
+       "object": "developer",
+       "jaw_gaps_mm": {
+        "gripper": 0.0,
+        "moving_jaw_so101_v1": 0.0
+       },
+       "passed": true
+      },
+      {
+       "step": "s4",
+       "arm": "pourer",
+       "object": "P1",
+       "jaw_gaps_mm": {
+        "gripper": 0.0,
+        "moving_jaw_so101_v1": 0.0
+       },
+       "passed": true
+      },
+      {
+       "step": "s4",
+       "arm": "transfer",
+       "object": "P1",
+       "jaw_gaps_mm": {
+        "gripper": 0.0,
+        "moving_jaw_so101_v1": 0.0
+       },
+       "passed": true
+      },
+      {
+       "step": "s5",
+       "arm": "transfer",
+       "object": "P2",
+       "jaw_gaps_mm": {
+        "gripper": 0.0,
+        "moving_jaw_so101_v1": 0.0
+       },
+       "passed": true
+      },
+      {
+       "step": "s6",
+       "arm": "pourer",
+       "object": "warm_water",
+       "jaw_gaps_mm": {
+        "gripper": 0.0,
+        "moving_jaw_so101_v1": 0.0
+       },
+       "passed": true
+      },
+      {
+       "step": "s7",
+       "arm": "pourer",
+       "object": "P2",
+       "jaw_gaps_mm": {
+        "gripper": 0.0,
+        "moving_jaw_so101_v1": 0.0
+       },
+       "passed": true
+      },
+      {
+       "step": "s7",
+       "arm": "transfer",
+       "object": "P2",
+       "jaw_gaps_mm": {
+        "gripper": 0.0,
+        "moving_jaw_so101_v1": 0.0
+       },
+       "passed": true
+      }
+     ]
+    },
+    {
+     "id": "1.4",
+     "name": "Pours: the lip stays over the target opening for the whole pour",
+     "passed": true,
+     "measured": 26.8,
+     "threshold": 0.0,
+     "unit": "mm min lip margin",
+     "detail": "",
+     "items": [
+      {
+       "step": "s3",
+       "arm": "pourer",
+       "object": "developer",
+       "target": "P1",
+       "lip_margin_mm": 26.8,
+       "max_tilt_deg": 110.0,
+       "passed": true
+      },
+      {
+       "step": "s4",
+       "arm": "pourer",
+       "object": "P1",
+       "target": "funnel",
+       "lip_margin_mm": 49.8,
+       "max_tilt_deg": 110.0,
+       "passed": true
+      },
+      {
+       "step": "s6",
+       "arm": "pourer",
+       "object": "warm_water",
+       "target": "P2",
+       "lip_margin_mm": 26.8,
+       "max_tilt_deg": 110.0,
+       "passed": true
+      },
+      {
+       "step": "s7",
+       "arm": "pourer",
+       "object": "P2",
+       "target": "funnel",
+       "lip_margin_mm": 49.8,
+       "max_tilt_deg": 110.0,
+       "passed": true
+      }
+     ]
+    },
+    {
+     "id": "1.5",
+     "name": "Joint torque with a full beaker (inverse dynamics)",
+     "passed": true,
+     "measured": 1.137,
+     "threshold": 2.23,
+     "unit": "N m",
+     "detail": "",
+     "items": []
+    },
+    {
+     "id": "1.6",
+     "name": "Robustness: 50 replays with perturbed arm bases, no contact and pours on target",
+     "passed": true,
+     "measured": 50,
+     "threshold": 40,
+     "unit": "replays",
+     "detail": "",
+     "items": [
+      {
+       "id": "replay_00",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 25.9,
+       "passed": true
+      },
+      {
+       "id": "replay_01",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 24.8,
+       "passed": true
+      },
+      {
+       "id": "replay_02",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 22.2,
+       "passed": true
+      },
+      {
+       "id": "replay_03",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 25.0,
+       "passed": true
+      },
+      {
+       "id": "replay_04",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 23.3,
+       "passed": true
+      },
+      {
+       "id": "replay_05",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 24.1,
+       "passed": true
+      },
+      {
+       "id": "replay_06",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 21.7,
+       "passed": true
+      },
+      {
+       "id": "replay_07",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 25.6,
+       "passed": true
+      },
+      {
+       "id": "replay_08",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 25.9,
+       "passed": true
+      },
+      {
+       "id": "replay_09",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 25.1,
+       "passed": true
+      },
+      {
+       "id": "replay_10",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 25.8,
+       "passed": true
+      },
+      {
+       "id": "replay_11",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 25.8,
+       "passed": true
+      },
+      {
+       "id": "replay_12",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 21.8,
+       "passed": true
+      },
+      {
+       "id": "replay_13",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 25.0,
+       "passed": true
+      },
+      {
+       "id": "replay_14",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 24.7,
+       "passed": true
+      },
+      {
+       "id": "replay_15",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 24.8,
+       "passed": true
+      },
+      {
+       "id": "replay_16",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 24.2,
+       "passed": true
+      },
+      {
+       "id": "replay_17",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 25.9,
+       "passed": true
+      },
+      {
+       "id": "replay_18",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 22.0,
+       "passed": true
+      },
+      {
+       "id": "replay_19",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 26.0,
+       "passed": true
+      },
+      {
+       "id": "replay_20",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 25.9,
+       "passed": true
+      },
+      {
+       "id": "replay_21",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 25.6,
+       "passed": true
+      },
+      {
+       "id": "replay_22",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 24.4,
+       "passed": true
+      },
+      {
+       "id": "replay_23",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 24.3,
+       "passed": true
+      },
+      {
+       "id": "replay_24",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 21.4,
+       "passed": true
+      },
+      {
+       "id": "replay_25",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 24.1,
+       "passed": true
+      },
+      {
+       "id": "replay_26",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 24.4,
+       "passed": true
+      },
+      {
+       "id": "replay_27",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 23.8,
+       "passed": true
+      },
+      {
+       "id": "replay_28",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 26.3,
+       "passed": true
+      },
+      {
+       "id": "replay_29",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 23.9,
+       "passed": true
+      },
+      {
+       "id": "replay_30",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 25.1,
+       "passed": true
+      },
+      {
+       "id": "replay_31",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 22.2,
+       "passed": true
+      },
+      {
+       "id": "replay_32",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 23.3,
+       "passed": true
+      },
+      {
+       "id": "replay_33",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 24.0,
+       "passed": true
+      },
+      {
+       "id": "replay_34",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 22.3,
+       "passed": true
+      },
+      {
+       "id": "replay_35",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 23.8,
+       "passed": true
+      },
+      {
+       "id": "replay_36",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 24.2,
+       "passed": true
+      },
+      {
+       "id": "replay_37",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 23.6,
+       "passed": true
+      },
+      {
+       "id": "replay_38",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 22.3,
+       "passed": true
+      },
+      {
+       "id": "replay_39",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 24.6,
+       "passed": true
+      },
+      {
+       "id": "replay_40",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 24.3,
+       "passed": true
+      },
+      {
+       "id": "replay_41",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 25.5,
+       "passed": true
+      },
+      {
+       "id": "replay_42",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 20.1,
+       "passed": true
+      },
+      {
+       "id": "replay_43",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 25.9,
+       "passed": true
+      },
+      {
+       "id": "replay_44",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 25.4,
+       "passed": true
+      },
+      {
+       "id": "replay_45",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 25.5,
+       "passed": true
+      },
+      {
+       "id": "replay_46",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 24.8,
+       "passed": true
+      },
+      {
+       "id": "replay_47",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 24.4,
+       "passed": true
+      },
+      {
+       "id": "replay_48",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 20.8,
+       "passed": true
+      },
+      {
+       "id": "replay_49",
+       "contacts": 0,
+       "first_contact": "None",
+       "worst_lip_margin_mm": 24.8,
+       "passed": true
+      }
+     ]
+    },
+    {
+     "id": "1.7",
+     "name": "Stage travel: the funnel ends at least 90 mm from where it was at each pour into it, moved by the stage only",
+     "passed": true,
+     "measured": 103.9,
+     "threshold": 90.0,
+     "unit": "mm",
+     "detail": "",
+     "items": []
+    }
+   ]
+  },
+  "stage2": {
+   "title": "Stage 2: can a person assemble it",
+   "passed": false,
+   "n_checks": 7,
+   "n_passed": 6,
+   "checks": [
+    {
+     "id": "2.1",
+     "name": "Assembly sequence is complete and consistent",
+     "passed": true,
+     "measured": 0,
+     "threshold": 0,
+     "unit": "problems",
+     "detail": "",
+     "items": []
+    },
+    {
+     "id": "2.2",
+     "name": "Fastener schedule: one valid row per screw",
+     "passed": true,
+     "measured": 0,
+     "threshold": 0,
+     "unit": "problems",
+     "detail": "",
+     "items": []
+    },
+    {
+     "id": "2.3",
+     "name": "Thread engagement",
+     "passed": true,
+     "measured": 0.0,
+     "threshold": 0.0,
+     "unit": "mm min margin",
+     "detail": "58 checked",
+     "items": [
+      {
+       "id": "box_bolt_0",
+       "receiver": "box_bolt_0_tn",
+       "type": "tnut",
+       "engagement_mm": 5.0,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "box_bolt_1",
+       "receiver": "box_bolt_1_tn",
+       "type": "tnut",
+       "engagement_mm": 5.0,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "cartridge_bolt_0",
+       "receiver": "cartridge_bolt_0_nut",
+       "type": "nut",
+       "engagement_mm": 4.7,
+       "required": "through the whole nut",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "cartridge_bolt_1",
+       "receiver": "cartridge_bolt_1_nut",
+       "type": "nut",
+       "engagement_mm": 4.7,
+       "required": "through the whole nut",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "cell_fixed_0",
+       "receiver": "load_bar",
+       "type": "tapped",
+       "engagement_mm": 3.99,
+       "required": ">= 2.40 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "cell_fixed_1",
+       "receiver": "load_bar",
+       "type": "tapped",
+       "engagement_mm": 3.99,
+       "required": ">= 2.40 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "cell_live_0",
+       "receiver": "load_bar",
+       "type": "tapped",
+       "engagement_mm": 3.99,
+       "required": ">= 2.40 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "cell_live_1",
+       "receiver": "load_bar",
+       "type": "tapped",
+       "engagement_mm": 3.99,
+       "required": ">= 2.40 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "feeder_anchor_0",
+       "receiver": "feeder_anchor_0_tn",
+       "type": "tnut",
+       "engagement_mm": 5.0,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "feeder_anchor_1",
+       "receiver": "feeder_anchor_1_tn",
+       "type": "tnut",
+       "engagement_mm": 5.0,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "feeder_drive_0",
+       "receiver": "feeder_horn",
+       "type": "tapped",
+       "engagement_mm": 1.99,
+       "required": ">= 1.80 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "feeder_drive_1",
+       "receiver": "feeder_horn",
+       "type": "tapped",
+       "engagement_mm": 1.99,
+       "required": ">= 1.80 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "feeder_drive_2",
+       "receiver": "feeder_horn",
+       "type": "tapped",
+       "engagement_mm": 1.99,
+       "required": ">= 1.80 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "feeder_drive_3",
+       "receiver": "feeder_horn",
+       "type": "tapped",
+       "engagement_mm": 1.99,
+       "required": ">= 1.80 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "feeder_ear_0",
+       "receiver": "feeder_ear_0_nut",
+       "type": "nut",
+       "engagement_mm": 2.4,
+       "required": "through the whole nut",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "feeder_ear_1",
+       "receiver": "feeder_ear_1_nut",
+       "type": "nut",
+       "engagement_mm": 2.4,
+       "required": "through the whole nut",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "front_east_angle_cross",
+       "receiver": "front_east_angle_cross_tn",
+       "type": "tnut",
+       "engagement_mm": 4.5,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "front_east_angle_runner",
+       "receiver": "front_east_angle_runner_tn",
+       "type": "tnut",
+       "engagement_mm": 4.5,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "front_west_angle_cross",
+       "receiver": "front_west_angle_cross_tn",
+       "type": "tnut",
+       "engagement_mm": 4.5,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "front_west_angle_runner",
+       "receiver": "front_west_angle_runner_tn",
+       "type": "tnut",
+       "engagement_mm": 4.5,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "guide_bolt_0",
+       "receiver": "guide_bolt_0_nut",
+       "type": "nut",
+       "engagement_mm": 2.4,
+       "required": "through the whole nut",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "guide_bolt_1",
+       "receiver": "guide_bolt_1_nut",
+       "type": "nut",
+       "engagement_mm": 2.4,
+       "required": "through the whole nut",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "index_anchor_0",
+       "receiver": "index_anchor_0_tn",
+       "type": "tnut",
+       "engagement_mm": 5.1,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "index_anchor_1",
+       "receiver": "index_anchor_1_tn",
+       "type": "tnut",
+       "engagement_mm": 5.1,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "index_drive_0",
+       "receiver": "index_horn",
+       "type": "tapped",
+       "engagement_mm": 1.99,
+       "required": ">= 1.80 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "index_drive_1",
+       "receiver": "index_horn",
+       "type": "tapped",
+       "engagement_mm": 1.99,
+       "required": ">= 1.80 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "index_drive_2",
+       "receiver": "index_horn",
+       "type": "tapped",
+       "engagement_mm": 1.99,
+       "required": ">= 1.80 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "index_drive_3",
+       "receiver": "index_horn",
+       "type": "tapped",
+       "engagement_mm": 1.99,
+       "required": ">= 1.80 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "index_ear_0",
+       "receiver": "index_ear_0_nut",
+       "type": "nyloc",
+       "engagement_mm": 4.0,
+       "required": "through the whole nut and its nylon ring",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "index_ear_1",
+       "receiver": "index_ear_1_nut",
+       "type": "nyloc",
+       "engagement_mm": 4.0,
+       "required": "through the whole nut and its nylon ring",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "mid_east_angle_cross",
+       "receiver": "mid_east_angle_cross_tn",
+       "type": "tnut",
+       "engagement_mm": 4.5,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "mid_east_angle_runner",
+       "receiver": "mid_east_angle_runner_tn",
+       "type": "tnut",
+       "engagement_mm": 4.5,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "mid_west_angle_cross",
+       "receiver": "mid_west_angle_cross_tn",
+       "type": "tnut",
+       "engagement_mm": 4.5,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "mid_west_angle_runner",
+       "receiver": "mid_west_angle_runner_tn",
+       "type": "tnut",
+       "engagement_mm": 4.5,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "pourer_base_0",
+       "receiver": "pourer_base_0_nut",
+       "type": "nyloc",
+       "engagement_mm": 4.0,
+       "required": "through the whole nut and its nylon ring",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "pourer_base_1",
+       "receiver": "pourer_base_1_nut",
+       "type": "nyloc",
+       "engagement_mm": 4.0,
+       "required": "through the whole nut and its nylon ring",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "pourer_rail_0",
+       "receiver": "pourer_rail_0_tn",
+       "type": "tnut",
+       "engagement_mm": 5.1,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "pourer_rail_1",
+       "receiver": "pourer_rail_1_tn",
+       "type": "tnut",
+       "engagement_mm": 5.1,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "rack_bolt_0",
+       "receiver": "rack_bolt_0_tn",
+       "type": "tnut",
+       "engagement_mm": 5.0,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "rack_bolt_1",
+       "receiver": "rack_bolt_1_tn",
+       "type": "tnut",
+       "engagement_mm": 5.0,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "rear_east_angle_cross",
+       "receiver": "rear_east_angle_cross_tn",
+       "type": "tnut",
+       "engagement_mm": 4.5,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "rear_east_angle_runner",
+       "receiver": "rear_east_angle_runner_tn",
+       "type": "tnut",
+       "engagement_mm": 4.5,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "rear_west_angle_cross",
+       "receiver": "rear_west_angle_cross_tn",
+       "type": "tnut",
+       "engagement_mm": 4.5,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "rear_west_angle_runner",
+       "receiver": "rear_west_angle_runner_tn",
+       "type": "tnut",
+       "engagement_mm": 4.5,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "scale_anchor_0",
+       "receiver": "scale_anchor_0_tn",
+       "type": "tnut",
+       "engagement_mm": 5.0,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "scale_anchor_1",
+       "receiver": "scale_anchor_1_tn",
+       "type": "tnut",
+       "engagement_mm": 5.0,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "stage_anchor_0",
+       "receiver": "stage_anchor_0_tn",
+       "type": "tnut",
+       "engagement_mm": 5.0,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "stage_anchor_1",
+       "receiver": "stage_anchor_1_tn",
+       "type": "tnut",
+       "engagement_mm": 5.0,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "stage_drive_0",
+       "receiver": "stage_horn",
+       "type": "tapped",
+       "engagement_mm": 1.99,
+       "required": ">= 1.80 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "stage_drive_1",
+       "receiver": "stage_horn",
+       "type": "tapped",
+       "engagement_mm": 1.99,
+       "required": ">= 1.80 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "stage_drive_2",
+       "receiver": "stage_horn",
+       "type": "tapped",
+       "engagement_mm": 1.99,
+       "required": ">= 1.80 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "stage_drive_3",
+       "receiver": "stage_horn",
+       "type": "tapped",
+       "engagement_mm": 1.99,
+       "required": ">= 1.80 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "stage_ear_0",
+       "receiver": "stage_ear_0_nut",
+       "type": "nyloc",
+       "engagement_mm": 4.0,
+       "required": "through the whole nut and its nylon ring",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "stage_ear_1",
+       "receiver": "stage_ear_1_nut",
+       "type": "nyloc",
+       "engagement_mm": 4.0,
+       "required": "through the whole nut and its nylon ring",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "transfer_base_0",
+       "receiver": "transfer_base_0_nut",
+       "type": "nyloc",
+       "engagement_mm": 4.0,
+       "required": "through the whole nut and its nylon ring",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "transfer_base_1",
+       "receiver": "transfer_base_1_nut",
+       "type": "nyloc",
+       "engagement_mm": 4.0,
+       "required": "through the whole nut and its nylon ring",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "transfer_rail_0",
+       "receiver": "transfer_rail_0_tn",
+       "type": "tnut",
+       "engagement_mm": 5.1,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "transfer_rail_1",
+       "receiver": "transfer_rail_1_tn",
+       "type": "tnut",
+       "engagement_mm": 5.1,
+       "required": ">= 1.20 mm",
+       "passed": true,
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "id": "2.4",
+     "name": "Screw heads seat on the clamped parts and shanks pass through them",
+     "passed": true,
+     "measured": 0.0,
+     "threshold": 1.2,
+     "unit": "mm max seat gap",
+     "detail": "58 checked",
+     "items": [
+      {
+       "id": "box_bolt_0",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "box_bolt_1",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "cartridge_bolt_0",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "cartridge_bolt_1",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "cell_fixed_0",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.25,
+       "passed": true
+      },
+      {
+       "id": "cell_fixed_1",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.25,
+       "passed": true
+      },
+      {
+       "id": "cell_live_0",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.25,
+       "passed": true
+      },
+      {
+       "id": "cell_live_1",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.24,
+       "passed": true
+      },
+      {
+       "id": "feeder_anchor_0",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.25,
+       "passed": true
+      },
+      {
+       "id": "feeder_anchor_1",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.25,
+       "passed": true
+      },
+      {
+       "id": "feeder_drive_0",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 0.95,
+       "passed": true
+      },
+      {
+       "id": "feeder_drive_1",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 0.95,
+       "passed": true
+      },
+      {
+       "id": "feeder_drive_2",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 0.95,
+       "passed": true
+      },
+      {
+       "id": "feeder_drive_3",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 0.95,
+       "passed": true
+      },
+      {
+       "id": "feeder_ear_0",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "feeder_ear_1",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "front_east_angle_cross",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "front_east_angle_runner",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "front_west_angle_cross",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "front_west_angle_runner",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "guide_bolt_0",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.0,
+       "passed": true
+      },
+      {
+       "id": "guide_bolt_1",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.0,
+       "passed": true
+      },
+      {
+       "id": "index_anchor_0",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "index_anchor_1",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "index_drive_0",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 0.95,
+       "passed": true
+      },
+      {
+       "id": "index_drive_1",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 0.95,
+       "passed": true
+      },
+      {
+       "id": "index_drive_2",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 0.95,
+       "passed": true
+      },
+      {
+       "id": "index_drive_3",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 0.95,
+       "passed": true
+      },
+      {
+       "id": "index_ear_0",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "index_ear_1",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "mid_east_angle_cross",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "mid_east_angle_runner",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "mid_west_angle_cross",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "mid_west_angle_runner",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "pourer_base_0",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.05,
+       "passed": true
+      },
+      {
+       "id": "pourer_base_1",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.05,
+       "passed": true
+      },
+      {
+       "id": "pourer_rail_0",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "pourer_rail_1",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "rack_bolt_0",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.24,
+       "passed": true
+      },
+      {
+       "id": "rack_bolt_1",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.25,
+       "passed": true
+      },
+      {
+       "id": "rear_east_angle_cross",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "rear_east_angle_runner",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "rear_west_angle_cross",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "rear_west_angle_runner",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "scale_anchor_0",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "scale_anchor_1",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "stage_anchor_0",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.25,
+       "passed": true
+      },
+      {
+       "id": "stage_anchor_1",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.25,
+       "passed": true
+      },
+      {
+       "id": "stage_drive_0",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 0.95,
+       "passed": true
+      },
+      {
+       "id": "stage_drive_1",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 0.95,
+       "passed": true
+      },
+      {
+       "id": "stage_drive_2",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 0.95,
+       "passed": true
+      },
+      {
+       "id": "stage_drive_3",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 0.95,
+       "passed": true
+      },
+      {
+       "id": "stage_ear_0",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "stage_ear_1",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "transfer_base_0",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.05,
+       "passed": true
+      },
+      {
+       "id": "transfer_base_1",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.05,
+       "passed": true
+      },
+      {
+       "id": "transfer_rail_0",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      },
+      {
+       "id": "transfer_rail_1",
+       "seat_gap_mm": 0.0,
+       "shank_to_hole_wall_mm": 1.49,
+       "passed": true
+      }
+     ]
+    },
+    {
+     "id": "2.5",
+     "name": "Hex-key access at the installation step (real L-key, swing and withdrawal)",
+     "passed": true,
+     "measured": 151.5,
+     "threshold": 60.0,
+     "unit": "deg min swing",
+     "detail": "58 checked",
+     "items": [
+      {
+       "id": "box_bolt_0",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 207.5,
+        "free_total_deg": 207.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "electronics",
+         "arm:pourer"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "box_bolt_1",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 196.0,
+        "free_total_deg": 196.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "electronics",
+         "arm:pourer"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "cartridge_bolt_0",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 259.5,
+        "free_total_deg": 259.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "feeder_cartridge",
+         "metering_scroll",
+         "feeder_horn"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "cartridge_bolt_1",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 225.0,
+        "free_total_deg": 225.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "feeder_cartridge",
+         "metering_scroll",
+         "feeder_bridge"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "cell_fixed_0",
+       "tool": "tools/hex_key_3mm",
+       "best_end": "short",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "cell_fixed_1",
+       "tool": "tools/hex_key_3mm",
+       "best_end": "short",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "cell_live_0",
+       "tool": "tools/hex_key_3mm",
+       "best_end": "short",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "cell_live_1",
+       "tool": "tools/hex_key_3mm",
+       "best_end": "short",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "feeder_anchor_0",
+       "tool": "tools/hex_key_3mm",
+       "best_end": "short",
+       "max_swing_deg": 173.0,
+       "short": {
+        "max_swing_deg": 173.0,
+        "free_total_deg": 304.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "index_stand",
+         "transfer_foot"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 0.0,
+        "free_total_deg": 0.0,
+        "withdraw_ok": false,
+        "withdraw_blocker": null,
+        "blockers": [
+         "index_plate"
+        ],
+        "passed": false,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "feeder_anchor_1",
+       "tool": "tools/hex_key_3mm",
+       "best_end": "short",
+       "max_swing_deg": 158.5,
+       "short": {
+        "max_swing_deg": 158.5,
+        "free_total_deg": 307.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "index_stand",
+         "transfer_foot"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 0.0,
+        "free_total_deg": 0.0,
+        "withdraw_ok": false,
+        "withdraw_blocker": null,
+        "blockers": [
+         "index_plate"
+        ],
+        "passed": false,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "feeder_drive_0",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 255.5,
+        "free_total_deg": 255.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "metering_scroll"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 15.0,
+        "tilt_azimuth_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "feeder_drive_1",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 255.5,
+        "free_total_deg": 255.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "metering_scroll"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 15.0,
+        "tilt_azimuth_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "feeder_drive_2",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 255.5,
+        "free_total_deg": 255.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "metering_scroll"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 7.5,
+        "tilt_azimuth_deg": 120.0
+       },
+       "passed": true
+      },
+      {
+       "id": "feeder_drive_3",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 255.5,
+        "free_total_deg": 255.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "metering_scroll"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 15.0,
+        "tilt_azimuth_deg": 120.0
+       },
+       "passed": true
+      },
+      {
+       "id": "feeder_ear_0",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 327.5,
+        "free_total_deg": 327.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "feeder_cartridge"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "feeder_ear_1",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 179.5,
+        "free_total_deg": 179.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "feeder_cartridge"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "front_east_angle_cross",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 338.5,
+       "short": {
+        "max_swing_deg": 135.0,
+        "free_total_deg": 135.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "table",
+         "east"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 338.5,
+        "free_total_deg": 338.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "east"
+        ],
+        "passed": true,
+        "tilt_deg": 7.5,
+        "tilt_azimuth_deg": 240.0
+       },
+       "passed": true
+      },
+      {
+       "id": "front_east_angle_runner",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 151.5,
+       "short": {
+        "max_swing_deg": 135.0,
+        "free_total_deg": 135.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "table",
+         "front"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 151.5,
+        "free_total_deg": 151.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "table",
+         "front"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "front_west_angle_cross",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 279.5,
+       "short": {
+        "max_swing_deg": 135.0,
+        "free_total_deg": 135.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "table",
+         "west"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 279.5,
+        "free_total_deg": 279.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "west"
+        ],
+        "passed": true,
+        "tilt_deg": 7.5,
+        "tilt_azimuth_deg": 240.0
+       },
+       "passed": true
+      },
+      {
+       "id": "front_west_angle_runner",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 151.5,
+       "short": {
+        "max_swing_deg": 135.0,
+        "free_total_deg": 135.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "table",
+         "front"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 151.5,
+        "free_total_deg": 151.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "table",
+         "front"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "guide_bolt_0",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "long",
+       "max_swing_deg": 209.0,
+       "short": {
+        "max_swing_deg": 129.0,
+        "free_total_deg": 147.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "funnel_guide",
+         "stage_gantry"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 209.0,
+        "free_total_deg": 209.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "funnel_guide"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "guide_bolt_1",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "long",
+       "max_swing_deg": 209.0,
+       "short": {
+        "max_swing_deg": 124.5,
+        "free_total_deg": 147.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "funnel_guide",
+         "stage_gantry"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 209.0,
+        "free_total_deg": 209.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "funnel_guide"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "index_anchor_0",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 315.0,
+        "free_total_deg": 315.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "index_motor",
+         "index_ear_0",
+         "index_ear_1"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "index_anchor_1",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 315.5,
+        "free_total_deg": 315.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "index_motor",
+         "index_ear_1"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "index_drive_0",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "short",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "index_drive_1",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "short",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "index_drive_2",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "short",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "index_drive_3",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "short",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "index_ear_0",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "short",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "index_ear_1",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "short",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "mid_east_angle_cross",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 135.0,
+        "free_total_deg": 135.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "table",
+         "east"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 15.0,
+        "tilt_azimuth_deg": 240.0
+       },
+       "passed": true
+      },
+      {
+       "id": "mid_east_angle_runner",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 151.5,
+       "short": {
+        "max_swing_deg": 121.0,
+        "free_total_deg": 121.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "table",
+         "mid",
+         "rear"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 151.5,
+        "free_total_deg": 151.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "table",
+         "mid"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "mid_west_angle_cross",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 309.5,
+       "short": {
+        "max_swing_deg": 135.0,
+        "free_total_deg": 135.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "table",
+         "west"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 309.5,
+        "free_total_deg": 313.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "west"
+        ],
+        "passed": true,
+        "tilt_deg": 15.0,
+        "tilt_azimuth_deg": 240.0
+       },
+       "passed": true
+      },
+      {
+       "id": "mid_west_angle_runner",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 151.5,
+       "short": {
+        "max_swing_deg": 121.0,
+        "free_total_deg": 121.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "table",
+         "mid",
+         "rear"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 151.5,
+        "free_total_deg": 151.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "table",
+         "mid"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "pourer_base_0",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 226.0,
+        "free_total_deg": 226.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "arm:pourer"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "pourer_base_1",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 253.0,
+        "free_total_deg": 253.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "arm:pourer"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "pourer_rail_0",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 269.5,
+        "free_total_deg": 269.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "arm:pourer"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "pourer_rail_1",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 269.5,
+        "free_total_deg": 269.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "arm:pourer"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "rack_bolt_0",
+       "tool": "tools/hex_key_3mm",
+       "best_end": "short",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "rack_bolt_1",
+       "tool": "tools/hex_key_3mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 349.5,
+        "free_total_deg": 349.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "pourer_foot"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "rear_east_angle_cross",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 135.0,
+        "free_total_deg": 135.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "table",
+         "east"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "rear_east_angle_runner",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 151.5,
+       "short": {
+        "max_swing_deg": 136.5,
+        "free_total_deg": 136.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "table",
+         "rear",
+         "mid"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 151.5,
+        "free_total_deg": 151.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "table",
+         "rear"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "rear_west_angle_cross",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 135.0,
+        "free_total_deg": 135.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "table",
+         "west"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "rear_west_angle_runner",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 151.5,
+       "short": {
+        "max_swing_deg": 136.5,
+        "free_total_deg": 136.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "table",
+         "rear",
+         "mid"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 151.5,
+        "free_total_deg": 151.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "table",
+         "rear"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "scale_anchor_0",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 329.5,
+        "free_total_deg": 329.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "load_bar"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "scale_anchor_1",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 291.5,
+        "free_total_deg": 291.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "load_bar"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "stage_anchor_0",
+       "tool": "tools/hex_key_3mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 161.5,
+        "free_total_deg": 287.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "stage_gantry",
+         "load_bar"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "stage_anchor_1",
+       "tool": "tools/hex_key_3mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 179.0,
+        "free_total_deg": 276.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "stage_gantry",
+         "pourer_foot"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "stage_drive_0",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "short",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "stage_drive_1",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "short",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "stage_drive_2",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "short",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "stage_drive_3",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "short",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "stage_ear_0",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "short",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "stage_ear_1",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "short",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "transfer_base_0",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 226.0,
+        "free_total_deg": 226.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "arm:transfer"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "transfer_base_1",
+       "tool": "tools/hex_key_2p5mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 253.0,
+        "free_total_deg": 253.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "arm:transfer"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "transfer_rail_0",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 269.5,
+        "free_total_deg": 269.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "arm:transfer"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      },
+      {
+       "id": "transfer_rail_1",
+       "tool": "tools/hex_key_4mm",
+       "best_end": "long",
+       "max_swing_deg": 360.0,
+       "short": {
+        "max_swing_deg": 269.5,
+        "free_total_deg": 269.5,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [
+         "arm:transfer"
+        ],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "long": {
+        "max_swing_deg": 360.0,
+        "free_total_deg": 360.0,
+        "withdraw_ok": true,
+        "withdraw_blocker": null,
+        "blockers": [],
+        "passed": true,
+        "tilt_deg": 0.0
+       },
+       "passed": true
+      }
+     ]
+    },
+    {
+     "id": "2.6",
+     "name": "Nuts are captive in a pocket or reachable with the nut driver or the pliers",
+     "passed": true,
+     "measured": 1.0,
+     "threshold": 1.0,
+     "unit": "fraction of nuts held",
+     "detail": "14 checked",
+     "items": [
+      {
+       "id": "cartridge_bolt_0_nut",
+       "screw": "cartridge_bolt_0",
+       "mode": "pocket",
+       "turned_gap_mm": [
+        0.0,
+        0.0
+       ],
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "cartridge_bolt_1_nut",
+       "screw": "cartridge_bolt_1",
+       "mode": "pocket",
+       "turned_gap_mm": [
+        0.0,
+        0.0
+       ],
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "feeder_ear_0_nut",
+       "screw": "feeder_ear_0",
+       "mode": "pocket",
+       "turned_gap_mm": [
+        0.0,
+        0.0
+       ],
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "feeder_ear_1_nut",
+       "screw": "feeder_ear_1",
+       "mode": "pocket",
+       "turned_gap_mm": [
+        0.0,
+        0.0
+       ],
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "guide_bolt_0_nut",
+       "screw": "guide_bolt_0",
+       "mode": "pocket",
+       "turned_gap_mm": [
+        0.0,
+        0.0
+       ],
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "guide_bolt_1_nut",
+       "screw": "guide_bolt_1",
+       "mode": "pocket",
+       "turned_gap_mm": [
+        0.0,
+        0.0
+       ],
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "index_ear_0_nut",
+       "screw": "index_ear_0",
+       "mode": "pocket",
+       "turned_gap_mm": [
+        0.0,
+        0.0
+       ],
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "index_ear_1_nut",
+       "screw": "index_ear_1",
+       "mode": "pocket",
+       "turned_gap_mm": [
+        0.0,
+        0.0
+       ],
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "pourer_base_0_nut",
+       "screw": "pourer_base_0",
+       "mode": "pocket",
+       "turned_gap_mm": [
+        0.0,
+        0.0
+       ],
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "pourer_base_1_nut",
+       "screw": "pourer_base_1",
+       "mode": "pocket",
+       "turned_gap_mm": [
+        0.0,
+        0.0
+       ],
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "stage_ear_0_nut",
+       "screw": "stage_ear_0",
+       "mode": "pocket",
+       "turned_gap_mm": [
+        0.0,
+        0.0
+       ],
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "stage_ear_1_nut",
+       "screw": "stage_ear_1",
+       "mode": "pocket",
+       "turned_gap_mm": [
+        0.0,
+        0.0
+       ],
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "transfer_base_0_nut",
+       "screw": "transfer_base_0",
+       "mode": "pocket",
+       "turned_gap_mm": [
+        0.0,
+        0.0
+       ],
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "id": "transfer_base_1_nut",
+       "screw": "transfer_base_1",
+       "mode": "pocket",
+       "turned_gap_mm": [
+        0.0,
+        0.0
+       ],
+       "passed": true,
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "id": "2.7",
+     "name": "Every part reaches its place along its insertion direction",
+     "passed": false,
+     "measured": 3,
+     "threshold": 0,
+     "unit": "blocked parts",
+     "detail": "feeder_motor (by feeder_cartridge at 1.0 mm), stage_motor (by stage_gantry at 1.0 mm), mount:feeder (by index_plate at 40.0 mm)",
+     "items": [
+      {
+       "id": "east",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "electronics",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "feeder_bridge",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "feeder_cartridge",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "feeder_horn",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "feeder_motor",
+       "direction": [
+        -1.0,
+        0.0,
+        0.0
+       ],
+       "passed": false,
+       "blocker": "feeder_cartridge",
+       "offset_mm": 1.0,
+       "interference_mm3": 20.6
+      },
+      {
+       "id": "front",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "front_east_angle",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "front_west_angle",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "funnel_guide",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "index_horn",
+       "direction": [
+        -0.0,
+        -0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "index_motor",
+       "direction": [
+        -0.0,
+        -0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "index_plate",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "index_stand",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "instrument_tray",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "left_clamp",
+       "direction": [
+        0.0,
+        -1.0,
+        0.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "load_bar",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "metering_scroll",
+       "direction": [
+        -1.0,
+        0.0,
+        0.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "mid",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "mid_east_angle",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "mid_west_angle",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "pourer_foot",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "reagent_rack",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "rear",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "rear_east_angle",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "rear_west_angle",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "right_clamp",
+       "direction": [
+        0.0,
+        -1.0,
+        0.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "scale_foot",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "scroll_bearing",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "stage_gantry",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "stage_horn",
+       "direction": [
+        -0.0,
+        0.0,
+        1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "stage_motor",
+       "direction": [
+        -0.0,
+        0.0,
+        1.0
+       ],
+       "passed": false,
+       "blocker": "stage_gantry",
+       "offset_mm": 1.0,
+       "interference_mm3": 40.5
+      },
+      {
+       "id": "swing_cradle",
+       "direction": [
+        0.0,
+        0.0,
+        1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "transfer_foot",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "weigh_pan",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "west",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0
+      },
+      {
+       "id": "mount:slots_west",
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0,
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ]
+      },
+      {
+       "id": "mount:slots_east",
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0,
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ]
+      },
+      {
+       "id": "mount:slots_front",
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0,
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ]
+      },
+      {
+       "id": "mount:slots_mid",
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0,
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ]
+      },
+      {
+       "id": "mount:slots_rear",
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0,
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ]
+      },
+      {
+       "id": "mount:transfer_pod",
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0,
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ]
+      },
+      {
+       "id": "mount:pourer_pod",
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0,
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ]
+      },
+      {
+       "id": "mount:scale",
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0,
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ]
+      },
+      {
+       "id": "mount:indexer",
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0,
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ]
+      },
+      {
+       "id": "mount:stage_pod",
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0,
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ]
+      },
+      {
+       "id": "mount:scroll_unit",
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0,
+       "direction": [
+        -1.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "id": "mount:motor_cart",
+       "passed": true,
+       "blocker": null,
+       "offset_mm": null,
+       "interference_mm3": 0.0,
+       "direction": [
+        1.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "id": "mount:feeder",
+       "direction": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "passed": false,
+       "blocker": "index_plate",
+       "offset_mm": 40.0,
+       "interference_mm3": 29073.9,
+       "member": "feeder_bridge"
+      }
+     ]
+    }
+   ]
+  },
+  "stage3": {
+   "title": "Stage 3: does it hold together",
+   "passed": true,
+   "n_checks": 3,
+   "n_passed": 3,
+   "checks": [
+    {
+     "id": "3.1",
+     "name": "No free motion: every part has 2 fasteners, or 1 fastener plus a locating feature, or is located; nothing floats",
+     "passed": true,
+     "measured": 0,
+     "threshold": 0,
+     "unit": "free parts",
+     "detail": "",
+     "items": [
+      {
+       "id": "arm:pourer",
+       "fasteners": 2,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "arm:transfer",
+       "fasteners": 2,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "east",
+       "fasteners": 7,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "electronics",
+       "fasteners": 0,
+       "located": true,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "feeder_bridge",
+       "fasteners": 4,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "feeder_cartridge",
+       "fasteners": 4,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "feeder_horn",
+       "fasteners": 6,
+       "located": false,
+       "mechanism_link": true,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "feeder_motor",
+       "fasteners": 2,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "front",
+       "fasteners": 8,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "front_east_angle",
+       "fasteners": 2,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "front_west_angle",
+       "fasteners": 2,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "funnel_guide",
+       "fasteners": 2,
+       "located": false,
+       "mechanism_link": true,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "index_horn",
+       "fasteners": 6,
+       "located": false,
+       "mechanism_link": true,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "index_motor",
+       "fasteners": 2,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "index_plate",
+       "fasteners": 4,
+       "located": false,
+       "mechanism_link": true,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "index_stand",
+       "fasteners": 4,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "instrument_tray",
+       "fasteners": 2,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "left_clamp",
+       "fasteners": 2,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "load_bar",
+       "fasteners": 4,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "metering_scroll",
+       "fasteners": 4,
+       "located": false,
+       "mechanism_link": true,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "mid",
+       "fasteners": 4,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "mid_east_angle",
+       "fasteners": 2,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "mid_west_angle",
+       "fasteners": 2,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "pourer_foot",
+       "fasteners": 4,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "reagent_rack",
+       "fasteners": 2,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "rear",
+       "fasteners": 4,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "rear_east_angle",
+       "fasteners": 2,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "rear_west_angle",
+       "fasteners": 2,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "right_clamp",
+       "fasteners": 2,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "scale_foot",
+       "fasteners": 4,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "scroll_bearing",
+       "fasteners": 0,
+       "located": true,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "stage_gantry",
+       "fasteners": 4,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "stage_horn",
+       "fasteners": 6,
+       "located": false,
+       "mechanism_link": true,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "stage_motor",
+       "fasteners": 2,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "swing_cradle",
+       "fasteners": 6,
+       "located": false,
+       "mechanism_link": true,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "transfer_foot",
+       "fasteners": 4,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "weigh_pan",
+       "fasteners": 2,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      },
+      {
+       "id": "west",
+       "fasteners": 5,
+       "located": false,
+       "mechanism_link": false,
+       "connected_to_table": true,
+       "passed": true
+      }
+     ]
+    },
+    {
+     "id": "3.2",
+     "name": "Located parts stay put when the bench is tilted 30 deg toward each side",
+     "passed": true,
+     "measured": 0,
+     "threshold": 0,
+     "unit": "parts",
+     "detail": "",
+     "items": [
+      {
+       "id": "P1",
+       "locating_part": "index_plate",
+       "passed": true,
+       "detail": "",
+       "lateral_play_mm": 0.25,
+       "gravity_lifts_out": false,
+       "settled_mm": 0.0
+      },
+      {
+       "id": "P2",
+       "locating_part": "index_plate",
+       "passed": true,
+       "detail": "",
+       "lateral_play_mm": 0.25,
+       "gravity_lifts_out": false,
+       "settled_mm": 0.0
+      },
+      {
+       "id": "developer",
+       "locating_part": "reagent_rack",
+       "passed": true,
+       "detail": "",
+       "lateral_play_mm": 0.25,
+       "gravity_lifts_out": false,
+       "settled_mm": 0.0
+      },
+      {
+       "id": "electronics",
+       "locating_part": "instrument_tray",
+       "passed": true,
+       "detail": "",
+       "lateral_play_mm": 0.25,
+       "gravity_lifts_out": false,
+       "settled_mm": 0.0
+      },
+      {
+       "id": "flask",
+       "locating_part": "swing_cradle",
+       "passed": true,
+       "detail": "",
+       "lateral_play_mm": 0.25,
+       "gravity_lifts_out": false,
+       "settled_mm": 0.0
+      },
+      {
+       "id": "funnel",
+       "locating_part": "funnel_guide",
+       "passed": true,
+       "detail": "",
+       "lateral_play_mm": 0.25,
+       "gravity_lifts_out": false,
+       "settled_mm": 0.0
+      },
+      {
+       "id": "reserve_A",
+       "locating_part": "index_plate",
+       "passed": true,
+       "detail": "",
+       "lateral_play_mm": 0.25,
+       "gravity_lifts_out": false,
+       "settled_mm": 0.0
+      },
+      {
+       "id": "reserve_B",
+       "locating_part": "index_plate",
+       "passed": true,
+       "detail": "",
+       "lateral_play_mm": 0.25,
+       "gravity_lifts_out": false,
+       "settled_mm": 0.0
+      },
+      {
+       "id": "scroll_bearing",
+       "locating_part": "feeder_bridge",
+       "passed": true,
+       "detail": "",
+       "lateral_play_mm": 0.25,
+       "gravity_lifts_out": false,
+       "settled_mm": 0.0
+      },
+      {
+       "id": "soap_dye",
+       "locating_part": "reagent_rack",
+       "passed": true,
+       "detail": "",
+       "lateral_play_mm": 0.25,
+       "gravity_lifts_out": false,
+       "settled_mm": 0.0
+      },
+      {
+       "id": "warm_water",
+       "locating_part": "reagent_rack",
+       "passed": true,
+       "detail": "",
+       "lateral_play_mm": 0.25,
+       "gravity_lifts_out": false,
+       "settled_mm": 0.0
+      }
+     ]
+    },
+    {
+     "id": "3.3",
+     "name": "Loose items: all glassware is located and every located part is declared removed or restrained for transport",
+     "passed": true,
+     "measured": 0,
+     "threshold": 0,
+     "unit": "items",
+     "detail": "",
+     "items": []
+    }
+   ]
+  },
+  "stage4": {
+   "title": "Stage 4: load checks",
+   "passed": true,
+   "n_checks": 3,
+   "n_passed": 3,
+   "checks": [
+    {
+     "id": "4.1",
+     "name": "Bolted joints do not slip: 3 g set-down (SF >= 1) and 1 g + 0.5 g carry (SF >= 2)",
+     "passed": true,
+     "measured": 12.47,
+     "threshold": 1.0,
+     "unit": "min normalised SF",
+     "detail": "",
+     "items": [
+      {
+       "id": "front_west_angle_runner",
+       "carried_kg": 0.005,
+       "friction_capacity_N": 900.0,
+       "sf_setdown": 6102.0,
+       "sf_carry": 16373.3,
+       "passed": true
+      },
+      {
+       "id": "front_west_angle_cross",
+       "carried_kg": 0.005,
+       "friction_capacity_N": 900.0,
+       "sf_setdown": 6102.0,
+       "sf_carry": 16373.3,
+       "passed": true
+      },
+      {
+       "id": "front_east_angle_runner",
+       "carried_kg": 0.005,
+       "friction_capacity_N": 900.0,
+       "sf_setdown": 6102.0,
+       "sf_carry": 16373.3,
+       "passed": true
+      },
+      {
+       "id": "front_east_angle_cross",
+       "carried_kg": 0.005,
+       "friction_capacity_N": 900.0,
+       "sf_setdown": 6102.0,
+       "sf_carry": 16373.3,
+       "passed": true
+      },
+      {
+       "id": "mid_west_angle_runner",
+       "carried_kg": 0.005,
+       "friction_capacity_N": 900.0,
+       "sf_setdown": 6102.0,
+       "sf_carry": 16373.3,
+       "passed": true
+      },
+      {
+       "id": "mid_west_angle_cross",
+       "carried_kg": 0.005,
+       "friction_capacity_N": 900.0,
+       "sf_setdown": 6102.0,
+       "sf_carry": 16373.3,
+       "passed": true
+      },
+      {
+       "id": "mid_east_angle_runner",
+       "carried_kg": 0.005,
+       "friction_capacity_N": 900.0,
+       "sf_setdown": 6102.0,
+       "sf_carry": 16373.3,
+       "passed": true
+      },
+      {
+       "id": "mid_east_angle_cross",
+       "carried_kg": 0.005,
+       "friction_capacity_N": 900.0,
+       "sf_setdown": 6102.0,
+       "sf_carry": 16373.3,
+       "passed": true
+      },
+      {
+       "id": "rear_west_angle_runner",
+       "carried_kg": 0.005,
+       "friction_capacity_N": 900.0,
+       "sf_setdown": 6102.0,
+       "sf_carry": 16373.3,
+       "passed": true
+      },
+      {
+       "id": "rear_west_angle_cross",
+       "carried_kg": 0.005,
+       "friction_capacity_N": 900.0,
+       "sf_setdown": 6102.0,
+       "sf_carry": 16373.3,
+       "passed": true
+      },
+      {
+       "id": "rear_east_angle_runner",
+       "carried_kg": 0.005,
+       "friction_capacity_N": 900.0,
+       "sf_setdown": 6102.0,
+       "sf_carry": 16373.3,
+       "passed": true
+      },
+      {
+       "id": "rear_east_angle_cross",
+       "carried_kg": 0.005,
+       "friction_capacity_N": 900.0,
+       "sf_setdown": 6102.0,
+       "sf_carry": 16373.3,
+       "passed": true
+      },
+      {
+       "id": "transfer_base_0+transfer_base_1",
+       "carried_kg": 1.2,
+       "friction_capacity_N": 440.0,
+       "sf_setdown": 12.5,
+       "sf_carry": 33.5,
+       "passed": true
+      },
+      {
+       "id": "transfer_rail_0+transfer_rail_1",
+       "carried_kg": 1.424,
+       "friction_capacity_N": 990.0,
+       "sf_setdown": 23.6,
+       "sf_carry": 63.4,
+       "passed": true
+      },
+      {
+       "id": "pourer_base_0+pourer_base_1",
+       "carried_kg": 1.2,
+       "friction_capacity_N": 440.0,
+       "sf_setdown": 12.5,
+       "sf_carry": 33.5,
+       "passed": true
+      },
+      {
+       "id": "pourer_rail_0+pourer_rail_1",
+       "carried_kg": 1.424,
+       "friction_capacity_N": 990.0,
+       "sf_setdown": 23.6,
+       "sf_carry": 63.4,
+       "passed": true
+      },
+      {
+       "id": "cell_fixed_0+cell_fixed_1",
+       "carried_kg": 0.066,
+       "friction_capacity_N": 677.0,
+       "sf_setdown": 347.9,
+       "sf_carry": 933.4,
+       "passed": true
+      },
+      {
+       "id": "cell_live_0+cell_live_1",
+       "carried_kg": 0.036,
+       "friction_capacity_N": 677.0,
+       "sf_setdown": 636.4,
+       "sf_carry": 1707.6,
+       "passed": true
+      },
+      {
+       "id": "scale_anchor_0+scale_anchor_1",
+       "carried_kg": 0.079,
+       "friction_capacity_N": 990.0,
+       "sf_setdown": 427.1,
+       "sf_carry": 1146.1,
+       "passed": true
+      },
+      {
+       "id": "rack_bolt_0+rack_bolt_1",
+       "carried_kg": 0.495,
+       "friction_capacity_N": 677.0,
+       "sf_setdown": 46.5,
+       "sf_carry": 124.8,
+       "passed": true
+      },
+      {
+       "id": "box_bolt_0+box_bolt_1",
+       "carried_kg": 0.555,
+       "friction_capacity_N": 990.0,
+       "sf_setdown": 60.6,
+       "sf_carry": 162.5,
+       "passed": true
+      },
+      {
+       "id": "index_ear_0+index_ear_1",
+       "carried_kg": 0.733,
+       "friction_capacity_N": 440.0,
+       "sf_setdown": 20.4,
+       "sf_carry": 54.8,
+       "passed": true
+      },
+      {
+       "id": "index_drive_0+index_drive_1+index_drive_2+index_drive_3",
+       "carried_kg": 0.658,
+       "friction_capacity_N": 881.0,
+       "sf_setdown": 45.5,
+       "sf_carry": 122.0,
+       "passed": true
+      },
+      {
+       "id": "index_anchor_0+index_anchor_1",
+       "carried_kg": 0.771,
+       "friction_capacity_N": 990.0,
+       "sf_setdown": 43.6,
+       "sf_carry": 117.1,
+       "passed": true
+      },
+      {
+       "id": "stage_ear_0+stage_ear_1",
+       "carried_kg": 0.607,
+       "friction_capacity_N": 440.0,
+       "sf_setdown": 24.6,
+       "sf_carry": 66.1,
+       "passed": true
+      },
+      {
+       "id": "stage_drive_0+stage_drive_1+stage_drive_2+stage_drive_3",
+       "carried_kg": 0.445,
+       "friction_capacity_N": 881.0,
+       "sf_setdown": 67.2,
+       "sf_carry": 180.4,
+       "passed": true
+      },
+      {
+       "id": "stage_anchor_0+stage_anchor_1",
+       "carried_kg": 0.659,
+       "friction_capacity_N": 677.0,
+       "sf_setdown": 34.9,
+       "sf_carry": 93.7,
+       "passed": true
+      },
+      {
+       "id": "feeder_ear_0+feeder_ear_1",
+       "carried_kg": 0.087,
+       "friction_capacity_N": 440.0,
+       "sf_setdown": 171.8,
+       "sf_carry": 461.1,
+       "passed": true
+      },
+      {
+       "id": "cartridge_bolt_0+cartridge_bolt_1",
+       "carried_kg": 0.138,
+       "friction_capacity_N": 990.0,
+       "sf_setdown": 244.1,
+       "sf_carry": 655.1,
+       "passed": true
+      },
+      {
+       "id": "feeder_drive_0+feeder_drive_1+feeder_drive_2+feeder_drive_3",
+       "carried_kg": 0.012,
+       "friction_capacity_N": 881.0,
+       "sf_setdown": 2478.6,
+       "sf_carry": 6650.7,
+       "passed": true
+      },
+      {
+       "id": "feeder_anchor_0+feeder_anchor_1",
+       "carried_kg": 0.332,
+       "friction_capacity_N": 677.0,
+       "sf_setdown": 69.4,
+       "sf_carry": 186.2,
+       "passed": true
+      },
+      {
+       "id": "guide_bolt_0+guide_bolt_1",
+       "carried_kg": 0.087,
+       "friction_capacity_N": 440.0,
+       "sf_setdown": 171.4,
+       "sf_carry": 460.0,
+       "passed": true
+      }
+     ]
+    },
+    {
+     "id": "4.2",
+     "name": "Bump: 50 N sideways at the top of every upright printed post (SF >= 2)",
+     "passed": true,
+     "measured": null,
+     "threshold": 2.0,
+     "unit": "min SF",
+     "detail": "",
+     "items": []
+    },
+    {
+     "id": "4.3",
+     "name": "Actuator stall: stall torque through each horn into its printed parts (solid FEA, locally averaged stress)",
+     "passed": true,
+     "measured": 2.27,
+     "threshold": 1.0,
+     "unit": "min SF vs allowable",
+     "detail": "",
+     "items": [
+      {
+       "id": "index_horn",
+       "servo": "FlashHobby_M45CHW",
+       "stall_Nm": 4.41,
+       "checked_at_Nm": 4.41,
+       "bolts": 4,
+       "driven": [
+        "index_plate"
+       ],
+       "passed": true,
+       "detail": "",
+       "bolt_shear_N": 157.0,
+       "bearing_MPa": 8.7,
+       "parts": [
+        {
+         "part": "index_plate",
+         "mode": "bending",
+         "allowable_MPa": 30.0,
+         "nodes": 292957,
+         "element_mm": 2.0,
+         "lever_mm": 106.0,
+         "peak_MPa": 1.24,
+         "at": [
+          13.75,
+          -2.81,
+          6.0
+         ],
+         "passed": true,
+         "detail": ""
+        }
+       ],
+       "peak_MPa": 1.24,
+       "mode": "bending",
+       "allowable_MPa": 30.0,
+       "worst_part": "index_plate"
+      },
+      {
+       "id": "stage_horn",
+       "servo": "FlashHobby_M45CHW",
+       "stall_Nm": 4.41,
+       "checked_at_Nm": 4.41,
+       "bolts": 4,
+       "driven": [
+        "swing_cradle"
+       ],
+       "passed": true,
+       "detail": "",
+       "bolt_shear_N": 157.0,
+       "bearing_MPa": 8.7,
+       "parts": [
+        {
+         "part": "funnel_guide",
+         "mode": "torsion",
+         "allowable_MPa": 17.3,
+         "nodes": 64392,
+         "element_mm": 2.0,
+         "lever_mm": 150.0,
+         "passed": true,
+         "detail": "no node within 9 mm of the servo axis; not analysed"
+        },
+        {
+         "part": "swing_cradle",
+         "mode": "bending",
+         "allowable_MPa": 30.0,
+         "nodes": 73934,
+         "element_mm": 2.0,
+         "lever_mm": 107.0,
+         "peak_MPa": 6.43,
+         "at": [
+          -13.43,
+          13.0,
+          15.36
+         ],
+         "passed": true,
+         "detail": ""
+        }
+       ],
+       "peak_MPa": 6.43,
+       "mode": "bending",
+       "allowable_MPa": 30.0,
+       "worst_part": "swing_cradle"
+      },
+      {
+       "id": "feeder_horn",
+       "servo": "Feetech_FB5311M-360",
+       "stall_Nm": 1.52,
+       "checked_at_Nm": 0.76,
+       "bolts": 4,
+       "driven": [
+        "metering_scroll"
+       ],
+       "passed": true,
+       "detail": "",
+       "bolt_shear_N": 27.0,
+       "bearing_MPa": 0.9,
+       "parts": [
+        {
+         "part": "metering_scroll",
+         "mode": "torsion",
+         "allowable_MPa": 17.3,
+         "nodes": 18531,
+         "element_mm": 2.0,
+         "lever_mm": 87.6,
+         "peak_MPa": 7.62,
+         "at": [
+          3.85,
+          1.41,
+          57.43
+         ],
+         "passed": true,
+         "detail": ""
+        }
+       ],
+       "peak_MPa": 7.62,
+       "mode": "torsion",
+       "allowable_MPa": 17.3,
+       "worst_part": "metering_scroll"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "timing_s": {
+  "stage0": 4.6,
+  "stage1": 199.1,
+  "stage2": 31.9,
+  "stage3": 0.1,
+  "stage4": 336.8
+ },
+ "score": {
+  "primary": 0.75,
+  "gate_passed": true,
+  "stage_pass": {
+   "stage1": true,
+   "stage2": false,
+   "stage3": true,
+   "stage4": true
+  },
+  "stage_check_fraction": {
+   "stage1": 1.0,
+   "stage2": 0.8571428571428571,
+   "stage3": 1.0,
+   "stage4": 1.0
+  },
+  "ungated": 0.75
+ },
+ "wall_s": 618.7
+}

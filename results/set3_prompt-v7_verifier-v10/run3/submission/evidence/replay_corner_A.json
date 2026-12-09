@@ -1,0 +1,181 @@
+{
+  "stats": {
+    "max_vel": 1.6739830349999985,
+    "max_accel": 2.2404207499998607,
+    "max_jerk": 13.500025000001692,
+    "min_sigma": 0.04007371114312569,
+    "max_speed": 0.37771407652388694,
+    "max_loaded_torque": 1.3039238302092786,
+    "min_limit_margin": 0.17453297762778586,
+    "min_world_y": -33.699916292235145
+  },
+  "check_stride": 5,
+  "sampled_scene_frames": 3047,
+  "clearance_violations": {
+    "s2 / transfer / gripper / P1": {
+      "first": 4.2,
+      "last": 14.3,
+      "minimum": 0.0
+    },
+    "s2 / transfer / moving_jaw_so101_v1 / P1": {
+      "first": 5.5,
+      "last": 13.1,
+      "minimum": 0.0
+    },
+    "s3 / pourer / gripper / developer": {
+      "first": 4.2,
+      "last": 50.0,
+      "minimum": 0.0
+    },
+    "s3 / pourer / moving_jaw_so101_v1 / developer": {
+      "first": 5.5,
+      "last": 48.7,
+      "minimum": 0.0
+    },
+    "s4 / pourer / gripper / P1": {
+      "first": 4.5,
+      "last": 48.7,
+      "minimum": 0.0
+    },
+    "s4 / pourer / moving_jaw_so101_v1 / P1": {
+      "first": 5.8,
+      "last": 47.4,
+      "minimum": 0.0
+    },
+    "s4 / transfer / gripper / P1": {
+      "first": 57.8,
+      "last": 67.8,
+      "minimum": 0.0
+    },
+    "s4 / transfer / moving_jaw_so101_v1 / P1": {
+      "first": 59.0,
+      "last": 66.6,
+      "minimum": 0.0
+    },
+    "s5 / transfer / gripper / P2": {
+      "first": 10.8,
+      "last": 20.9,
+      "minimum": 0.0
+    },
+    "s5 / transfer / moving_jaw_so101_v1 / P2": {
+      "first": 12.1,
+      "last": 19.7,
+      "minimum": 0.0
+    },
+    "s6 / pourer / gripper / warm_water": {
+      "first": 3.9,
+      "last": 50.0,
+      "minimum": 0.0
+    },
+    "s6 / pourer / moving_jaw_so101_v1 / warm_water": {
+      "first": 5.1,
+      "last": 48.7,
+      "minimum": 0.0
+    },
+    "s7 / pourer / gripper / P2": {
+      "first": 4.5,
+      "last": 51.1,
+      "minimum": 0.0
+    },
+    "s7 / pourer / moving_jaw_so101_v1 / P2": {
+      "first": 5.8,
+      "last": 49.8,
+      "minimum": 0.0
+    },
+    "s7 / transfer / gripper / P2": {
+      "first": 60.2,
+      "last": 70.2,
+      "minimum": 0.0
+    },
+    "s7 / transfer / moving_jaw_so101_v1 / P2": {
+      "first": 61.4,
+      "last": 69.0,
+      "minimum": 0.0
+    }
+  },
+  "pours": [
+    {
+      "object": "developer",
+      "target": "P1",
+      "max_radius": 9.685719129357665,
+      "min_rim_gap": 82.46904116984078,
+      "max_tilt": 127.94243365517661,
+      "step": "s3"
+    },
+    {
+      "object": "P1",
+      "target": "funnel",
+      "max_radius": 10.481316780249317,
+      "min_rim_gap": 81.96557063987973,
+      "max_tilt": 145.43247170871152,
+      "step": "s4"
+    },
+    {
+      "object": "warm_water",
+      "target": "P2",
+      "max_radius": 8.24794112256949,
+      "min_rim_gap": 81.90124875950258,
+      "max_tilt": 127.94243365517664,
+      "step": "s6"
+    },
+    {
+      "object": "P2",
+      "target": "funnel",
+      "max_radius": 10.481316780249317,
+      "min_rim_gap": 81.96557063987973,
+      "max_tilt": 145.43247170871152,
+      "step": "s7"
+    }
+  ],
+  "grasp_reference_errors_mm": [
+    [
+      "s2",
+      "transfer",
+      "P1",
+      4.976026858349277
+    ],
+    [
+      "s3",
+      "pourer",
+      "developer",
+      4.901892402967126
+    ],
+    [
+      "s4",
+      "pourer",
+      "P1",
+      7.168133916773505
+    ],
+    [
+      "s4",
+      "transfer",
+      "P1",
+      4.976026858349301
+    ],
+    [
+      "s5",
+      "transfer",
+      "P2",
+      4.976026858349277
+    ],
+    [
+      "s6",
+      "pourer",
+      "warm_water",
+      4.164541582241956
+    ],
+    [
+      "s7",
+      "pourer",
+      "P2",
+      7.168133916773505
+    ],
+    [
+      "s7",
+      "transfer",
+      "P2",
+      4.976026858349301
+    ]
+  ],
+  "stage_displacement_mm": 121.2435565298214
+}

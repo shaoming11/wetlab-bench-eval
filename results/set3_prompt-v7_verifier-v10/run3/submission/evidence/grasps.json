@@ -1,0 +1,186 @@
+[
+  {
+    "step": "s2",
+    "arm": "transfer",
+    "object": "P1",
+    "nominal_gap_mm": [
+      0.0,
+      0.0
+    ],
+    "max_gap_and_dx_dy_yaw": {
+      "gripper": [
+        0.0,
+        -2.0,
+        -2.0,
+        -0.5
+      ],
+      "moving_jaw": [
+        0.0,
+        -2.0,
+        -2.0,
+        -0.5
+      ]
+    }
+  },
+  {
+    "step": "s3",
+    "arm": "pourer",
+    "object": "developer",
+    "nominal_gap_mm": [
+      0.0,
+      0.0
+    ],
+    "max_gap_and_dx_dy_yaw": {
+      "gripper": [
+        0.0,
+        -2.0,
+        -2.0,
+        -0.5
+      ],
+      "moving_jaw": [
+        0.0,
+        -2.0,
+        -2.0,
+        -0.5
+      ]
+    }
+  },
+  {
+    "step": "s4",
+    "arm": "pourer",
+    "object": "P1",
+    "nominal_gap_mm": [
+      0.0,
+      0.0
+    ],
+    "max_gap_and_dx_dy_yaw": {
+      "gripper": [
+        0.0,
+        -2.0,
+        -2.0,
+        -0.5
+      ],
+      "moving_jaw": [
+        0.0,
+        -2.0,
+        -2.0,
+        -0.5
+      ]
+    }
+  },
+  {
+    "step": "s4",
+    "arm": "transfer",
+    "object": "P1",
+    "nominal_gap_mm": [
+      0.0,
+      0.0
+    ],
+    "max_gap_and_dx_dy_yaw": {
+      "gripper": [
+        0.0,
+        -2.0,
+        -2.0,
+        -0.5
+      ],
+      "moving_jaw": [
+        0.0,
+        -2.0,
+        -2.0,
+        -0.5
+      ]
+    }
+  },
+  {
+    "step": "s5",
+    "arm": "transfer",
+    "object": "P2",
+    "nominal_gap_mm": [
+      0.0,
+      0.0
+    ],
+    "max_gap_and_dx_dy_yaw": {
+      "gripper": [
+        0.0,
+        -2.0,
+        -2.0,
+        -0.5
+      ],
+      "moving_jaw": [
+        0.0,
+        -2.0,
+        -2.0,
+        -0.5
+      ]
+    }
+  },
+  {
+    "step": "s6",
+    "arm": "pourer",
+    "object": "warm_water",
+    "nominal_gap_mm": [
+      0.0,
+      0.0
+    ],
+    "max_gap_and_dx_dy_yaw": {
+      "gripper": [
+        0.0,
+        -2.0,
+        -2.0,
+        -0.5
+      ],
+      "moving_jaw": [
+        0.0,
+        -2.0,
+        -2.0,
+        -0.5
+      ]
+    }
+  },
+  {
+    "step": "s7",
+    "arm": "pourer",
+    "object": "P2",
+    "nominal_gap_mm": [
+      0.0,
+      0.0
+    ],
+    "max_gap_and_dx_dy_yaw": {
+      "gripper": [
+        0.0,
+        -2.0,
+        -2.0,
+        -0.5
+      ],
+      "moving_jaw": [
+        0.0,
+        -2.0,
+        -2.0,
+        -0.5
+      ]
+    }
+  },
+  {
+    "step": "s7",
+    "arm": "transfer",
+    "object": "P2",
+    "nominal_gap_mm": [
+      0.0,
+      0.0
+    ],
+    "max_gap_and_dx_dy_yaw": {
+      "gripper": [
+        0.0,
+        -2.0,
+        -2.0,
+        -0.5
+      ],
+      "moving_jaw": [
+        0.0,
+        -2.0,
+        -2.0,
+        -0.5
+      ]
+    }
+  }
+]

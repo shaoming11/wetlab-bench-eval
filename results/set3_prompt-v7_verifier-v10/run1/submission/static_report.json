@@ -1,0 +1,238 @@
+{
+  "prints": {
+    "cross_clip_0": {
+      "watertight": true,
+      "relative_volume_error": 2.0332619982550935e-05,
+      "height_error": 0.0,
+      "extent": [
+        43.0,
+        43.0,
+        23.0
+      ]
+    },
+    "cross_clip_1": {
+      "watertight": true,
+      "relative_volume_error": 2.0332619982550935e-05,
+      "height_error": 0.0,
+      "extent": [
+        43.0,
+        43.0,
+        23.0
+      ]
+    },
+    "cross_clip_2": {
+      "watertight": true,
+      "relative_volume_error": 2.0332619978876747e-05,
+      "height_error": 0.0,
+      "extent": [
+        43.0,
+        43.0,
+        23.0
+      ]
+    },
+    "cross_clip_3": {
+      "watertight": true,
+      "relative_volume_error": 2.0332619978876747e-05,
+      "height_error": 0.0,
+      "extent": [
+        43.0,
+        43.0,
+        23.0
+      ]
+    },
+    "aft_splice": {
+      "watertight": true,
+      "relative_volume_error": 2.972712581299609e-05,
+      "height_error": 3.8146972691777137e-07,
+      "extent": [
+        50.0,
+        18.0,
+        14.399999618530273
+      ]
+    },
+    "nose_splice": {
+      "watertight": true,
+      "relative_volume_error": 2.972712581299609e-05,
+      "height_error": 3.8146972691777137e-07,
+      "extent": [
+        50.0,
+        18.0,
+        14.399999618530273
+      ]
+    },
+    "shoe_transfer": {
+      "watertight": true,
+      "relative_volume_error": 5.615931095692562e-06,
+      "height_error": 3.8146972691777137e-07,
+      "extent": [
+        108.0,
+        106.0,
+        14.399999618530273
+      ]
+    },
+    "shoe_pourer": {
+      "watertight": true,
+      "relative_volume_error": 5.615931095692562e-06,
+      "height_error": 3.8146972691777137e-07,
+      "extent": [
+        108.0,
+        106.0,
+        14.399999618530273
+      ]
+    },
+    "scale_pedestal": {
+      "watertight": true,
+      "relative_volume_error": 5.807626932754801e-05,
+      "height_error": 1.9073486257070726e-07,
+      "extent": [
+        38.69999694824219,
+        60.0,
+        8.300000190734863
+      ]
+    },
+    "pan": {
+      "watertight": true,
+      "relative_volume_error": 0.0006183104986691653,
+      "height_error": 0.0,
+      "extent": [
+        68.98263168334961,
+        68.99131774902344,
+        19.0
+      ]
+    },
+    "rack": {
+      "watertight": true,
+      "relative_volume_error": 0.00037080542081442604,
+      "height_error": 0.0,
+      "extent": [
+        245.0,
+        100.9957275390625,
+        18.0
+      ]
+    },
+    "carousel_base": {
+      "watertight": true,
+      "relative_volume_error": 0.00013848603812340193,
+      "height_error": 0.0,
+      "extent": [
+        118.0,
+        169.0,
+        52.0
+      ]
+    },
+    "wheel": {
+      "watertight": true,
+      "relative_volume_error": 0.0002522223106061947,
+      "height_error": 0.0,
+      "extent": [
+        198.0,
+        198.0,
+        22.0
+      ]
+    },
+    "stage_base": {
+      "watertight": true,
+      "relative_volume_error": 0.00014317748328497237,
+      "height_error": 0.0,
+      "extent": [
+        118.0,
+        172.0,
+        47.0
+      ]
+    },
+    "swing": {
+      "watertight": true,
+      "relative_volume_error": 0.0002684061475879739,
+      "height_error": 0.0,
+      "extent": [
+        105.99503326416016,
+        189.99876022338867,
+        25.0
+      ]
+    },
+    "funnel_bridge": {
+      "watertight": true,
+      "relative_volume_error": 6.212322370994254e-05,
+      "height_error": 0.0,
+      "extent": [
+        156.0,
+        90.99269104003906,
+        48.0
+      ]
+    },
+    "controller_tray": {
+      "watertight": true,
+      "relative_volume_error": 1.743741211852071e-06,
+      "height_error": 0.0,
+      "extent": [
+        206.0,
+        178.0,
+        16.0
+      ]
+    },
+    "box_bail": {
+      "watertight": true,
+      "relative_volume_error": 5.419365262611078e-06,
+      "height_error": 0.0,
+      "extent": [
+        65.59999847412112,
+        128.0,
+        16.0
+      ]
+    },
+    "feeder_shell": {
+      "watertight": true,
+      "relative_volume_error": 5.994761984720361e-06,
+      "height_error": 0.0,
+      "extent": [
+        146.69999980926514,
+        86.0,
+        220.0
+      ]
+    },
+    "feed_screw": {
+      "watertight": true,
+      "relative_volume_error": 0.0007114446181792913,
+      "height_error": 0.00035354590906422345,
+      "extent": [
+        129.0,
+        25.999744415283203,
+        26.000004291534424
+      ]
+    },
+    "fixed_cup_jaw": {
+      "watertight": true,
+      "relative_volume_error": 0.00010345540339599576,
+      "height_error": 0.012168706399279472,
+      "extent": [
+        48.39999961853027,
+        118.0,
+        28.787745148409158
+      ]
+    },
+    "pivot_cup_jaw": {
+      "watertight": true,
+      "relative_volume_error": 0.0001041206239065593,
+      "height_error": 7.629394573882564e-07,
+      "extent": [
+        24.300000190734863,
+        104.89598846435547,
+        30.799999237060547
+      ]
+    }
+  },
+  "site_bounds": [
+    [
+      -431.00000210151387,
+      -53.0,
+      0.0
+    ],
+    [
+      410.0,
+      539.0,
+      295.000000000005
+    ]
+  ],
+  "overlaps": [],
+  "exact_pair_tests": 206
+}

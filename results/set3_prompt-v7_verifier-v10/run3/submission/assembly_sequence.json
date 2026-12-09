@@ -1,0 +1,707 @@
+{
+  "steps": [
+    {
+      "name": "Land left_rail",
+      "scope": "bench",
+      "add": [
+        "left_rail"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Feed indexed nuts from rear end of left_rail",
+      "scope": "bench",
+      "add": [
+        "carousel_stand_rail_1_tn",
+        "carousel_stand_rail_2_tn",
+        "feeder_pedestal_rail_1_tn",
+        "feeder_pedestal_rail_2_tn",
+        "transfer_shoe_rail_2_tn",
+        "transfer_shoe_rail_1_tn"
+      ],
+      "insert_dir": {
+        "carousel_stand_rail_1_tn": [
+          0,
+          -1,
+          0
+        ],
+        "carousel_stand_rail_2_tn": [
+          0,
+          -1,
+          0
+        ],
+        "feeder_pedestal_rail_1_tn": [
+          0,
+          -1,
+          0
+        ],
+        "feeder_pedestal_rail_2_tn": [
+          0,
+          -1,
+          0
+        ],
+        "transfer_shoe_rail_2_tn": [
+          0,
+          -1,
+          0
+        ],
+        "transfer_shoe_rail_1_tn": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Engage rear edge clamp",
+      "scope": "bench",
+      "add": [
+        "left_clamp"
+      ],
+      "insert_dir": {
+        "left_clamp": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Land spine_rail",
+      "scope": "bench",
+      "add": [
+        "spine_rail"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Feed indexed nuts from rear end of spine_rail",
+      "scope": "bench",
+      "add": [
+        "stage_stand_rail_1_tn",
+        "stage_stand_rail_2_tn",
+        "scale_base_rail_1_tn",
+        "scale_base_rail_2_tn",
+        "box_cradle_rail_1_tn",
+        "box_cradle_rail_2_tn"
+      ],
+      "insert_dir": {
+        "stage_stand_rail_1_tn": [
+          0,
+          -1,
+          0
+        ],
+        "stage_stand_rail_2_tn": [
+          0,
+          -1,
+          0
+        ],
+        "scale_base_rail_1_tn": [
+          0,
+          -1,
+          0
+        ],
+        "scale_base_rail_2_tn": [
+          0,
+          -1,
+          0
+        ],
+        "box_cradle_rail_1_tn": [
+          0,
+          -1,
+          0
+        ],
+        "box_cradle_rail_2_tn": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Engage rear edge clamp",
+      "scope": "bench",
+      "add": [
+        "spine_clamp"
+      ],
+      "insert_dir": {
+        "spine_clamp": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Land right_rail",
+      "scope": "bench",
+      "add": [
+        "right_rail"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Feed indexed nuts from rear end of right_rail",
+      "scope": "bench",
+      "add": [
+        "rack_rail_1_tn",
+        "rack_rail_2_tn",
+        "pourer_shoe_rail_2_tn",
+        "pourer_shoe_rail_1_tn"
+      ],
+      "insert_dir": {
+        "rack_rail_1_tn": [
+          0,
+          -1,
+          0
+        ],
+        "rack_rail_2_tn": [
+          0,
+          -1,
+          0
+        ],
+        "pourer_shoe_rail_2_tn": [
+          0,
+          -1,
+          0
+        ],
+        "pourer_shoe_rail_1_tn": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Engage rear edge clamp",
+      "scope": "bench",
+      "add": [
+        "right_clamp"
+      ],
+      "insert_dir": {
+        "right_clamp": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Install box_cradle and torque rail screws",
+      "scope": "bench",
+      "add": [
+        "box_cradle",
+        "box_cradle_rail_1",
+        "box_cradle_rail_2"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Load captive shoe nuts; seat arm and diagonal bridge",
+      "scope": "pourer",
+      "add": [
+        "pourer_shoe",
+        "pourer_foot_1_nut",
+        "pourer_foot_2_nut",
+        "arm:pourer",
+        "pourer_foot_bridge",
+        "pourer_foot_1",
+        "pourer_foot_2"
+      ],
+      "insert_dir": {
+        "pourer_foot_1_nut": [
+          0,
+          0,
+          1
+        ],
+        "pourer_foot_2_nut": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Install pourer_shoe and torque rail screws",
+      "scope": "bench",
+      "add": [
+        "pourer_shoe_rail_1",
+        "pourer_shoe_rail_2"
+      ],
+      "insert_dir": {},
+      "mount": "pourer"
+    },
+    {
+      "name": "Load captive shoe nuts; seat arm and diagonal bridge",
+      "scope": "transfer",
+      "add": [
+        "transfer_shoe",
+        "transfer_foot_1_nut",
+        "transfer_foot_2_nut",
+        "arm:transfer",
+        "transfer_foot_bridge",
+        "transfer_foot_1",
+        "transfer_foot_2"
+      ],
+      "insert_dir": {
+        "transfer_foot_1_nut": [
+          0,
+          0,
+          1
+        ],
+        "transfer_foot_2_nut": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Install transfer_shoe and torque rail screws",
+      "scope": "bench",
+      "add": [
+        "transfer_shoe_rail_1",
+        "transfer_shoe_rail_2"
+      ],
+      "insert_dir": {},
+      "mount": "transfer"
+    },
+    {
+      "name": "Install scale_base and torque rail screws",
+      "scope": "bench",
+      "add": [
+        "scale_base",
+        "scale_base_rail_1",
+        "scale_base_rail_2"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Seat fixed end of bar in saddle",
+      "scope": "bench",
+      "add": [
+        "load_cell"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Clamp the dead end of the load cell",
+      "scope": "bench",
+      "add": [
+        "scale_lock_1_nut",
+        "scale_lock_2_nut",
+        "scale_strap",
+        "scale_lock_1",
+        "scale_lock_2"
+      ],
+      "insert_dir": {
+        "scale_lock_1_nut": [
+          1,
+          0,
+          0
+        ],
+        "scale_lock_2_nut": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Fit pan only over live end of beam",
+      "scope": "bench",
+      "add": [
+        "pan"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Install rack and torque rail screws",
+      "scope": "bench",
+      "add": [
+        "rack",
+        "rack_rail_1",
+        "rack_rail_2"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Seat developer",
+      "scope": "bench",
+      "add": [
+        "developer"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Seat soap_dye",
+      "scope": "bench",
+      "add": [
+        "soap_dye"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Seat warm_water",
+      "scope": "bench",
+      "add": [
+        "warm_water"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Lower electronics enclosure",
+      "scope": "bench",
+      "add": [
+        "controller"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Prepare carousel stationary carrier",
+      "scope": "carousel",
+      "add": [
+        "carousel_stand"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Slide captive nuts into side galleries, drop in servo and clamp ears",
+      "scope": "carousel",
+      "add": [
+        "carousel_ear_1_lock",
+        "carousel_ear_2_lock",
+        "carousel_servo",
+        "carousel_ear_1",
+        "carousel_ear_2"
+      ],
+      "insert_dir": {
+        "carousel_ear_1_lock": [
+          1,
+          0,
+          0
+        ],
+        "carousel_ear_2_lock": [
+          -1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Install carousel_stand and torque rail screws",
+      "scope": "bench",
+      "add": [
+        "carousel_stand_rail_1",
+        "carousel_stand_rail_2"
+      ],
+      "insert_dir": {},
+      "mount": "carousel"
+    },
+    {
+      "name": "Seat bearing and splined hub",
+      "scope": "bench",
+      "add": [
+        "carousel_race",
+        "carousel_horn"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Couple turntable to the output disc",
+      "scope": "bench",
+      "add": [
+        "turntable",
+        "carousel_hub_1",
+        "carousel_hub_2",
+        "carousel_hub_3",
+        "carousel_hub_4"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Prepare stage stationary carrier",
+      "scope": "stage",
+      "add": [
+        "stage_stand"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Slide captive nuts into side galleries, drop in servo and clamp ears",
+      "scope": "stage",
+      "add": [
+        "stage_ear_1_lock",
+        "stage_ear_2_lock",
+        "stage_servo",
+        "stage_ear_1",
+        "stage_ear_2"
+      ],
+      "insert_dir": {
+        "stage_ear_1_lock": [
+          1,
+          0,
+          0
+        ],
+        "stage_ear_2_lock": [
+          -1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Install stage_stand and torque rail screws",
+      "scope": "bench",
+      "add": [
+        "stage_stand_rail_1",
+        "stage_stand_rail_2"
+      ],
+      "insert_dir": {},
+      "mount": "stage"
+    },
+    {
+      "name": "Seat bearing and splined hub",
+      "scope": "bench",
+      "add": [
+        "stage_race",
+        "stage_horn"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Couple swing_plate to the output disc",
+      "scope": "bench",
+      "add": [
+        "swing_plate",
+        "stage_hub_1",
+        "stage_hub_2",
+        "stage_hub_3",
+        "stage_hub_4"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Install feeder_pedestal and torque rail screws",
+      "scope": "bench",
+      "add": [
+        "feeder_pedestal",
+        "feeder_pedestal_rail_1",
+        "feeder_pedestal_rail_2"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Present empty feeder housing",
+      "scope": "feeder",
+      "add": [
+        "feeder_body"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Bolt empty female socket to disc",
+      "scope": "feed_head",
+      "add": [
+        "feeder_horn",
+        "feed_coupling",
+        "auger_disc_1",
+        "auger_disc_2",
+        "auger_disc_3",
+        "auger_disc_4"
+      ],
+      "insert_dir": {
+        "feeder_horn": [
+          -1,
+          0,
+          0
+        ],
+        "feed_coupling": [
+          -1,
+          0,
+          0
+        ],
+        "auger_disc_1": [
+          -1,
+          0,
+          0
+        ],
+        "auger_disc_2": [
+          -1,
+          0,
+          0
+        ],
+        "auger_disc_3": [
+          -1,
+          0,
+          0
+        ],
+        "auger_disc_4": [
+          -1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Align spline and drop in gearmotor",
+      "scope": "feed_motor",
+      "add": [
+        "feeder_servo"
+      ],
+      "insert_dir": {
+        "feeder_servo": [
+          1,
+          0,
+          0
+        ]
+      },
+      "mount": "feed_head"
+    },
+    {
+      "name": "Lower motor and hub into open saddle",
+      "scope": "feeder",
+      "add": [],
+      "insert_dir": {},
+      "mount": "feed_motor"
+    },
+    {
+      "name": "Slide locknuts into galleries and fasten bridge",
+      "scope": "feeder",
+      "add": [
+        "feeder_ear_1_lock",
+        "feeder_ear_2_lock",
+        "feeder_strap",
+        "feeder_ear_1",
+        "feeder_ear_2"
+      ],
+      "insert_dir": {
+        "feeder_ear_1_lock": [
+          1,
+          0,
+          0
+        ],
+        "feeder_ear_2_lock": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Engage hex on feed screw",
+      "scope": "feeder",
+      "add": [
+        "feed_screw"
+      ],
+      "insert_dir": {
+        "feed_screw": [
+          -1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Fit thrust stop after inserting rotor",
+      "scope": "feeder",
+      "add": [
+        "nose_bolt_1_nut",
+        "nose_bolt_2_nut",
+        "feed_cap",
+        "nose_bolt_1",
+        "nose_bolt_2"
+      ],
+      "insert_dir": {
+        "nose_bolt_1_nut": [
+          1,
+          0,
+          0
+        ],
+        "nose_bolt_2_nut": [
+          1,
+          0,
+          0
+        ],
+        "feed_cap": [
+          -1,
+          0,
+          0
+        ],
+        "nose_bolt_1": [
+          -1,
+          0,
+          0
+        ],
+        "nose_bolt_2": [
+          -1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Dock feeder in twin mortises",
+      "scope": "bench",
+      "add": [],
+      "insert_dir": {},
+      "mount": "feeder"
+    },
+    {
+      "name": "Seat P1",
+      "scope": "bench",
+      "add": [
+        "P1"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Seat P2",
+      "scope": "bench",
+      "add": [
+        "P2"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Seat reserve_A",
+      "scope": "bench",
+      "add": [
+        "reserve_A"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Seat reserve_B",
+      "scope": "bench",
+      "add": [
+        "reserve_B"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Lower flask into swing collar",
+      "scope": "bench",
+      "add": [
+        "flask"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Lower fork into keyed stage sockets",
+      "scope": "bench",
+      "add": [
+        "funnel_bridge"
+      ],
+      "insert_dir": {}
+    },
+    {
+      "name": "Seat funnel on bridge annulus",
+      "scope": "bench",
+      "add": [
+        "funnel"
+      ],
+      "insert_dir": {}
+    }
+  ]
+}

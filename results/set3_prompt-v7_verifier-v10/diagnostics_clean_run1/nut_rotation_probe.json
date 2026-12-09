@@ -1,0 +1,772 @@
+[
+  {
+    "screw": "feed_ear_0",
+    "near": [
+      "feed_motor",
+      "feeder_shell"
+    ],
+    "angles": [
+      {
+        "rotation_deg": 0.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.5499043144079963,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 15.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.2326421612459768,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 30.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.1244059214635913,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 45.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.232571715933212,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 60.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.5497682245141042,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 75.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.2325179745279662,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 90.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.1243021010404781,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 105.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.2324953369952574,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 120.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.5497244921595985,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 135.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.232509869044343,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 150.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.1243301748036958,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 165.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.2325576768246833,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 180.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.5498168496990061,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 195.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.2326259502799388,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 210.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.1244620689910791,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 225.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.2326963955929888,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 240.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.5499529395928426,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 255.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.2327501369984197,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 270.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.1245658894144916,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 285.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.2327727745311214,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 300.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.5499966719477605,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 315.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.232758242481815,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 330.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.124537815651003,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 345.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.2327104347012465,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 360.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.5499043144079963,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      }
+    ],
+    "max_exact_overlap_mm3": 0.0
+  },
+  {
+    "screw": "feed_ear_1",
+    "near": [
+      "feed_motor",
+      "feeder_shell"
+    ],
+    "angles": [
+      {
+        "rotation_deg": 0.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.5500842062979445,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 15.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.2328933359012137,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.509580890044163e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 30.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.1247294816568751,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.522031701981178e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 45.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.2329638314824403,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.53451610837874e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 60.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.5502203933029972,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.549164088984981e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 75.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.2330176019109749,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.557293436846522e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 90.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.1248333581474699,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.540766724403512e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 105.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.233040239443655,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.527627083916742e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 120.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.550264125657496,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.515377611369332e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 135.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.2330256783712665,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 150.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.124805228316792,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 165.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.2329778203225354,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 180.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.5501716710069433,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 195.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.232909488822387,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 210.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.1246732219953026,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 225.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.2328389932411106,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 240.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.5500354840017754,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 255.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.2327852228132865,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 270.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.1245693455049475,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 285.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.2327625852806063,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 300.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.5499917516472768,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 315.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.2327771463522559,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 330.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.1245974753353858,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 345.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.2328250044010722,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "rotation_deg": 360.0,
+        "parts": [
+          {
+            "part": "feed_motor",
+            "gap_mm": 1.5500842062979445,
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "part": "feeder_shell",
+            "gap_mm": 4.50275098273778e-06,
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      }
+    ],
+    "max_exact_overlap_mm3": 0.0
+  }
+]

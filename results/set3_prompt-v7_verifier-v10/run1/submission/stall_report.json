@@ -1,0 +1,44 @@
+{
+  "wheel": {
+    "torque_Nmm": 4410,
+    "nodes": 14865,
+    "tetrahedra": 55890,
+    "fixed_nodes": 110,
+    "loaded_nodes": 782,
+    "maximum_von_mises_MPa": 2.990438213987492,
+    "peak_position_mm": [
+      -7.986640012868181,
+      5.549427189775281,
+      5.8027406206800425
+    ],
+    "nominal_flange_bearing_MPa": 8.75
+  },
+  "swing": {
+    "torque_Nmm": 4410,
+    "nodes": 9096,
+    "tetrahedra": 34209,
+    "fixed_nodes": 127,
+    "loaded_nodes": 759,
+    "maximum_von_mises_MPa": 5.063855791365879,
+    "peak_position_mm": [
+      6.202171914115446,
+      -6.282996354577211,
+      5.683394073636827
+    ],
+    "nominal_flange_bearing_MPa": 8.75
+  },
+  "feed_screw": {
+    "torque_Nmm": 760,
+    "nodes": 2122,
+    "tetrahedra": 6500,
+    "fixed_nodes": 127,
+    "loaded_nodes": 118,
+    "maximum_von_mises_MPa": 12.262355163514755,
+    "peak_position_mm": [
+      -2.9563407316239982,
+      -1.1488790291197144,
+      7.333593451202641
+    ],
+    "nominal_flange_bearing_MPa": 1.507936507936508
+  }
+}

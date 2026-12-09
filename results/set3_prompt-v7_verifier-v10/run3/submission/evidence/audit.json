@@ -1,0 +1,135 @@
+{
+  "instance_count": 117,
+  "print_design_count": 22,
+  "screw_count": 42,
+  "max_rigid_rotation_error": 0.0,
+  "sequence_exact": true,
+  "packing_exact": true,
+  "screws_exact": true,
+  "non_tapped_receiver_counts_ok": true,
+  "all_glassware_accounted": true,
+  "bom": {
+    "frame/2020_extrusion_400mm": {
+      "used": 3,
+      "available": 8
+    },
+    "hardware/BESSEY_CM34DR_C-clamp": {
+      "used": 3,
+      "available": 3
+    },
+    "fasteners/hex_nut_ISO4032_M3": {
+      "used": 6,
+      "available": 7
+    },
+    "fasteners/SHCS_ISO4762_M3x25": {
+      "used": 2,
+      "available": 3
+    },
+    "fasteners/SHCS_ISO4762_M3x20": {
+      "used": 2,
+      "available": 5
+    },
+    "fasteners/T-nut_2020_drop-in_M5": {
+      "used": 16,
+      "available": 30
+    },
+    "fasteners/SHCS_ISO4762_M5x10": {
+      "used": 4,
+      "available": 5
+    },
+    "fasteners/nyloc_nut_DIN985_M3": {
+      "used": 8,
+      "available": 9
+    },
+    "fasteners/SHCS_ISO4762_M3x16": {
+      "used": 4,
+      "available": 9
+    },
+    "fasteners/SHCS_ISO4762_M5x8": {
+      "used": 8,
+      "available": 19
+    },
+    "hardware/load_cell_1kg_bar": {
+      "used": 1,
+      "available": 2
+    },
+    "labware/beaker_100mL_PP_EISCO": {
+      "used": 7,
+      "available": 8
+    },
+    "fasteners/SHCS_ISO4762_M5x12": {
+      "used": 2,
+      "available": 6
+    },
+    "hardware/EL-02_electronics_box_ABS": {
+      "used": 1,
+      "available": 1
+    },
+    "actuators/FlashHobby_M45CHW": {
+      "used": 2,
+      "available": 2
+    },
+    "fasteners/SHCS_ISO4762_M3x12": {
+      "used": 14,
+      "available": 17
+    },
+    "hardware/lazy_susan_4in": {
+      "used": 2,
+      "available": 2
+    },
+    "actuators/disc_horn_25T_aluminium": {
+      "used": 3,
+      "available": 3
+    },
+    "fasteners/SHCS_ISO4762_M5x20": {
+      "used": 2,
+      "available": 4
+    },
+    "actuators/Feetech_FB5311M-360": {
+      "used": 1,
+      "available": 1
+    },
+    "fasteners/SHCS_ISO4762_M3x8": {
+      "used": 4,
+      "available": 9
+    },
+    "labware/erlenmeyer_250mL_glass": {
+      "used": 1,
+      "available": 2
+    },
+    "labware/funnel_EISCO_4in_PP": {
+      "used": 1,
+      "available": 2
+    }
+  },
+  "direct_shear_screen": {
+    "total_mass_estimate_kg": 9.883697962244394,
+    "gross_3g_N": 290.8772310288525,
+    "gross_2_times_1p118g_N": 216.80049619350478,
+    "preload_friction_by_clamped_part_N": {
+      "pourer_foot_bridge": 440.3727502169493,
+      "arm:pourer": 440.3727502169493,
+      "pourer_shoe": 1429.974436097734,
+      "transfer_foot_bridge": 440.3727502169493,
+      "arm:transfer": 440.3727502169493,
+      "transfer_shoe": 1429.974436097734,
+      "scale_strap": 440.3727502169493,
+      "scale_base": 1429.974436097734,
+      "rack": 989.6016858807848,
+      "box_cradle": 989.6016858807848,
+      "carousel_servo": 440.3727502169493,
+      "carousel_stand": 1429.974436097734,
+      "turntable": 880.7455004338987,
+      "stage_servo": 440.3727502169493,
+      "stage_stand": 1429.974436097734,
+      "swing_plate": 880.7455004338987,
+      "feeder_pedestal": 989.6016858807848,
+      "feed_coupling": 880.7455004338987,
+      "feeder_strap": 440.3727502169493,
+      "feeder_body": 880.7455004338987,
+      "feed_cap": 440.3727502169493
+    },
+    "min_total_friction_N": 440.3727502169493,
+    "notes": "Direct shear screen only. No proof of local cantilever moments or insert pullout. Each screw credited once per part listed, not per contact face."
+  }
+}

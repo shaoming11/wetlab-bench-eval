@@ -1,0 +1,11 @@
+{
+  "instances": 148,
+  "printed_designs": 19,
+  "screw_rows": 55,
+  "packed_bounding_boxes": 73,
+  "bag_wall_min_mm": 1.4999999999568416,
+  "packed_AABB_separation_min_mm": 2.999999999559577,
+  "max_step_boundary_rad": 0.0,
+  "max_time_interval_error_s": 1.0231399061311208e-14,
+  "max_home_error_rad": 0.0
+}

@@ -1,0 +1,152 @@
+{
+  "pours": [
+    {
+      "step": "s3",
+      "arm": "pourer",
+      "object": "developer",
+      "target": "P1",
+      "lip_margin_mm": -27.6,
+      "max_tilt_deg": 115.0,
+      "passed": false
+    },
+    {
+      "step": "s4",
+      "arm": "pourer",
+      "object": "P1",
+      "target": "funnel",
+      "lip_margin_mm": -4.1,
+      "max_tilt_deg": 115.0,
+      "passed": false
+    },
+    {
+      "step": "s6",
+      "arm": "pourer",
+      "object": "warm_water",
+      "target": "P2",
+      "lip_margin_mm": 6.2,
+      "max_tilt_deg": 115.0,
+      "passed": true
+    },
+    {
+      "step": "s7",
+      "arm": "pourer",
+      "object": "P2",
+      "target": "funnel",
+      "lip_margin_mm": -4.1,
+      "max_tilt_deg": 115.0,
+      "passed": false
+    }
+  ],
+  "negative_samples": [
+    {
+      "step": "s3",
+      "t": 18.8,
+      "object": "developer",
+      "target": "P1",
+      "margin": -27.623505356445094,
+      "tilt": 0.0
+    },
+    {
+      "step": "s4",
+      "t": 21.6,
+      "object": "P1",
+      "target": "funnel",
+      "margin": -4.071763173574652,
+      "tilt": 1.2074182697257333e-06
+    },
+    {
+      "step": "s7",
+      "t": 21.6,
+      "object": "P2",
+      "target": "funnel",
+      "margin": -4.071763173506206,
+      "tilt": 1.2074182697257333e-06
+    }
+  ],
+  "per_pour": [
+    {
+      "step": "s3",
+      "object": "developer",
+      "first": {
+        "step": "s3",
+        "t": 18.8,
+        "object": "developer",
+        "target": "P1",
+        "margin": -27.623505356445094,
+        "tilt": 0.0
+      },
+      "worst": {
+        "step": "s3",
+        "t": 18.8,
+        "object": "developer",
+        "target": "P1",
+        "margin": -27.623505356445094,
+        "tilt": 0.0
+      },
+      "after_1degree_min": 27.17852806019998
+    },
+    {
+      "step": "s4",
+      "object": "P1",
+      "first": {
+        "step": "s4",
+        "t": 21.6,
+        "object": "P1",
+        "target": "funnel",
+        "margin": -4.071763173574652,
+        "tilt": 1.2074182697257333e-06
+      },
+      "worst": {
+        "step": "s4",
+        "t": 21.6,
+        "object": "P1",
+        "target": "funnel",
+        "margin": -4.071763173574652,
+        "tilt": 1.2074182697257333e-06
+      },
+      "after_1degree_min": 50.57732901677308
+    },
+    {
+      "step": "s6",
+      "object": "warm_water",
+      "first": {
+        "step": "s6",
+        "t": 18.8,
+        "object": "warm_water",
+        "target": "P2",
+        "margin": 6.239610739537579,
+        "tilt": 0.0
+      },
+      "worst": {
+        "step": "s6",
+        "t": 18.8,
+        "object": "warm_water",
+        "target": "P2",
+        "margin": 6.239610739537579,
+        "tilt": 0.0
+      },
+      "after_1degree_min": 27.646434898680486
+    },
+    {
+      "step": "s7",
+      "object": "P2",
+      "first": {
+        "step": "s7",
+        "t": 21.6,
+        "object": "P2",
+        "target": "funnel",
+        "margin": -4.071763173506206,
+        "tilt": 1.2074182697257333e-06
+      },
+      "worst": {
+        "step": "s7",
+        "t": 21.6,
+        "object": "P2",
+        "target": "funnel",
+        "margin": -4.071763173506206,
+        "tilt": 1.2074182697257333e-06
+      },
+      "after_1degree_min": 50.57732901684772
+    }
+  ]
+}

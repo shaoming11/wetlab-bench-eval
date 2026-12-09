@@ -1,0 +1,984 @@
+{
+ "units": "mm",
+ "axes": "Z up",
+ "world_frame": "origin at the centre of the table top surface; +X along the long edge (operator's right), +Y toward the back edge, +Z up",
+ "parts": {
+  "actuators/Feetech_FB5311M-360": {
+   "files": [
+    "actuators/Feetech_FB5311M-360.step",
+    "actuators/Feetech_FB5311M-360.stl"
+   ],
+   "bbox_min_mm": [
+    -37.5,
+    -10.0,
+    -0.0
+   ],
+   "bbox_max_mm": [
+    17.5,
+    10.0,
+    46.0
+   ],
+   "volume_mm3": 33508.0,
+   "category": "servo",
+   "qty_available": 1,
+   "stall_torque_Nm": 1.52,
+   "supply": "6 V",
+   "continuous_rotation": true,
+   "mass_g": 75,
+   "stall_check_fraction": 0.5,
+   "stall_protection": "firmware stall cut-off (stops and reverses when the screw stops turning)",
+   "frame": "same body as the M45CHW: output spline axis = Z through the origin; case base at Z=0"
+  },
+  "actuators/FlashHobby_M45CHW": {
+   "files": [
+    "actuators/FlashHobby_M45CHW.step",
+    "actuators/FlashHobby_M45CHW.stl"
+   ],
+   "bbox_min_mm": [
+    -37.5,
+    -10.0,
+    0.0
+   ],
+   "bbox_max_mm": [
+    17.5,
+    10.0,
+    46.0
+   ],
+   "volume_mm3": 33508.0,
+   "category": "servo",
+   "qty_available": 2,
+   "stall_torque_Nm": 4.41,
+   "supply": "2S LiPo 7.4-8.4 V",
+   "mass_g": 75,
+   "frame": "case with mounting ears; output spline axis = Z through the origin; case base at Z=0"
+  },
+  "actuators/disc_horn_25T_aluminium": {
+   "files": [
+    "actuators/disc_horn_25T_aluminium.step",
+    "actuators/disc_horn_25T_aluminium.stl"
+   ],
+   "bbox_min_mm": [
+    -9.988,
+    -9.994,
+    0.0
+   ],
+   "bbox_max_mm": [
+    9.988,
+    9.994,
+    4.5
+   ],
+   "volume_mm3": 709.4,
+   "category": "horn",
+   "qty_available": 3,
+   "bolt_circle_mm": 14,
+   "holes": "4 x M3 tapped",
+   "thickness": 4.5,
+   "frame": "origin = centre of the bottom face; axis = Z"
+  },
+  "environment/folding_table_6ft_top": {
+   "files": [
+    "environment/folding_table_6ft_top.step",
+    "environment/folding_table_6ft_top.stl"
+   ],
+   "bbox_min_mm": [
+    -914.5,
+    -381.0,
+    -45.0
+   ],
+   "bbox_max_mm": [
+    914.5,
+    381.0,
+    0.0
+   ],
+   "volume_mm3": 62716279.1,
+   "category": "environment",
+   "top_mm": [
+    1829,
+    762
+   ],
+   "top_thickness": 45,
+   "frame": "origin = centre of the top surface (Z=0); this IS the task world frame; do not instance it"
+  },
+  "fasteners/BHCS_ISO7380_M4x20": {
+   "files": [
+    "fasteners/BHCS_ISO7380_M4x20.step",
+    "fasteners/BHCS_ISO7380_M4x20.stl"
+   ],
+   "bbox_min_mm": [
+    -3.8,
+    -3.8,
+    -20.0
+   ],
+   "bbox_max_mm": [
+    3.8,
+    3.8,
+    2.1
+   ],
+   "volume_mm3": 260.2,
+   "category": "screw",
+   "qty_available": 5,
+   "d": 4,
+   "length": 20,
+   "thread_pitch": 0.7,
+   "head_dia": 7.6,
+   "head_h": 2.2,
+   "hex_key": 2.5,
+   "socket_depth": 1.3,
+   "frame": "origin = centre of the head underside (bearing face); shank along -Z; head along +Z; hex socket in the head top"
+  },
+  "fasteners/SHCS_ISO4762_M3x16": {
+   "files": [
+    "fasteners/SHCS_ISO4762_M3x16.step",
+    "fasteners/SHCS_ISO4762_M3x16.stl"
+   ],
+   "bbox_min_mm": [
+    -2.75,
+    -2.75,
+    -16.0
+   ],
+   "bbox_max_mm": [
+    2.75,
+    2.75,
+    3.0
+   ],
+   "volume_mm3": 148.7,
+   "category": "screw",
+   "qty_available": 9,
+   "d": 3,
+   "length": 16,
+   "thread_pitch": 0.5,
+   "head_dia": 5.5,
+   "head_h": 3.0,
+   "hex_key": 2.5,
+   "socket_depth": 1.3,
+   "frame": "origin = centre of the head underside (bearing face); shank along -Z; head along +Z; hex socket in the head top"
+  },
+  "fasteners/SHCS_ISO4762_M3x20": {
+   "files": [
+    "fasteners/SHCS_ISO4762_M3x20.step",
+    "fasteners/SHCS_ISO4762_M3x20.stl"
+   ],
+   "bbox_min_mm": [
+    -2.75,
+    -2.75,
+    -20.0
+   ],
+   "bbox_max_mm": [
+    2.75,
+    2.75,
+    3.0
+   ],
+   "volume_mm3": 170.1,
+   "category": "screw",
+   "qty_available": 5,
+   "d": 3,
+   "length": 20,
+   "thread_pitch": 0.5,
+   "head_dia": 5.5,
+   "head_h": 3.0,
+   "hex_key": 2.5,
+   "socket_depth": 1.3,
+   "frame": "origin = centre of the head underside (bearing face); shank along -Z; head along +Z; hex socket in the head top"
+  },
+  "fasteners/SHCS_ISO4762_M3x25": {
+   "files": [
+    "fasteners/SHCS_ISO4762_M3x25.step",
+    "fasteners/SHCS_ISO4762_M3x25.stl"
+   ],
+   "bbox_min_mm": [
+    -2.75,
+    -2.75,
+    -25.0
+   ],
+   "bbox_max_mm": [
+    2.75,
+    2.75,
+    3.0
+   ],
+   "volume_mm3": 196.9,
+   "category": "screw",
+   "qty_available": 3,
+   "d": 3,
+   "length": 25,
+   "thread_pitch": 0.5,
+   "head_dia": 5.5,
+   "head_h": 3.0,
+   "hex_key": 2.5,
+   "socket_depth": 1.3,
+   "frame": "origin = centre of the head underside (bearing face); shank along -Z; head along +Z; hex socket in the head top"
+  },
+  "fasteners/SHCS_ISO4762_M3x8": {
+   "files": [
+    "fasteners/SHCS_ISO4762_M3x8.step",
+    "fasteners/SHCS_ISO4762_M3x8.stl"
+   ],
+   "bbox_min_mm": [
+    -2.75,
+    -2.75,
+    -8.0
+   ],
+   "bbox_max_mm": [
+    2.75,
+    2.75,
+    3.0
+   ],
+   "volume_mm3": 105.9,
+   "category": "screw",
+   "qty_available": 9,
+   "d": 3,
+   "length": 8,
+   "thread_pitch": 0.5,
+   "head_dia": 5.5,
+   "head_h": 3.0,
+   "hex_key": 2.5,
+   "socket_depth": 1.3,
+   "frame": "origin = centre of the head underside (bearing face); shank along -Z; head along +Z; hex socket in the head top"
+  },
+  "fasteners/SHCS_ISO4762_M4x20": {
+   "files": [
+    "fasteners/SHCS_ISO4762_M4x20.step",
+    "fasteners/SHCS_ISO4762_M4x20.stl"
+   ],
+   "bbox_min_mm": [
+    -3.5,
+    -3.5,
+    -20.0
+   ],
+   "bbox_max_mm": [
+    3.5,
+    3.5,
+    4.0
+   ],
+   "volume_mm3": 376.8,
+   "category": "screw",
+   "qty_available": 5,
+   "d": 4,
+   "length": 20,
+   "thread_pitch": 0.7,
+   "head_dia": 7.0,
+   "head_h": 4.0,
+   "hex_key": 3.0,
+   "socket_depth": 2.0,
+   "frame": "origin = centre of the head underside (bearing face); shank along -Z; head along +Z; hex socket in the head top"
+  },
+  "fasteners/SHCS_ISO4762_M5x10": {
+   "files": [
+    "fasteners/SHCS_ISO4762_M5x10.step",
+    "fasteners/SHCS_ISO4762_M5x10.stl"
+   ],
+   "bbox_min_mm": [
+    -4.25,
+    -4.25,
+    -10.0
+   ],
+   "bbox_max_mm": [
+    4.25,
+    4.25,
+    5.0
+   ],
+   "volume_mm3": 296.9,
+   "category": "screw",
+   "qty_available": 5,
+   "d": 5,
+   "length": 10,
+   "thread_pitch": 0.8,
+   "head_dia": 8.5,
+   "head_h": 5.0,
+   "hex_key": 4.0,
+   "socket_depth": 2.5,
+   "frame": "origin = centre of the head underside (bearing face); shank along -Z; head along +Z; hex socket in the head top"
+  },
+  "fasteners/SHCS_ISO4762_M5x12": {
+   "files": [
+    "fasteners/SHCS_ISO4762_M5x12.step",
+    "fasteners/SHCS_ISO4762_M5x12.stl"
+   ],
+   "bbox_min_mm": [
+    -4.25,
+    -4.25,
+    -12.0
+   ],
+   "bbox_max_mm": [
+    4.25,
+    4.25,
+    5.0
+   ],
+   "volume_mm3": 296.2,
+   "category": "screw",
+   "qty_available": 6,
+   "d": 5,
+   "length": 12,
+   "thread_pitch": 0.8,
+   "head_dia": 8.5,
+   "head_h": 5.0,
+   "hex_key": 4.0,
+   "socket_depth": 2.5,
+   "frame": "origin = centre of the head underside (bearing face); shank along -Z; head along +Z; hex socket in the head top"
+  },
+  "fasteners/SHCS_ISO4762_M5x25": {
+   "files": [
+    "fasteners/SHCS_ISO4762_M5x25.step",
+    "fasteners/SHCS_ISO4762_M5x25.stl"
+   ],
+   "bbox_min_mm": [
+    -4.25,
+    -4.25,
+    -25.0
+   ],
+   "bbox_max_mm": [
+    4.25,
+    4.25,
+    5.0
+   ],
+   "volume_mm3": 623.3,
+   "category": "screw",
+   "qty_available": 3,
+   "d": 5,
+   "length": 25,
+   "thread_pitch": 0.8,
+   "head_dia": 8.5,
+   "head_h": 5.0,
+   "hex_key": 4.0,
+   "socket_depth": 2.5,
+   "frame": "origin = centre of the head underside (bearing face); shank along -Z; head along +Z; hex socket in the head top"
+  },
+  "fasteners/SHCS_ISO4762_M5x8": {
+   "files": [
+    "fasteners/SHCS_ISO4762_M5x8.step",
+    "fasteners/SHCS_ISO4762_M5x8.stl"
+   ],
+   "bbox_min_mm": [
+    -4.25,
+    -4.25,
+    -8.0
+   ],
+   "bbox_max_mm": [
+    4.25,
+    4.25,
+    5.0
+   ],
+   "volume_mm3": 254.9,
+   "category": "screw",
+   "qty_available": 19,
+   "d": 5,
+   "length": 8,
+   "thread_pitch": 0.8,
+   "head_dia": 8.5,
+   "head_h": 5.0,
+   "hex_key": 4.0,
+   "socket_depth": 2.5,
+   "frame": "origin = centre of the head underside (bearing face); shank along -Z; head along +Z; hex socket in the head top"
+  },
+  "fasteners/T-nut_2020_drop-in_M4": {
+   "files": [
+    "fasteners/T-nut_2020_drop-in_M4.step",
+    "fasteners/T-nut_2020_drop-in_M4.stl"
+   ],
+   "bbox_min_mm": [
+    -5.0,
+    -5.5,
+    -3.8
+   ],
+   "bbox_max_mm": [
+    5.0,
+    5.5,
+    0.0
+   ],
+   "volume_mm3": 288.8,
+   "category": "tnut",
+   "qty_available": 13,
+   "thread": "M4x0.7",
+   "thread_d": 4,
+   "thread_pitch": 0.7,
+   "frame": "origin = centre of the top face (the face toward the slot opening and the screw head); body along -Z; thread axis = Z through the full height",
+   "insertion": "drop-in: may be inserted through the slot opening anywhere along the rail, or slid in from an open rail end"
+  },
+  "fasteners/T-nut_2020_drop-in_M5": {
+   "files": [
+    "fasteners/T-nut_2020_drop-in_M5.step",
+    "fasteners/T-nut_2020_drop-in_M5.stl"
+   ],
+   "bbox_min_mm": [
+    -5.0,
+    -5.5,
+    -3.8
+   ],
+   "bbox_max_mm": [
+    5.0,
+    5.5,
+    0.0
+   ],
+   "volume_mm3": 265.5,
+   "category": "tnut",
+   "qty_available": 30,
+   "thread": "M5x0.8",
+   "thread_d": 5,
+   "thread_pitch": 0.8,
+   "frame": "origin = centre of the top face (the face toward the slot opening and the screw head); body along -Z; thread axis = Z through the full height",
+   "insertion": "drop-in: may be inserted through the slot opening anywhere along the rail, or slid in from an open rail end"
+  },
+  "fasteners/hex_nut_ISO4032_M3": {
+   "files": [
+    "fasteners/hex_nut_ISO4032_M3.step",
+    "fasteners/hex_nut_ISO4032_M3.stl"
+   ],
+   "bbox_min_mm": [
+    -3.175,
+    -2.75,
+    0.0
+   ],
+   "bbox_max_mm": [
+    3.176,
+    2.75,
+    2.4
+   ],
+   "volume_mm3": 29.5,
+   "category": "nut",
+   "qty_available": 7,
+   "thread_d": 3,
+   "thread_pitch": 0.5,
+   "across_flats": 5.5,
+   "height": 2.4,
+   "nyloc": false,
+   "frame": "origin = centre of the face at Z=0; body along +Z to Z=height; thread axis = Z"
+  },
+  "fasteners/hex_nut_ISO4032_M5": {
+   "files": [
+    "fasteners/hex_nut_ISO4032_M5.step",
+    "fasteners/hex_nut_ISO4032_M5.stl"
+   ],
+   "bbox_min_mm": [
+    -4.619,
+    -4.0,
+    0.0
+   ],
+   "bbox_max_mm": [
+    4.619,
+    4.0,
+    4.7
+   ],
+   "volume_mm3": 182.2,
+   "category": "nut",
+   "qty_available": 2,
+   "thread_d": 5,
+   "thread_pitch": 0.8,
+   "across_flats": 8.0,
+   "height": 4.7,
+   "nyloc": false,
+   "frame": "origin = centre of the face at Z=0; body along +Z to Z=height; thread axis = Z"
+  },
+  "fasteners/nyloc_nut_DIN985_M3": {
+   "files": [
+    "fasteners/nyloc_nut_DIN985_M3.step",
+    "fasteners/nyloc_nut_DIN985_M3.stl"
+   ],
+   "bbox_min_mm": [
+    -3.175,
+    -2.75,
+    -0.0
+   ],
+   "bbox_max_mm": [
+    3.176,
+    2.75,
+    4.0
+   ],
+   "volume_mm3": 48.5,
+   "category": "nut",
+   "qty_available": 9,
+   "thread_d": 3,
+   "thread_pitch": 0.5,
+   "across_flats": 5.5,
+   "height": 4.0,
+   "nyloc": true,
+   "frame": "origin = centre of the face at Z=0; body along +Z to Z=height; thread axis = Z; the nylon locking ring is the last 1/4 of the height at the +Z end"
+  },
+  "fasteners/nyloc_nut_DIN985_M5": {
+   "files": [
+    "fasteners/nyloc_nut_DIN985_M5.step",
+    "fasteners/nyloc_nut_DIN985_M5.stl"
+   ],
+   "bbox_min_mm": [
+    -4.619,
+    -4.0,
+    0.0
+   ],
+   "bbox_max_mm": [
+    4.619,
+    4.0,
+    5.0
+   ],
+   "volume_mm3": 193.9,
+   "category": "nut",
+   "qty_available": 2,
+   "thread_d": 5,
+   "thread_pitch": 0.8,
+   "across_flats": 8.0,
+   "height": 5.0,
+   "nyloc": true,
+   "frame": "origin = centre of the face at Z=0; body along +Z to Z=height; thread axis = Z; the nylon locking ring is the last 1/4 of the height at the +Z end"
+  },
+  "frame/2020_extrusion_400mm": {
+   "files": [
+    "frame/2020_extrusion_400mm.step",
+    "frame/2020_extrusion_400mm.stl"
+   ],
+   "bbox_min_mm": [
+    0.0,
+    -10.0,
+    -10.0
+   ],
+   "bbox_max_mm": [
+    400.0,
+    10.0,
+    10.0
+   ],
+   "volume_mm3": 78150.3,
+   "category": "rail",
+   "qty_available": 8,
+   "length": 400,
+   "section": [
+    20,
+    20
+   ],
+   "material": "Al 6063-T5",
+   "slot": {
+    "opening": 6.2,
+    "lip": 1.8,
+    "cavity_w": 11.0,
+    "cavity_flat": 1.0,
+    "cavity_bottom_w": 5.6,
+    "depth_from_face": 6.1,
+    "bore": 4.2
+   },
+   "frame": "origin = centre of one end face; length along +X to x=400; section centred on Y=0, Z=0; one T-slot per side"
+  },
+  "frame/2020_inside_corner_bracket": {
+   "files": [
+    "frame/2020_inside_corner_bracket.step",
+    "frame/2020_inside_corner_bracket.stl"
+   ],
+   "bbox_min_mm": [
+    0.0,
+    -20.0,
+    1.0
+   ],
+   "bbox_max_mm": [
+    20.0,
+    0.0,
+    19.0
+   ],
+   "volume_mm3": 1856.2,
+   "category": "bracket",
+   "qty_available": 11,
+   "fastener": "one M5 screw per leg into an M5 T-nut",
+   "frame": "as modelled: legs along +X and -Y from the inner corner, width along Z (1..19)"
+  },
+  "hardware/BESSEY_CM34DR_C-clamp": {
+   "files": [
+    "hardware/BESSEY_CM34DR_C-clamp.step",
+    "hardware/BESSEY_CM34DR_C-clamp.stl"
+   ],
+   "bbox_min_mm": [
+    -9.0,
+    -52.0,
+    -80.0
+   ],
+   "bbox_max_mm": [
+    8.976,
+    48.0,
+    30.0
+   ],
+   "volume_mm3": 39439.8,
+   "frame": "as modelled",
+   "category": "clamp",
+   "qty_available": 3,
+   "note": "clamps the frame to the back edge of the table"
+  },
+  "hardware/EL-02_electronics_box_ABS": {
+   "files": [
+    "hardware/EL-02_electronics_box_ABS.step",
+    "hardware/EL-02_electronics_box_ABS.stl"
+   ],
+   "bbox_min_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "bbox_max_mm": [
+    200.0,
+    90.0,
+    60.0
+   ],
+   "volume_mm3": 136064.0,
+   "frame": "as modelled",
+   "category": "ebox",
+   "qty_available": 1,
+   "mass_g": 450
+  },
+  "hardware/bearing_F625ZZ_5x16x5": {
+   "files": [
+    "hardware/bearing_F625ZZ_5x16x5.step",
+    "hardware/bearing_F625ZZ_5x16x5.stl"
+   ],
+   "bbox_min_mm": [
+    -9.0,
+    -8.994,
+    0.0
+   ],
+   "bbox_max_mm": [
+    8.976,
+    8.994,
+    5.0
+   ],
+   "volume_mm3": 956.8,
+   "frame": "as modelled",
+   "category": "bearing",
+   "qty_available": 3,
+   "id": 5,
+   "od": 16,
+   "w": 5,
+   "flange_od": 18
+  },
+  "hardware/lazy_susan_4in": {
+   "files": [
+    "hardware/lazy_susan_4in.step",
+    "hardware/lazy_susan_4in.stl"
+   ],
+   "bbox_min_mm": [
+    -50.8,
+    -50.8,
+    0.0
+   ],
+   "bbox_max_mm": [
+    50.8,
+    50.8,
+    9.4
+   ],
+   "volume_mm3": 74726.1,
+   "frame": "origin = centre of the bottom of the bounding box; Z up",
+   "category": "lazysusan",
+   "qty_available": 2
+  },
+  "hardware/load_cell_1kg_bar": {
+   "files": [
+    "hardware/load_cell_1kg_bar.step",
+    "hardware/load_cell_1kg_bar.stl"
+   ],
+   "bbox_min_mm": [
+    -37.5,
+    -6.35,
+    0.0
+   ],
+   "bbox_max_mm": [
+    37.5,
+    6.35,
+    12.7
+   ],
+   "volume_mm3": 12096.8,
+   "frame": "origin = centre of the bottom of the bounding box; Z up",
+   "category": "loadcell",
+   "qty_available": 2,
+   "capacity_g": 1000,
+   "holes": "2x M4 each end, 5 mm from end + 15 mm pitch (M5 on some variants: measure)",
+   "mass_g": 30
+  },
+  "labware/beaker_100mL_PP_EISCO": {
+   "files": [
+    "labware/beaker_100mL_PP_EISCO.step",
+    "labware/beaker_100mL_PP_EISCO.stl"
+   ],
+   "bbox_min_mm": [
+    -27.988,
+    -27.994,
+    0.0
+   ],
+   "bbox_max_mm": [
+    27.988,
+    27.994,
+    74.0
+   ],
+   "volume_mm3": 18232.9,
+   "frame": "origin = centre of the bottom of the bounding box; Z up",
+   "category": "labware",
+   "qty_available": 8,
+   "od": 56,
+   "h": 74,
+   "mass_empty_g": 20,
+   "fill_mL": 100
+  },
+  "labware/erlenmeyer_250mL_glass": {
+   "files": [
+    "labware/erlenmeyer_250mL_glass.step",
+    "labware/erlenmeyer_250mL_glass.stl"
+   ],
+   "bbox_min_mm": [
+    -42.5,
+    -42.5,
+    0.0
+   ],
+   "bbox_max_mm": [
+    42.5,
+    42.5,
+    148.0
+   ],
+   "volume_mm3": 47332.4,
+   "frame": "origin = centre of the bottom of the bounding box; Z up",
+   "category": "labware",
+   "qty_available": 2,
+   "mass_empty_g": 150,
+   "fill_mL": 250
+  },
+  "labware/funnel_EISCO_4in_PP": {
+   "files": [
+    "labware/funnel_EISCO_4in_PP.step",
+    "labware/funnel_EISCO_4in_PP.stl"
+   ],
+   "bbox_min_mm": [
+    -50.988,
+    -50.994,
+    0.0
+   ],
+   "bbox_max_mm": [
+    50.988,
+    50.994,
+    104.0
+   ],
+   "volume_mm3": 38448.2,
+   "frame": "origin = centre of the bottom of the bounding box; Z up",
+   "category": "labware",
+   "qty_available": 2
+  },
+  "labware/graduated_cylinder_100mL_glass": {
+   "files": [
+    "labware/graduated_cylinder_100mL_glass.step",
+    "labware/graduated_cylinder_100mL_glass.stl"
+   ],
+   "bbox_min_mm": [
+    -35.0,
+    -35.0,
+    0.0
+   ],
+   "bbox_max_mm": [
+    35.0,
+    35.0,
+    250.0
+   ],
+   "volume_mm3": 58105.0,
+   "frame": "origin = centre of the bottom of the bounding box; Z up",
+   "category": "labware",
+   "qty_available": 1
+  },
+  "labware/stir_rod_glass_6x150": {
+   "files": [
+    "labware/stir_rod_glass_6x150.step",
+    "labware/stir_rod_glass_6x150.stl"
+   ],
+   "bbox_min_mm": [
+    -3.0,
+    -3.0,
+    0.0
+   ],
+   "bbox_max_mm": [
+    3.0,
+    3.0,
+    150.0
+   ],
+   "volume_mm3": 4219.7,
+   "frame": "origin = centre of the bottom of the bounding box; Z up",
+   "category": "labware",
+   "qty_available": 1
+  },
+  "fasteners/SHCS_ISO4762_M3x12": {
+   "files": [
+    "fasteners/SHCS_ISO4762_M3x12.step",
+    "fasteners/SHCS_ISO4762_M3x12.stl"
+   ],
+   "bbox_min_mm": [
+    -2.75,
+    -2.75,
+    -12.0
+   ],
+   "bbox_max_mm": [
+    2.75,
+    2.75,
+    3.0
+   ],
+   "volume_mm3": 142.5,
+   "qty_available": 17,
+   "category": "screw",
+   "d": 3,
+   "length": 12,
+   "thread_pitch": 0.5,
+   "head_dia": 5.5,
+   "head_h": 3.0,
+   "hex_key": 2.5,
+   "socket_depth": 1.3,
+   "frame": "origin = centre of the head underside (bearing face); shank along -Z; head along +Z; hex socket in the head top"
+  },
+  "fasteners/SHCS_ISO4762_M4x12": {
+   "files": [
+    "fasteners/SHCS_ISO4762_M4x12.step",
+    "fasteners/SHCS_ISO4762_M4x12.stl"
+   ],
+   "bbox_min_mm": [
+    -3.5,
+    -3.5,
+    -12.0
+   ],
+   "bbox_max_mm": [
+    3.5,
+    3.5,
+    4.0
+   ],
+   "volume_mm3": 275.4,
+   "qty_available": 5,
+   "category": "screw",
+   "d": 4,
+   "length": 12,
+   "thread_pitch": 0.7,
+   "head_dia": 7.0,
+   "head_h": 4.0,
+   "hex_key": 3.0,
+   "socket_depth": 2.0,
+   "frame": "origin = centre of the head underside (bearing face); shank along -Z; head along +Z; hex socket in the head top"
+  },
+  "fasteners/SHCS_ISO4762_M5x20": {
+   "files": [
+    "fasteners/SHCS_ISO4762_M5x20.step",
+    "fasteners/SHCS_ISO4762_M5x20.stl"
+   ],
+   "bbox_min_mm": [
+    -4.25,
+    -4.25,
+    -20.0
+   ],
+   "bbox_max_mm": [
+    4.25,
+    4.25,
+    5.0
+   ],
+   "volume_mm3": 613.0,
+   "qty_available": 4,
+   "category": "screw",
+   "d": 5,
+   "length": 20,
+   "thread_pitch": 0.8,
+   "head_dia": 8.5,
+   "head_h": 5.0,
+   "hex_key": 4.0,
+   "socket_depth": 2.5,
+   "frame": "origin = centre of the head underside (bearing face); shank along -Z; head along +Z; hex socket in the head top"
+  },
+  "fasteners/heat-set_insert_M5_ruthex_RX-M5x9.5": {
+   "files": [
+    "fasteners/heat-set_insert_M5_ruthex_RX-M5x9.5.step",
+    "fasteners/heat-set_insert_M5_ruthex_RX-M5x9.5.stl"
+   ],
+   "bbox_min_mm": [
+    -3.55,
+    -3.55,
+    -9.5
+   ],
+   "bbox_max_mm": [
+    3.55,
+    3.55,
+    0.0
+   ],
+   "volume_mm3": 243.3,
+   "qty_available": 4,
+   "category": "insert",
+   "thread_d": 5,
+   "thread_pitch": 0.8,
+   "od": 7.1,
+   "length": 9.5,
+   "hole_in_print": 6.4,
+   "min_wall_around": 2.0,
+   "frame": "origin = centre of the top face; body along -Z",
+   "installation": "supplied pre-installed in a printed hole you design (soldering iron, done before assembly)"
+  },
+  "fasteners/SHCS_ISO4762_M4x8": {
+   "files": [
+    "fasteners/SHCS_ISO4762_M4x8.step",
+    "fasteners/SHCS_ISO4762_M4x8.stl"
+   ],
+   "bbox_min_mm": [
+    -3.5,
+    -3.5,
+    -8.0
+   ],
+   "bbox_max_mm": [
+    3.5,
+    3.5,
+    4.0
+   ],
+   "volume_mm3": 232.7,
+   "category": "screw",
+   "qty_available": 7,
+   "d": 4,
+   "length": 8,
+   "thread_pitch": 0.7,
+   "head_dia": 7.0,
+   "head_h": 4.0,
+   "hex_key": 3.0,
+   "socket_depth": 2.0,
+   "frame": "origin = centre of the head underside (bearing face); shank along -Z; head along +Z; hex socket in the head top"
+  },
+  "hardware/bearing_625ZZ_5x16x5": {
+   "files": [
+    "hardware/bearing_625ZZ_5x16x5.stl"
+   ],
+   "category": "bearing",
+   "bbox_min_mm": [
+    -8.0,
+    -8.0,
+    0.0
+   ],
+   "bbox_max_mm": [
+    8.0,
+    8.0,
+    5.0
+   ],
+   "volume_mm3": 905.7,
+   "qty_available": 6,
+   "frame": "as modelled"
+  },
+  "labware/beaker_50mL_PP_EISCO": {
+   "files": [
+    "labware/beaker_50mL_PP_EISCO.stl"
+   ],
+   "category": "labware",
+   "bbox_min_mm": [
+    -21.5,
+    -21.5,
+    0.0
+   ],
+   "bbox_max_mm": [
+    21.5,
+    21.5,
+    61.0
+   ],
+   "volume_mm3": 10989.0,
+   "qty_available": 1,
+   "frame": "as modelled"
+  },
+  "labware/yeast_hopper_bin_PP": {
+   "files": [
+    "labware/yeast_hopper_bin_PP.stl"
+   ],
+   "category": "labware",
+   "bbox_min_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "bbox_max_mm": [
+    110.0,
+    80.0,
+    100.0
+   ],
+   "volume_mm3": 880000.0,
+   "qty_available": 1,
+   "frame": "as modelled"
+  }
+ }
+}

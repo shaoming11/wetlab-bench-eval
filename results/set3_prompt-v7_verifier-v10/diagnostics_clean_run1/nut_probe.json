@@ -1,0 +1,918 @@
+[
+  {
+    "screw": "feed_ear_0",
+    "nut": "feed_ear_0_nut",
+    "declared_mode": "driver",
+    "nut_transform": [
+      [
+        2.220446049250313e-16,
+        -0.0,
+        -1.0,
+        -389.7
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        -43.3
+      ],
+      [
+        1.0,
+        0.0,
+        2.220446049250313e-16,
+        189.05
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "screw_geometry": {
+      "seat": [
+        -403.7,
+        -43.3,
+        189.05
+      ],
+      "dir": [
+        1.0,
+        0.0,
+        -2.220446049250313e-16
+      ],
+      "d": 3.0,
+      "L": 16.0,
+      "head_h": 3.0,
+      "head_d": 5.5,
+      "key": 2.5,
+      "socket_depth": 1.3,
+      "pitch": 0.5,
+      "tip": [
+        -387.7,
+        -43.3,
+        189.05
+      ],
+      "head_top": [
+        -406.7,
+        -43.3,
+        189.05
+      ]
+    },
+    "driver": {
+      "tool": "tools/nut_driver_5p5mm",
+      "passed": false,
+      "detail": "nut driver blocked by feeder_shell (0.3 mm from seated)"
+    },
+    "pocket": {
+      "turned_gap_mm": [
+        0.22,
+        0.22
+      ],
+      "passed": true,
+      "detail": ""
+    },
+    "pliers": {
+      "tool": "tools/long_nose_pliers_5p5mm_grip",
+      "passed": false,
+      "detail": "pliers blocked from all six directions (e.g. by feed_motor)"
+    },
+    "driver_exact_step_poses": [
+      {
+        "pull_mm": 0.3,
+        "tool_transform": [
+          [
+            0.0,
+            2.220446049250313e-16,
+            1.0,
+            -393.399995497249
+          ],
+          [
+            1.0,
+            -0.0,
+            0.0,
+            -43.3
+          ],
+          [
+            0.0,
+            1.0,
+            -2.220446049250313e-16,
+            189.05
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "overlaps": [
+          {
+            "blocker": "feeder_shell",
+            "exact_step_common_mm3": 9.933440035597812
+          },
+          {
+            "blocker": "feed_screw",
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "blocker": "feed_motor",
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "pull_mm": 5,
+        "tool_transform": [
+          [
+            0.0,
+            2.220446049250313e-16,
+            1.0,
+            -388.699995497249
+          ],
+          [
+            1.0,
+            -0.0,
+            0.0,
+            -43.3
+          ],
+          [
+            0.0,
+            1.0,
+            -2.220446049250313e-16,
+            189.05
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "overlaps": [
+          {
+            "blocker": "feeder_shell",
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "blocker": "feed_screw",
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "blocker": "feed_motor",
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "pull_mm": 10,
+        "tool_transform": [
+          [
+            0.0,
+            2.220446049250313e-16,
+            1.0,
+            -383.699995497249
+          ],
+          [
+            1.0,
+            -0.0,
+            0.0,
+            -43.3
+          ],
+          [
+            0.0,
+            1.0,
+            -2.220446049250313e-16,
+            189.05
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "overlaps": [
+          {
+            "blocker": "feeder_shell",
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "blocker": "feed_screw",
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "blocker": "feed_motor",
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "pull_mm": 15,
+        "tool_transform": [
+          [
+            0.0,
+            2.220446049250313e-16,
+            1.0,
+            -378.699995497249
+          ],
+          [
+            1.0,
+            -0.0,
+            0.0,
+            -43.3
+          ],
+          [
+            0.0,
+            1.0,
+            -2.220446049250313e-16,
+            189.05
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "overlaps": [
+          {
+            "blocker": "feeder_shell",
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "blocker": "feed_screw",
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "blocker": "feed_motor",
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "pull_mm": 20,
+        "tool_transform": [
+          [
+            0.0,
+            2.220446049250313e-16,
+            1.0,
+            -373.699995497249
+          ],
+          [
+            1.0,
+            -0.0,
+            0.0,
+            -43.3
+          ],
+          [
+            0.0,
+            1.0,
+            -2.220446049250313e-16,
+            189.05
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "overlaps": [
+          {
+            "blocker": "feeder_shell",
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "blocker": "feed_screw",
+            "exact_step_common_mm3": 0.0
+          },
+          {
+            "blocker": "feed_motor",
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      }
+    ],
+    "installed_before": [
+      "rear_left",
+      "aft_splice_0_slide",
+      "enclosure_0_slide",
+      "elbow_1_aft_slide",
+      "transfer_shoe_rear_slide",
+      "elbow_0_aft_slide",
+      "rear_right",
+      "elbow_3_aft_slide",
+      "elbow_2_aft_slide",
+      "pourer_shoe_rear_slide",
+      "enclosure_1_slide",
+      "aft_splice_1_slide",
+      "spine_0",
+      "elbow_0_side_slide",
+      "carousel_dock_1_slide",
+      "carousel_dock_0_slide",
+      "cross_clip_0_foot_slide",
+      "spine_1",
+      "elbow_1_side_slide",
+      "transfer_shoe_front_slide",
+      "cross_clip_1_foot_slide",
+      "spine_2",
+      "elbow_2_side_slide",
+      "pourer_shoe_front_slide",
+      "cross_clip_2_foot_slide",
+      "spine_3",
+      "elbow_3_side_slide",
+      "stage_dock_1_slide",
+      "stage_dock_0_slide",
+      "cross_clip_3_foot_slide",
+      "cross_left",
+      "nose_splice_0_slide",
+      "scale_rail_1_slide",
+      "scale_rail_0_slide",
+      "cross_clip_1_top_slide",
+      "cross_clip_0_top_slide",
+      "feed_foot_1_slide",
+      "feed_foot_0_slide",
+      "cross_right",
+      "rack_bolt_1_slide",
+      "cross_clip_3_top_slide",
+      "rack_bolt_0_slide",
+      "cross_clip_2_top_slide",
+      "nose_splice_1_slide",
+      "carousel_horn",
+      "wheel",
+      "carousel_flange_0",
+      "carousel_flange_1",
+      "carousel_flange_2",
+      "carousel_flange_3",
+      "stage_horn",
+      "swing",
+      "stage_flange_0",
+      "stage_flange_1",
+      "stage_flange_2",
+      "stage_flange_3",
+      "funnel_bridge",
+      "bridge_bolt_0_nut",
+      "bridge_bolt_0",
+      "bridge_bolt_1_nut",
+      "bridge_bolt_1",
+      "feed_motor",
+      "feed_horn",
+      "feed_screw",
+      "feed_flange_0",
+      "feed_flange_1",
+      "feed_flange_2",
+      "feed_flange_3",
+      "clamp_0",
+      "clamp_1",
+      "clamp_2",
+      "elbow_0",
+      "elbow_0_aft",
+      "elbow_0_side",
+      "elbow_1",
+      "elbow_1_aft",
+      "elbow_1_side",
+      "elbow_2",
+      "elbow_2_aft",
+      "elbow_2_side",
+      "elbow_3",
+      "elbow_3_aft",
+      "elbow_3_side",
+      "cross_clip_0",
+      "cross_clip_0_top",
+      "cross_clip_0_foot",
+      "cross_clip_1",
+      "cross_clip_1_top",
+      "cross_clip_1_foot",
+      "cross_clip_2",
+      "cross_clip_2_top",
+      "cross_clip_2_foot",
+      "cross_clip_3",
+      "cross_clip_3_top",
+      "cross_clip_3_foot",
+      "aft_splice",
+      "aft_splice_0",
+      "aft_splice_1",
+      "nose_splice",
+      "nose_splice_0",
+      "nose_splice_1",
+      "shoe_transfer",
+      "transfer_shoe_front",
+      "transfer_shoe_rear",
+      "transfer_hold_0_lock",
+      "transfer_hold_1_lock",
+      "arm:transfer",
+      "transfer_hold_0",
+      "transfer_hold_1",
+      "shoe_pourer",
+      "pourer_shoe_front",
+      "pourer_shoe_rear",
+      "pourer_hold_0_lock",
+      "pourer_hold_1_lock",
+      "arm:pourer",
+      "pourer_hold_0",
+      "pourer_hold_1",
+      "scale_pedestal",
+      "cell",
+      "cell_fixed_0",
+      "cell_fixed_1",
+      "pan",
+      "cell_live_0",
+      "cell_live_1",
+      "scale_rail_0",
+      "scale_rail_1",
+      "rack",
+      "rack_bolt_0",
+      "rack_bolt_1",
+      "carousel_base",
+      "carousel_dock_0",
+      "carousel_dock_1",
+      "carousel_ear_0_nut",
+      "carousel_ear_1_nut",
+      "carousel_servo",
+      "carousel_ear_0",
+      "carousel_ear_1",
+      "carousel_guide",
+      "stage_base",
+      "stage_dock_0",
+      "stage_dock_1",
+      "stage_ear_0_nut",
+      "stage_ear_1_nut",
+      "stage_servo",
+      "stage_ear_0",
+      "stage_ear_1",
+      "stage_guide",
+      "controller_tray",
+      "enclosure_0",
+      "enclosure_1",
+      "controller",
+      "box_bail",
+      "box_bail_0_nut",
+      "box_bail_0",
+      "box_bail_1_nut",
+      "box_bail_1",
+      "feeder_shell",
+      "feed_foot_0",
+      "feed_foot_1",
+      "table"
+    ]
+  },
+  {
+    "screw": "feed_ear_1",
+    "nut": "feed_ear_1_nut",
+    "declared_mode": "driver",
+    "nut_transform": [
+      [
+        2.220446049250313e-16,
+        -0.0,
+        -1.0,
+        -389.7
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        5.300000000000001
+      ],
+      [
+        1.0,
+        0.0,
+        2.220446049250313e-16,
+        198.95
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "screw_geometry": {
+      "seat": [
+        -403.7,
+        5.300000000000001,
+        198.95
+      ],
+      "dir": [
+        1.0,
+        0.0,
+        -2.220446049250313e-16
+      ],
+      "d": 3.0,
+      "L": 16.0,
+      "head_h": 3.0,
+      "head_d": 5.5,
+      "key": 2.5,
+      "socket_depth": 1.3,
+      "pitch": 0.5,
+      "tip": [
+        -387.7,
+        5.300000000000001,
+        198.95
+      ],
+      "head_top": [
+        -406.7,
+        5.300000000000001,
+        198.95
+      ]
+    },
+    "driver": {
+      "tool": "tools/nut_driver_5p5mm",
+      "passed": false,
+      "detail": "nut driver blocked by feed_screw (0.3 mm from seated)"
+    },
+    "pocket": {
+      "turned_gap_mm": [
+        0.12,
+        0.12
+      ],
+      "passed": true,
+      "detail": ""
+    },
+    "pliers": {
+      "tool": "tools/long_nose_pliers_5p5mm_grip",
+      "passed": false,
+      "detail": "pliers blocked from all six directions (e.g. by feeder_shell)"
+    },
+    "driver_exact_step_poses": [
+      {
+        "pull_mm": 0.3,
+        "tool_transform": [
+          [
+            0.0,
+            2.220446049250313e-16,
+            1.0,
+            -393.399995497249
+          ],
+          [
+            1.0,
+            -0.0,
+            0.0,
+            5.300000000000001
+          ],
+          [
+            0.0,
+            1.0,
+            -2.220446049250313e-16,
+            198.95
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "overlaps": [
+          {
+            "blocker": "feeder_shell",
+            "exact_step_common_mm3": 4795.081411736545
+          },
+          {
+            "blocker": "feed_screw",
+            "exact_step_common_mm3": 1135.5867917846183
+          },
+          {
+            "blocker": "feed_motor",
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "pull_mm": 5,
+        "tool_transform": [
+          [
+            0.0,
+            2.220446049250313e-16,
+            1.0,
+            -388.699995497249
+          ],
+          [
+            1.0,
+            -0.0,
+            0.0,
+            5.300000000000001
+          ],
+          [
+            0.0,
+            1.0,
+            -2.220446049250313e-16,
+            198.95
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "overlaps": [
+          {
+            "blocker": "feeder_shell",
+            "exact_step_common_mm3": 4394.824581753763
+          },
+          {
+            "blocker": "feed_screw",
+            "exact_step_common_mm3": 776.5576029445481
+          },
+          {
+            "blocker": "feed_motor",
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "pull_mm": 10,
+        "tool_transform": [
+          [
+            0.0,
+            2.220446049250313e-16,
+            1.0,
+            -383.699995497249
+          ],
+          [
+            1.0,
+            -0.0,
+            0.0,
+            5.300000000000001
+          ],
+          [
+            0.0,
+            1.0,
+            -2.220446049250313e-16,
+            198.95
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "overlaps": [
+          {
+            "blocker": "feeder_shell",
+            "exact_step_common_mm3": 3981.580857413467
+          },
+          {
+            "blocker": "feed_screw",
+            "exact_step_common_mm3": 307.941468911741
+          },
+          {
+            "blocker": "feed_motor",
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "pull_mm": 15,
+        "tool_transform": [
+          [
+            0.0,
+            2.220446049250313e-16,
+            1.0,
+            -378.699995497249
+          ],
+          [
+            1.0,
+            -0.0,
+            0.0,
+            5.300000000000001
+          ],
+          [
+            0.0,
+            1.0,
+            -2.220446049250313e-16,
+            198.95
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "overlaps": [
+          {
+            "blocker": "feeder_shell",
+            "exact_step_common_mm3": 3568.3371330731716
+          },
+          {
+            "blocker": "feed_screw",
+            "exact_step_common_mm3": 142.7000588031382
+          },
+          {
+            "blocker": "feed_motor",
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      },
+      {
+        "pull_mm": 20,
+        "tool_transform": [
+          [
+            0.0,
+            2.220446049250313e-16,
+            1.0,
+            -373.699995497249
+          ],
+          [
+            1.0,
+            -0.0,
+            0.0,
+            5.300000000000001
+          ],
+          [
+            0.0,
+            1.0,
+            -2.220446049250313e-16,
+            198.95
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "overlaps": [
+          {
+            "blocker": "feeder_shell",
+            "exact_step_common_mm3": 3473.076464092706
+          },
+          {
+            "blocker": "feed_screw",
+            "exact_step_common_mm3": 142.70005880313386
+          },
+          {
+            "blocker": "feed_motor",
+            "exact_step_common_mm3": 0.0
+          }
+        ]
+      }
+    ],
+    "installed_before": [
+      "rear_left",
+      "aft_splice_0_slide",
+      "enclosure_0_slide",
+      "elbow_1_aft_slide",
+      "transfer_shoe_rear_slide",
+      "elbow_0_aft_slide",
+      "rear_right",
+      "elbow_3_aft_slide",
+      "elbow_2_aft_slide",
+      "pourer_shoe_rear_slide",
+      "enclosure_1_slide",
+      "aft_splice_1_slide",
+      "spine_0",
+      "elbow_0_side_slide",
+      "carousel_dock_1_slide",
+      "carousel_dock_0_slide",
+      "cross_clip_0_foot_slide",
+      "spine_1",
+      "elbow_1_side_slide",
+      "transfer_shoe_front_slide",
+      "cross_clip_1_foot_slide",
+      "spine_2",
+      "elbow_2_side_slide",
+      "pourer_shoe_front_slide",
+      "cross_clip_2_foot_slide",
+      "spine_3",
+      "elbow_3_side_slide",
+      "stage_dock_1_slide",
+      "stage_dock_0_slide",
+      "cross_clip_3_foot_slide",
+      "cross_left",
+      "nose_splice_0_slide",
+      "scale_rail_1_slide",
+      "scale_rail_0_slide",
+      "cross_clip_1_top_slide",
+      "cross_clip_0_top_slide",
+      "feed_foot_1_slide",
+      "feed_foot_0_slide",
+      "cross_right",
+      "rack_bolt_1_slide",
+      "cross_clip_3_top_slide",
+      "rack_bolt_0_slide",
+      "cross_clip_2_top_slide",
+      "nose_splice_1_slide",
+      "carousel_horn",
+      "wheel",
+      "carousel_flange_0",
+      "carousel_flange_1",
+      "carousel_flange_2",
+      "carousel_flange_3",
+      "stage_horn",
+      "swing",
+      "stage_flange_0",
+      "stage_flange_1",
+      "stage_flange_2",
+      "stage_flange_3",
+      "funnel_bridge",
+      "bridge_bolt_0_nut",
+      "bridge_bolt_0",
+      "bridge_bolt_1_nut",
+      "bridge_bolt_1",
+      "feed_motor",
+      "feed_horn",
+      "feed_screw",
+      "feed_flange_0",
+      "feed_flange_1",
+      "feed_flange_2",
+      "feed_flange_3",
+      "clamp_0",
+      "clamp_1",
+      "clamp_2",
+      "elbow_0",
+      "elbow_0_aft",
+      "elbow_0_side",
+      "elbow_1",
+      "elbow_1_aft",
+      "elbow_1_side",
+      "elbow_2",
+      "elbow_2_aft",
+      "elbow_2_side",
+      "elbow_3",
+      "elbow_3_aft",
+      "elbow_3_side",
+      "cross_clip_0",
+      "cross_clip_0_top",
+      "cross_clip_0_foot",
+      "cross_clip_1",
+      "cross_clip_1_top",
+      "cross_clip_1_foot",
+      "cross_clip_2",
+      "cross_clip_2_top",
+      "cross_clip_2_foot",
+      "cross_clip_3",
+      "cross_clip_3_top",
+      "cross_clip_3_foot",
+      "aft_splice",
+      "aft_splice_0",
+      "aft_splice_1",
+      "nose_splice",
+      "nose_splice_0",
+      "nose_splice_1",
+      "shoe_transfer",
+      "transfer_shoe_front",
+      "transfer_shoe_rear",
+      "transfer_hold_0_lock",
+      "transfer_hold_1_lock",
+      "arm:transfer",
+      "transfer_hold_0",
+      "transfer_hold_1",
+      "shoe_pourer",
+      "pourer_shoe_front",
+      "pourer_shoe_rear",
+      "pourer_hold_0_lock",
+      "pourer_hold_1_lock",
+      "arm:pourer",
+      "pourer_hold_0",
+      "pourer_hold_1",
+      "scale_pedestal",
+      "cell",
+      "cell_fixed_0",
+      "cell_fixed_1",
+      "pan",
+      "cell_live_0",
+      "cell_live_1",
+      "scale_rail_0",
+      "scale_rail_1",
+      "rack",
+      "rack_bolt_0",
+      "rack_bolt_1",
+      "carousel_base",
+      "carousel_dock_0",
+      "carousel_dock_1",
+      "carousel_ear_0_nut",
+      "carousel_ear_1_nut",
+      "carousel_servo",
+      "carousel_ear_0",
+      "carousel_ear_1",
+      "carousel_guide",
+      "stage_base",
+      "stage_dock_0",
+      "stage_dock_1",
+      "stage_ear_0_nut",
+      "stage_ear_1_nut",
+      "stage_servo",
+      "stage_ear_0",
+      "stage_ear_1",
+      "stage_guide",
+      "controller_tray",
+      "enclosure_0",
+      "enclosure_1",
+      "controller",
+      "box_bail",
+      "box_bail_0_nut",
+      "box_bail_0",
+      "box_bail_1_nut",
+      "box_bail_1",
+      "feeder_shell",
+      "feed_foot_0",
+      "feed_foot_1",
+      "feed_ear_0_nut",
+      "feed_ear_0",
+      "table"
+    ]
+  }
+]

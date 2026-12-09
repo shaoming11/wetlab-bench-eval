@@ -1,0 +1,12 @@
+{
+  "samples": 20634,
+  "velocity_rad_s": 0.9939260275000028,
+  "acceleration_rad_s2": 4.295415024999777,
+  "jerk_rad_s3": 38.46526749999578,
+  "position_sigma_min_m_rad": 0.07060607212173864,
+  "site_speed_m_s": 0.3104739996825335,
+  "model_plus_payload_Nm": 1.4575320668582508,
+  "joint_limit_slack_rad": 0.06423082752569287,
+  "step_discontinuity_rad": 0.0,
+  "cycle_error_rad": 0.0
+}

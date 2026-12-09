@@ -1,0 +1,186 @@
+{
+  "stats": {
+    "max_vel": 1.6739830349999985,
+    "max_accel": 2.2404207499998607,
+    "max_jerk": 13.500025000001692,
+    "min_sigma": 0.04007371114312569,
+    "max_speed": 0.37771407652388694,
+    "max_loaded_torque": 1.3039238302092786,
+    "min_limit_margin": 0.17453297762778586,
+    "min_world_y": -33.31023224258273
+  },
+  "check_stride": 1,
+  "sampled_scene_frames": 15088,
+  "clearance_violations": {
+    "s2 / transfer / gripper / P1": {
+      "first": 4.08,
+      "last": 14.46,
+      "minimum": 0.0
+    },
+    "s2 / transfer / moving_jaw_so101_v1 / P1": {
+      "first": 5.48,
+      "last": 13.12,
+      "minimum": 0.0
+    },
+    "s3 / pourer / gripper / developer": {
+      "first": 4.16,
+      "last": 50.04,
+      "minimum": 0.0
+    },
+    "s3 / pourer / moving_jaw_so101_v1 / developer": {
+      "first": 5.46,
+      "last": 48.74,
+      "minimum": 0.0
+    },
+    "s4 / pourer / gripper / P1": {
+      "first": 4.42,
+      "last": 48.78,
+      "minimum": 0.0
+    },
+    "s4 / pourer / moving_jaw_so101_v1 / P1": {
+      "first": 5.78,
+      "last": 47.42,
+      "minimum": 0.0
+    },
+    "s4 / transfer / gripper / P1": {
+      "first": 57.62,
+      "last": 68.0,
+      "minimum": 0.0
+    },
+    "s4 / transfer / moving_jaw_so101_v1 / P1": {
+      "first": 58.96,
+      "last": 66.6,
+      "minimum": 0.0
+    },
+    "s5 / transfer / gripper / P2": {
+      "first": 10.68,
+      "last": 21.06,
+      "minimum": 0.0
+    },
+    "s5 / transfer / moving_jaw_so101_v1 / P2": {
+      "first": 12.08,
+      "last": 19.72,
+      "minimum": 0.0
+    },
+    "s6 / pourer / gripper / controller": {
+      "first": 2.72,
+      "last": 51.16,
+      "minimum": 0.0
+    },
+    "s6 / pourer / gripper / warm_water": {
+      "first": 3.84,
+      "last": 50.04,
+      "minimum": 0.0
+    },
+    "s6 / pourer / moving_jaw_so101_v1 / warm_water": {
+      "first": 5.14,
+      "last": 48.74,
+      "minimum": 0.0
+    },
+    "s7 / pourer / gripper / P2": {
+      "first": 4.42,
+      "last": 51.18,
+      "minimum": 0.0
+    },
+    "s7 / pourer / moving_jaw_so101_v1 / P2": {
+      "first": 5.78,
+      "last": 49.82,
+      "minimum": 0.0
+    },
+    "s7 / transfer / gripper / P2": {
+      "first": 60.02,
+      "last": 70.4,
+      "minimum": 0.0
+    },
+    "s7 / transfer / moving_jaw_so101_v1 / P2": {
+      "first": 61.36,
+      "last": 69.0,
+      "minimum": 0.0
+    }
+  },
+  "pours": [
+    {
+      "object": "developer",
+      "target": "P1",
+      "max_radius": 0.6752594611359075,
+      "min_rim_gap": 81.88946348216604,
+      "max_tilt": 127.94243365517661,
+      "step": "s3"
+    },
+    {
+      "object": "P1",
+      "target": "funnel",
+      "max_radius": 0.2992902482545563,
+      "min_rim_gap": 81.8751263361927,
+      "max_tilt": 145.43247170870453,
+      "step": "s4"
+    },
+    {
+      "object": "warm_water",
+      "target": "P2",
+      "max_radius": 0.675259448099984,
+      "min_rim_gap": 81.88946349550963,
+      "max_tilt": 127.94243365517664,
+      "step": "s6"
+    },
+    {
+      "object": "P2",
+      "target": "funnel",
+      "max_radius": 0.2992902482545563,
+      "min_rim_gap": 81.8751263361927,
+      "max_tilt": 145.43247170870453,
+      "step": "s7"
+    }
+  ],
+  "grasp_reference_errors_mm": [
+    [
+      "s2",
+      "transfer",
+      "P1",
+      1.9494330364375075e-09
+    ],
+    [
+      "s3",
+      "pourer",
+      "developer",
+      1.0731507073004646e-08
+    ],
+    [
+      "s4",
+      "pourer",
+      "P1",
+      3.1481147821742634e-08
+    ],
+    [
+      "s4",
+      "transfer",
+      "P1",
+      1.9494720517549176e-09
+    ],
+    [
+      "s5",
+      "transfer",
+      "P2",
+      1.9494330364375075e-09
+    ],
+    [
+      "s6",
+      "pourer",
+      "warm_water",
+      4.671649341338133e-09
+    ],
+    [
+      "s7",
+      "pourer",
+      "P2",
+      3.1481147821742634e-08
+    ],
+    [
+      "s7",
+      "transfer",
+      "P2",
+      1.9494720517549176e-09
+    ]
+  ],
+  "stage_displacement_mm": 121.2435565298214
+}

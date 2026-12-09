@@ -1,0 +1,13 @@
+part,locating_part,feature,lift_out_direction,transport
+carousel_guide,carousel_base,pocket,0 0 1,restrained
+stage_guide,stage_base,pocket,0 0 1,restrained
+measure_1,wheel,ring,0 0 1,removed
+measure_2,wheel,ring,0 0 1,removed
+reserve_3,wheel,ring,0 0 1,removed
+reserve_4,wheel,ring,0 0 1,removed
+developer_cup,rack,ring,0 0 1,removed
+water_cup,rack,ring,0 0 1,removed
+soap_cup,rack,ring,0 0 1,removed
+flask,swing,ring,0 0 1,removed
+funnel,funnel_bridge,ring,0 0 1,removed
+controller,controller_tray,pocket,0 0 1,removed

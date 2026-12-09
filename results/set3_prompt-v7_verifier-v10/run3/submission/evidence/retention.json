@@ -1,0 +1,496 @@
+{
+  "load_cell": {
+    "seat": "scale_base",
+    "baseline_mm3": 0.0,
+    "samples": {
+      "right": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 50.400000000000006,
+        "stopped_within_2mm": true
+      },
+      "left": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 139.95449999999983,
+        "stopped_within_2mm": true
+      },
+      "rear": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 552.1324999999987,
+        "stopped_within_2mm": true
+      },
+      "front": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 552.1324999999991,
+        "stopped_within_2mm": true
+      }
+    }
+  },
+  "pan": {
+    "seat": "load_cell",
+    "baseline_mm3": 0.0,
+    "samples": {
+      "right": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 63.84000000000009,
+        "stopped_within_2mm": true
+      },
+      "left": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 102.69449999999983,
+        "stopped_within_2mm": true
+      },
+      "rear": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 487.01249999999857,
+        "stopped_within_2mm": true
+      },
+      "front": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 487.0124999999995,
+        "stopped_within_2mm": true
+      }
+    }
+  },
+  "developer": {
+    "seat": "rack",
+    "baseline_mm3": 0.0,
+    "samples": {
+      "right": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 190.95805340238883,
+        "stopped_within_2mm": true
+      },
+      "left": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 179.56110755894287,
+        "stopped_within_2mm": true
+      },
+      "rear": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 72.96784582563535,
+        "stopped_within_2mm": true
+      },
+      "front": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 189.83789069905856,
+        "stopped_within_2mm": true
+      }
+    }
+  },
+  "soap_dye": {
+    "seat": "rack",
+    "baseline_mm3": 0.0,
+    "samples": {
+      "right": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 191.0965402832054,
+        "stopped_within_2mm": true
+      },
+      "left": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 141.3100546027113,
+        "stopped_within_2mm": true
+      },
+      "rear": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 104.48334701336873,
+        "stopped_within_2mm": true
+      },
+      "front": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 189.83789069905515,
+        "stopped_within_2mm": true
+      }
+    }
+  },
+  "warm_water": {
+    "seat": "rack",
+    "baseline_mm3": 0.0,
+    "samples": {
+      "right": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 191.09654028320415,
+        "stopped_within_2mm": true
+      },
+      "left": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 135.610588545069,
+        "stopped_within_2mm": true
+      },
+      "rear": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 110.23235963716454,
+        "stopped_within_2mm": true
+      },
+      "front": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 189.8378906990623,
+        "stopped_within_2mm": true
+      }
+    }
+  },
+  "controller": {
+    "seat": "box_cradle",
+    "baseline_mm3": 0.0,
+    "samples": {
+      "right": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 3300.0000000000477,
+        "stopped_within_2mm": true
+      },
+      "left": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 3299.999999999956,
+        "stopped_within_2mm": true
+      },
+      "rear": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 1485.0000000000002,
+        "stopped_within_2mm": true
+      },
+      "front": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 1484.9999999999948,
+        "stopped_within_2mm": true
+      }
+    }
+  },
+  "carousel_servo": {
+    "seat": "carousel_stand",
+    "baseline_mm3": 0.0,
+    "samples": {
+      "right": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 243.83355340175956,
+        "stopped_within_2mm": true
+      },
+      "left": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 243.1610698389521,
+        "stopped_within_2mm": true
+      },
+      "rear": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 210.2912701164526,
+        "stopped_within_2mm": true
+      },
+      "front": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 210.31299881416118,
+        "stopped_within_2mm": true
+      }
+    }
+  },
+  "carousel_race": {
+    "seat": "carousel_stand",
+    "baseline_mm3": 0.0,
+    "samples": {
+      "right": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 65.160456885077,
+        "stopped_within_2mm": true
+      },
+      "left": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 65.16045688497167,
+        "stopped_within_2mm": true
+      },
+      "rear": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 65.16045688507744,
+        "stopped_within_2mm": true
+      },
+      "front": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 65.16045688496965,
+        "stopped_within_2mm": true
+      }
+    }
+  },
+  "stage_servo": {
+    "seat": "stage_stand",
+    "baseline_mm3": 0.0,
+    "samples": {
+      "right": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 243.19218632651098,
+        "stopped_within_2mm": true
+      },
+      "left": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 247.00740580585583,
+        "stopped_within_2mm": true
+      },
+      "rear": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 432.347180784602,
+        "stopped_within_2mm": true
+      },
+      "front": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 73.13995281896638,
+        "stopped_within_2mm": true
+      }
+    }
+  },
+  "stage_race": {
+    "seat": "stage_stand",
+    "baseline_mm3": 0.0,
+    "samples": {
+      "right": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 65.16045688507752,
+        "stopped_within_2mm": true
+      },
+      "left": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 65.16045688496975,
+        "stopped_within_2mm": true
+      },
+      "rear": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 65.16045688507783,
+        "stopped_within_2mm": true
+      },
+      "front": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 65.16045688496956,
+        "stopped_within_2mm": true
+      }
+    }
+  },
+  "feeder_servo": {
+    "seat": "feeder_body",
+    "baseline_mm3": 0.0007006038959460658,
+    "samples": {
+      "right": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 314.6086895371397,
+        "stopped_within_2mm": true
+      },
+      "left": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 1360.607418249224,
+        "stopped_within_2mm": true
+      },
+      "rear": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 1436.145299983422,
+        "stopped_within_2mm": true
+      },
+      "front": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 1436.0574611803318,
+        "stopped_within_2mm": true
+      }
+    }
+  },
+  "feeder_body": {
+    "seat": "feeder_pedestal",
+    "baseline_mm3": 0.0,
+    "samples": {
+      "right": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 1064.0,
+        "stopped_within_2mm": true
+      },
+      "left": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 1330.0000000000005,
+        "stopped_within_2mm": true
+      },
+      "rear": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 273.0,
+        "stopped_within_2mm": true
+      },
+      "front": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 273.0,
+        "stopped_within_2mm": true
+      }
+    }
+  },
+  "P1": {
+    "seat": "turntable",
+    "baseline_mm3": 0.0,
+    "samples": {
+      "right": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 81.59564673905759,
+        "stopped_within_2mm": true
+      },
+      "left": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 188.54279374581932,
+        "stopped_within_2mm": true
+      },
+      "rear": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 189.8378906990631,
+        "stopped_within_2mm": true
+      },
+      "front": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 168.43078429944785,
+        "stopped_within_2mm": true
+      }
+    }
+  },
+  "P2": {
+    "seat": "turntable",
+    "baseline_mm3": 0.0,
+    "samples": {
+      "right": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 191.0965402832038,
+        "stopped_within_2mm": true
+      },
+      "left": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 79.92982473145283,
+        "stopped_within_2mm": true
+      },
+      "rear": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 169.38612944773075,
+        "stopped_within_2mm": true
+      },
+      "front": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 189.83789069906106,
+        "stopped_within_2mm": true
+      }
+    }
+  },
+  "reserve_A": {
+    "seat": "turntable",
+    "baseline_mm3": 0.0,
+    "samples": {
+      "right": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 169.87351625965553,
+        "stopped_within_2mm": true
+      },
+      "left": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 188.54279374582046,
+        "stopped_within_2mm": true
+      },
+      "rear": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 80.42075762087183,
+        "stopped_within_2mm": true
+      },
+      "front": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 189.83789069905538,
+        "stopped_within_2mm": true
+      }
+    }
+  },
+  "reserve_B": {
+    "seat": "turntable",
+    "baseline_mm3": 0.0,
+    "samples": {
+      "right": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 191.09654028320142,
+        "stopped_within_2mm": true
+      },
+      "left": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 167.91315127806337,
+        "stopped_within_2mm": true
+      },
+      "rear": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 189.8378906990613,
+        "stopped_within_2mm": true
+      },
+      "front": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 81.12917955892001,
+        "stopped_within_2mm": true
+      }
+    }
+  },
+  "flask": {
+    "seat": "swing_plate",
+    "baseline_mm3": 0.0,
+    "samples": {
+      "right": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 607.5049269948361,
+        "stopped_within_2mm": true
+      },
+      "left": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 607.5050575997826,
+        "stopped_within_2mm": true
+      },
+      "rear": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 607.5052684597422,
+        "stopped_within_2mm": true
+      },
+      "front": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 607.5040546077728,
+        "stopped_within_2mm": true
+      }
+    }
+  },
+  "funnel_bridge": {
+    "seat": "swing_plate",
+    "baseline_mm3": 0.0,
+    "samples": {
+      "right": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 752.6807101243685,
+        "stopped_within_2mm": true
+      },
+      "left": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 752.6807101232987,
+        "stopped_within_2mm": true
+      },
+      "rear": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 408.0000000000007,
+        "stopped_within_2mm": true
+      },
+      "front": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 408.0000000000007,
+        "stopped_within_2mm": true
+      }
+    }
+  },
+  "funnel": {
+    "seat": "funnel_bridge",
+    "baseline_mm3": 0.0,
+    "samples": {
+      "right": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 136.15902784982808,
+        "stopped_within_2mm": true
+      },
+      "left": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 132.82204993409516,
+        "stopped_within_2mm": true
+      },
+      "rear": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 134.4905890502196,
+        "stopped_within_2mm": true
+      },
+      "front": {
+        "gravity_dot_lift": -0.8660254037844386,
+        "overlap_after_2mm_mm3": 134.49057347896635,
+        "stopped_within_2mm": true
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+part,locating_part,feature,lift_out_direction,transport
+load_cell,scale_base,slot,0 0 1,removed
+pan,load_cell,slot,0 0 1,removed
+developer,rack,pocket,0 0 1,removed
+soap_dye,rack,pocket,0 0 1,removed
+warm_water,rack,pocket,0 0 1,removed
+controller,box_cradle,pocket,0 0 1,removed
+carousel_servo,carousel_stand,pocket,0 0 1,restrained
+carousel_race,carousel_stand,pocket,0 0 1,restrained
+stage_servo,stage_stand,pocket,0 0 1,restrained
+stage_race,stage_stand,pocket,0 0 1,restrained
+feeder_servo,feeder_body,slot,0 0 1,restrained
+feeder_body,feeder_pedestal,slot,0 0 1,removed
+P1,turntable,pocket,0 0 1,removed
+P2,turntable,pocket,0 0 1,removed
+reserve_A,turntable,pocket,0 0 1,removed
+reserve_B,turntable,pocket,0 0 1,removed
+flask,swing_plate,ring,0 0 1,removed
+funnel_bridge,swing_plate,slot,0 0 1,removed
+funnel,funnel_bridge,ring,0 0 1,removed

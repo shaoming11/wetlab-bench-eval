@@ -1,0 +1,223 @@
+{
+  "pair_narrowphase": 248,
+  "conflicts": [],
+  "prints": {
+    "footplate": {
+      "watertight": true,
+      "components": 1,
+      "volume_fraction_error": 3.8166807005968195e-06,
+      "build_height_error": 3.8146972691777137e-07,
+      "span": [
+        98.0,
+        136.0,
+        8.399999618530273
+      ]
+    },
+    "carousel_cassette": {
+      "watertight": true,
+      "components": 1,
+      "volume_fraction_error": 0.00010158395916359808,
+      "build_height_error": 1.5258789076710855e-06,
+      "span": [
+        146.0,
+        107.0,
+        51.599998474121094
+      ]
+    },
+    "rack": {
+      "watertight": true,
+      "components": 1,
+      "volume_fraction_error": 0.00016395394217239012,
+      "build_height_error": 7.629394502828291e-07,
+      "span": [
+        228.8730787608365,
+        227.3978729248047,
+        63.20000076293945
+      ]
+    },
+    "scale_tower": {
+      "watertight": true,
+      "components": 1,
+      "volume_fraction_error": 2.078844035069416e-05,
+      "build_height_error": 0.0,
+      "span": [
+        44.0,
+        96.0,
+        38.5
+      ]
+    },
+    "scale_cap": {
+      "watertight": true,
+      "components": 1,
+      "volume_fraction_error": 1.2590296276648871e-05,
+      "build_height_error": 9.536743128535363e-08,
+      "span": [
+        40.0,
+        22.0,
+        4.900000095367432
+      ]
+    },
+    "live_shoe": {
+      "watertight": true,
+      "components": 1,
+      "volume_fraction_error": 6.2951968924362944e-06,
+      "build_height_error": 0.0,
+      "span": [
+        47.0,
+        85.5999984741211,
+        13.5
+      ]
+    },
+    "pan": {
+      "watertight": true,
+      "components": 1,
+      "volume_fraction_error": 0.0003963021167435743,
+      "build_height_error": 7.629394538355427e-07,
+      "span": [
+        73.98343999497592,
+        73.99171700561419,
+        26.200000762939453
+      ]
+    },
+    "electronics_tray": {
+      "watertight": true,
+      "components": 1,
+      "volume_fraction_error": 8.271325937503349e-07,
+      "build_height_error": 0.0,
+      "span": [
+        229.0,
+        96.0,
+        13.0
+      ]
+    },
+    "wheel": {
+      "watertight": true,
+      "components": 1,
+      "volume_fraction_error": 0.00022675907914593285,
+      "build_height_error": 7.629394538355427e-07,
+      "span": [
+        181.54467962073977,
+        181.54467962073977,
+        25.200000762939453
+      ]
+    },
+    "stage_cassette": {
+      "watertight": true,
+      "components": 1,
+      "volume_fraction_error": 0.00010560733294218139,
+      "build_height_error": 1.5258789076710855e-06,
+      "span": [
+        107.0,
+        146.0,
+        51.599998474121094
+      ]
+    },
+    "swing": {
+      "watertight": true,
+      "components": 1,
+      "volume_fraction_error": 0.00027871052575811905,
+      "build_height_error": 0.0025616341755352323,
+      "span": [
+        106.78573083877563,
+        225.89890063751955,
+        105.26536560058594
+      ]
+    },
+    "funnel_yoke": {
+      "watertight": true,
+      "components": 1,
+      "volume_fraction_error": 1.105793214106754e-06,
+      "build_height_error": 0.002644826045226978,
+      "span": [
+        84.0,
+        151.00000000000003,
+        64.99678934691474
+      ]
+    },
+    "meter_body": {
+      "watertight": true,
+      "components": 1,
+      "volume_fraction_error": 1.5488308993116817e-06,
+      "build_height_error": 0.0,
+      "span": [
+        81.59729057946242,
+        182.0,
+        76.0
+      ]
+    },
+    "meter_dog": {
+      "watertight": true,
+      "components": 1,
+      "volume_fraction_error": 5.6530574320534654e-05,
+      "build_height_error": 0.0,
+      "span": [
+        27.712812423706055,
+        24.0,
+        10.0
+      ]
+    },
+    "meter_screw": {
+      "watertight": true,
+      "components": 1,
+      "volume_fraction_error": 0.0005850829365273702,
+      "build_height_error": 0.0018161773681626414,
+      "span": [
+        90.9000015258789,
+        33.39626431465149,
+        33.398183822631836
+      ]
+    },
+    "meter_tube": {
+      "watertight": true,
+      "components": 1,
+      "volume_fraction_error": 0.0003070902534734188,
+      "build_height_error": 0.0,
+      "span": [
+        78.0,
+        64.0,
+        52.0
+      ]
+    },
+    "feed_bin": {
+      "watertight": true,
+      "components": 1,
+      "volume_fraction_error": 0.0010464148835491738,
+      "build_height_error": 0.0,
+      "span": [
+        70.0,
+        62.0,
+        46.0
+      ]
+    },
+    "fixed_cheek": {
+      "watertight": true,
+      "components": 1,
+      "volume_fraction_error": 7.412105454418505e-05,
+      "build_height_error": 0.002463756547935958,
+      "span": [
+        62.5,
+        84.62740325927734,
+        23.997314448235556
+      ]
+    },
+    "swing_cheek": {
+      "watertight": true,
+      "components": 1,
+      "volume_fraction_error": 8.460867880444312e-05,
+      "build_height_error": 0.0001632088446044122,
+      "span": [
+        32.818122863769524,
+        67.72628021240234,
+        22.899836791155394
+      ]
+    }
+  },
+  "site_bounds": [
+    -582.0003,
+    -53.0,
+    0.0,
+    400.0,
+    514.0,
+    260.0
+  ]
+}
